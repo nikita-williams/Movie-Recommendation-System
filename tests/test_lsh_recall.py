@@ -1,4 +1,3 @@
-"""LSH checks (Member 3): measured candidate rate follows the S-curve; re-scoring matches exact Jaccard."""
 import numpy as np
 from scipy import sparse
 
@@ -24,7 +23,6 @@ def test_measured_candidate_rate_follows_s_curve():
         measured = index.is_candidate(i, j)
         theory = theoretical_probability(true, b, r)
         assert abs(measured.mean() - theory.mean()) < 0.06, (b, r)
-        # also check the shape: pairs well above the threshold nearly always collide, well below rarely do
         hi, lo = true > threshold(b, r) + 0.25, true < threshold(b, r) - 0.25
         if hi.sum() >= 10:
             assert measured[hi].mean() > 0.9

@@ -1,12 +1,3 @@
-"""S-curve figure (Member 3): theoretical 1 - (1 - s^r)^b next to the measured candidate rate.
-
-Measured: for a random sample of query items, take EVERY other item that shares at least one user with
-the query (its true Jaccard s comes from Member 2's exact_neighbors with top_n = all). The pair is a hit
-if LSH puts the two items in a common bucket. Pairs are binned by s; the measured point is hits / pairs
-in the bin. Pairs with no shared user (s = 0) are left out: they cannot be neighbours.
-
-    python -m src.s_curve --scale 10 --queries 300 --seeds 0 1 2
-"""
 import argparse
 from pathlib import Path
 
@@ -19,11 +10,10 @@ from src.lsh import SETTINGS, LSHIndex, theoretical_probability, threshold
 from src.minhash import minhash_signatures
 
 BIN_WIDTH = 0.02
-MIN_PAIRS = 30  # bins with fewer pairs are too noisy to plot
+MIN_PAIRS = 30
 
 
 def collect_pairs(item_user, user_item, n_queries, seed=0):
-    """(query, other, true_jaccard) for every overlapping pair from a seeded sample of query items."""
     rng = np.random.default_rng(seed)
     sizes = np.diff(item_user.indptr)
     pool = np.flatnonzero(sizes > 0)
@@ -38,7 +28,6 @@ def collect_pairs(item_user, user_item, n_queries, seed=0):
 
 
 def measure_s_curve(item_user, user_item, n_queries=300, seeds=(0,), settings=SETTINGS, k=128, pair_seed=0):
-    """Binned measured candidate rate per setting, pooled over the hash seeds. Returns a DataFrame."""
     q, o, s = collect_pairs(item_user, user_item, n_queries, pair_seed)
     edges = np.arange(0, 1 + BIN_WIDTH, BIN_WIDTH)
     which = np.minimum(np.digitize(s, edges) - 1, len(edges) - 2)
