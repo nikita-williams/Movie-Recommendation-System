@@ -2,7 +2,7 @@
 import argparse
 from pathlib import Path
 import pandas as pd
-from srcc.metrics import KS
+from src.metrics import KS
 
 
 

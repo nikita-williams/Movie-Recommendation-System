@@ -1,32 +1,38 @@
-# ENSF 612 Group 2 Course Project - Movie Recommendation System
+# ENSF 612 Group 2 Course Project - Movie Recommendation System with MinHash and LSH
 
-## ENSF 612 Group 2 - Praise
+Item-based recommendations on MovieLens 25M. We compare exact Jaccard neighbour search (inverted index)
+with MinHash + LSH, measuring recommendation quality (Precision, Recall and NDCG at K) and cost
+(latency, speed-up, memory) at three data scales, against a popularity baseline.
 
-    # Setup
+## Repository layout
+
+| Path                                                                                                              | Owner                 | Purpose                                                                                                                                                    |
+| ----------------------------------------------------------------------------------------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `download_data.py`, `preprocess.py`, `FORMAT.md`                                                                  | Member 1 (Praise)     | Download and verify MovieLens 25M, global temporal split, nested 10/30/100% scales, evaluation users. `FORMAT.md` documents the files in `data/processed/` |
+| `src/popularity.py`, `src/exact_jaccard.py`, `src/scoring.py`, `src/timing.py`, `scripts/run_member2.py`          | Member 2 (Riyaz)      | Popularity and exact Jaccard baselines, shared scoring                                                                                                     |
+| `src/minhash.py`, `src/lsh.py`, `src/candidates.py`, `src/rescore.py`, `src/s_curve.py`, `scripts/run_member3.py` | Member 3 (Nikita)     | MinHash, LSH banding, candidates, re-scoring, S-curve                                                                                                      |
+| `src/metrics.py`, `src/bootstrap.py`, `src/tables.py`, `src/figures.py`, `run_all.py`                             | Member 4 (Godsfavour) | Metrics, bootstrap intervals, experiment runner, tables and figures                                                                                        |
+| `results/member2/`, `results/member3/`                                                                            |                       | Per-member recommendation outputs and timings                                                                                                              |
+| `results/final/`                                                                                                  |                       | Final CSV results, report tables (`.md`, `.tex`) and figures                                                                                               |
+| `tests/`, `test_pipeline.py`                                                                                      |                       | Unit tests; `test_pipeline.py` checks preprocessing and MinHash on fake data                                                                               |
+
+## Quick start
+
     pip install -r requirements.txt
-
-### Data Pipeline
-
-    python test_pipeline.py     # sanity checks on fake data, no download needed
-    python download_data.py     # downloads and verifies MovieLens 25M into data/raw
+    python test_pipeline.py                # sanity checks on fake data, no download needed
+    python download_data.py                # downloads and verifies MovieLens 25M into data/raw
     python preprocess.py --ratings data/raw/ml-25m/ratings.csv --movies data/raw/ml-25m/movies.csv --out data/processed
+    python run_all.py                      # runs every method at all scales and writes results/final
+    python -m src.tables                   # report tables in results/final/tables
+    python -m src.figures                  # figures in figures/
+    python -m pytest                       # unit tests (the real-data test is skipped if data/processed is missing)
 
-- `preprocess.py`: time split, positive ratings, nested 10/30/100% user groups, movie x user tables, evaluation users
-- `minhash.py`: our own MinHash (`minhash_signatures`), used by the LSH step
-- `FORMAT.md`: the files in `data/processed/` for easy understanding
+`data/` is git-ignored because GroupLens does not allow redistributing the dataset. The evaluation uses
+580 users (all users eligible under the time split; the proposal planned 1,000, see `FORMAT.md`).
 
-`data/` is git-ignored because GroupLens does not allow redistributing the dataset.
+Each member's section below gives details for their part.
 
-
----
-
-## Member 2 — Popularity Baseline and Exact Jaccard Similarity
-
-**Contributor:** Riyaz
-**Project:** Movie Recommendation System — ENSF 612, University of Calgary
-**Dataset:** MovieLens 25M
-
-### Overview
+### Popularity Baseline and Exact Jaccard Similarity
 
 Member 2 implements two recommendation baselines:
 
@@ -37,15 +43,15 @@ The implementation also provides a shared recommendation scoring function, runti
 
 ### Files Implemented
 
-| File | Purpose |
-|---|---|
-| `src/popularity.py` | Popularity-based top-K recommendations |
-| `src/exact_jaccard.py` | Exact item-to-item Jaccard similarity using sparse data |
-| `src/scoring.py` | Shared similarity-based recommendation scoring |
-| `src/timing.py` | Execution-time and process-memory measurements |
-| `scripts/run_member2.py` | Runs popularity and Exact Jaccard recommenders |
-| `tests/test_real_data.py` | Tests Exact Jaccard using prepared data |
-| `results/member2/` | Generated recommendations and benchmarking results |
+| File                      | Purpose                                                 |
+| ------------------------- | ------------------------------------------------------- |
+| `src/popularity.py`       | Popularity-based top-K recommendations                  |
+| `src/exact_jaccard.py`    | Exact item-to-item Jaccard similarity using sparse data |
+| `src/scoring.py`          | Shared similarity-based recommendation scoring          |
+| `src/timing.py`           | Execution-time and process-memory measurements          |
+| `scripts/run_member2.py`  | Runs popularity and Exact Jaccard recommenders          |
+| `tests/test_real_data.py` | Tests Exact Jaccard using prepared data                 |
+| `results/member2/`        | Generated recommendations and benchmarking results      |
 
 ### 1. Installation
 
@@ -159,7 +165,7 @@ Implementation:
 The shared scoring function aggregates similarity scores from a user's query movies, excludes previously seen movies, and returns the highest-scoring candidates.
 
 \[
-Score(j)=\sum_{i\in Q_u}J(i,j)
+Score(j)=\sum\_{i\in Q_u}J(i,j)
 \]
 
 Where \(Q_u\) is the set of selected positive training-history movies for user \(u\).
@@ -197,13 +203,13 @@ results/member2/
 
 Recommendation CSV columns:
 
-| Column | Description |
-|---|---|
-| `user_idx` | Evaluation user identifier |
-| `movieId` | Original MovieLens movie identifier |
-| `rank` | Recommendation rank, starting at 1 |
-| `score` | Popularity count or aggregated similarity score |
-| `method` | Recommendation method |
+| Column     | Description                                     |
+| ---------- | ----------------------------------------------- |
+| `user_idx` | Evaluation user identifier                      |
+| `movieId`  | Original MovieLens movie identifier             |
+| `rank`     | Recommendation rank, starting at 1              |
+| `score`    | Popularity count or aggregated similarity score |
+| `method`   | Recommendation method                           |
 
 Timing JSON records include operation labels, elapsed time, and process RSS before and after measurement.
 
@@ -212,10 +218,10 @@ Timing JSON records include operation labels, elapsed time, and process RSS befo
 Each scale was benchmarked using 50 evaluation users.
 
 | Dataset scale | Popularity (ms/user) | Exact Jaccard (ms/user) | Maximum observed RSS (MB) |
-|---|---:|---:|---:|
-| 10% | 2.383 | 11.707 | 193.50 |
-| 30% | 6.876 | 26.547 | 222.67 |
-| 100% | 22.559 | 79.275 | 495.23 |
+| ------------- | -------------------: | ----------------------: | ------------------------: |
+| 10%           |                2.383 |                  11.707 |                    193.50 |
+| 30%           |                6.876 |                  26.547 |                    222.67 |
+| 100%          |               22.559 |                  79.275 |                    495.23 |
 
 Popularity was faster than Exact Jaccard at every tested scale. Exact Jaccard performs personalized similarity-based ranking at additional computational cost.
 
@@ -225,14 +231,14 @@ Memory values represent process-wide RSS sampled at measurement boundaries, not 
 
 Both recommendation methods were validated on 580 evaluation users using the 10% dataset.
 
-| Validation | Popularity | Exact Jaccard |
-|---|---:|---:|
-| Users evaluated | 580 | 580 |
-| Recommendations generated | 5,800 | 5,800 |
-| Previously seen movies | 0 | 0 |
-| Duplicate recommendations | 0 | 0 |
-| Users receiving 10 recommendations | 580 | 580 |
-| Valid recommendation ranks | Yes | Yes |
+| Validation                         | Popularity | Exact Jaccard |
+| ---------------------------------- | ---------: | ------------: |
+| Users evaluated                    |        580 |           580 |
+| Recommendations generated          |      5,800 |         5,800 |
+| Previously seen movies             |          0 |             0 |
+| Duplicate recommendations          |          0 |             0 |
+| Users receiving 10 recommendations |        580 |           580 |
+| Valid recommendation ranks         |        Yes |           Yes |
 
 These checks validate recommendation output structure and exclusion of movies present in the evaluated training history. They do not establish recommendation accuracy.
 
@@ -250,21 +256,20 @@ Both methods use the same recommendation output schema, enabling comparisons wit
 - Recommendation-quality metrics must be calculated separately using held-out test data.
 - Processed MovieLens data must be prepared locally before executing the runner.
 
-
 ---
 
 ## Member 3 — MinHash and LSH
 
 **Project:** Movie Recommendation System — ENSF 612. Approximate item-item neighbours: MinHash signatures, banded LSH, exact Jaccard re-scoring on candidates only.
 
-| File | Purpose |
-|---|---|
-| `src/minhash.py` | 128 random hash functions `(a*u+b) mod 2^31-1`, signature matrix `(items, 128)` |
-| `src/lsh.py` | banding for (64,2), (32,4), (16,8), (8,16); bucket index; theoretical S-curve |
-| `src/candidates.py` | candidate sets, candidate sizes, candidate recall vs the exact top-50 |
-| `src/rescore.py` | exact Jaccard on the candidates only; same output layout as `exact_neighbors_for_queries` |
-| `src/s_curve.py` | theory vs measured candidate rate, as a PDF |
-| `scripts/run_member3.py` | runs everything for one scale, writes `results/member3/` |
+| File                                                | Purpose                                                                                     |
+| --------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `src/minhash.py`                                    | 128 random hash functions `(a*u+b) mod 2^31-1`, signature matrix `(items, 128)`             |
+| `src/lsh.py`                                        | banding for (64,2), (32,4), (16,8), (8,16); bucket index; theoretical S-curve               |
+| `src/candidates.py`                                 | candidate sets, candidate sizes, candidate recall vs the exact top-50                       |
+| `src/rescore.py`                                    | exact Jaccard on the candidates only; same output layout as `exact_neighbors_for_queries`   |
+| `src/s_curve.py`                                    | theory vs measured candidate rate, as a PDF                                                 |
+| `scripts/run_member3.py`                            | runs everything for one scale, writes `results/member3/`                                    |
 | `tests/test_minhash.py`, `tests/test_lsh_recall.py` | MinHash accuracy (incl. datasketch cross-check), S-curve agreement, re-scoring equals exact |
 
 ```bash

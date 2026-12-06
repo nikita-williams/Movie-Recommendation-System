@@ -7,8 +7,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from srcc.metrics import KS
-from srcc.tables import NAMES
+from src.metrics import KS
+from src.tables import NAMES
 
 
 
@@ -16,8 +16,8 @@ from srcc.tables import NAMES
 
 """Reads run_all's CSV files, writes PDF plots.
 
-    python -m srcc.figures
-    python -m srcc.figures --input results/preliminary --out figures/preliminary
+    python -m src.figures
+    python -m src.figures --input results/preliminary --out figures/preliminary
 """
 
 

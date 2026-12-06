@@ -8,7 +8,8 @@ import numpy as np
 import pandas as pd
 import scipy.sparse as sp
 
-from minhash import estimate_jaccard, exact_jaccard, minhash_signatures
+from src.minhash import estimate_jaccard, minhash_signatures
+from src.minhash import exact_jaccard_pairs as exact_jaccard
 
 
 def fake_ratings(n_users=4000, n_movies=1500, seed=1):
@@ -25,7 +26,7 @@ def fake_ratings(n_users=4000, n_movies=1500, seed=1):
     return pd.concat(parts)
 
 
-def test_preprocess(tmp):
+def check_preprocess(tmp):
     path = f"{tmp}/ratings.csv"
     fake_ratings().to_csv(path, index=False)
     subprocess.run([sys.executable, "preprocess.py", "--ratings", path, "--out", f"{tmp}/out"],
@@ -44,7 +45,7 @@ def test_preprocess(tmp):
     return m100
 
 
-def test_minhash(mat, k=128):
+def check_minhash(mat, k=128):
     rng = np.random.default_rng(0)
     co = (mat @ mat.T).tocsr()                       # pairs of movies that share users
     i = rng.integers(0, mat.shape[0], 2000)
@@ -71,6 +72,6 @@ def test_minhash(mat, k=128):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as tmp:
-        matrix = test_preprocess(tmp)
-    test_minhash(matrix)
+        matrix = check_preprocess(tmp)
+    check_minhash(matrix)
     print("all checks passed")

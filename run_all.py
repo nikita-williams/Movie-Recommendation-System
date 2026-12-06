@@ -21,8 +21,8 @@ repeated 3 times for timing only.
 """
 
 
-from srcc.bootstrap import mean_ci, paired_ci
-from srcc.metrics import KS, evaluate_users, metric_columns
+from src.bootstrap import mean_ci, paired_ci
+from src.metrics import KS, evaluate_users, metric_columns
 
 ROOT = Path(__file__).resolve().parents[1]
 SCALES = [10, 30, 100]
