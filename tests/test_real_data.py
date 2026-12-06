@@ -1,11 +1,16 @@
 
 import time
+from pathlib import Path
+
 import numpy as np
+import pytest
 from scipy import sparse
 
 from src.exact_jaccard import exact_neighbors
 
 
+@pytest.mark.skipif(not Path('data/processed/item_user_10.npz').exists(),
+                    reason='needs the real data: run download_data.py and preprocess.py first')
 def test_exact_jaccard(scale=10):
     path = f"data/processed/item_user_{scale}.npz"
 

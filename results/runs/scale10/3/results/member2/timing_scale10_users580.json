@@ -1,0 +1,6968 @@
+[
+  {
+    "label": "load_data",
+    "elapsed_s": 0.06059983326122165,
+    "rss_before_mb": 76.421875,
+    "rss_after_mb": 115.03125
+  },
+  {
+    "label": "popularity_user_493",
+    "elapsed_s": 0.0031490419059991837,
+    "rss_before_mb": 116.71875,
+    "rss_after_mb": 124.515625
+  },
+  {
+    "label": "exact_user_493",
+    "elapsed_s": 0.019417791161686182,
+    "rss_before_mb": 124.515625,
+    "rss_after_mb": 129.390625
+  },
+  {
+    "label": "popularity_user_605",
+    "elapsed_s": 0.0027415421791374683,
+    "rss_before_mb": 129.390625,
+    "rss_after_mb": 129.390625
+  },
+  {
+    "label": "exact_user_605",
+    "elapsed_s": 0.008324500173330307,
+    "rss_before_mb": 129.390625,
+    "rss_after_mb": 131.859375
+  },
+  {
+    "label": "popularity_user_814",
+    "elapsed_s": 0.002514166757464409,
+    "rss_before_mb": 131.859375,
+    "rss_after_mb": 131.859375
+  },
+  {
+    "label": "exact_user_814",
+    "elapsed_s": 0.01435375027358532,
+    "rss_before_mb": 131.859375,
+    "rss_after_mb": 134.421875
+  },
+  {
+    "label": "popularity_user_934",
+    "elapsed_s": 0.0027889166958630085,
+    "rss_before_mb": 134.421875,
+    "rss_after_mb": 142.171875
+  },
+  {
+    "label": "exact_user_934",
+    "elapsed_s": 0.03200733428820968,
+    "rss_before_mb": 142.171875,
+    "rss_after_mb": 142.234375
+  },
+  {
+    "label": "popularity_user_1185",
+    "elapsed_s": 0.0026595410890877247,
+    "rss_before_mb": 142.234375,
+    "rss_after_mb": 142.234375
+  },
+  {
+    "label": "exact_user_1185",
+    "elapsed_s": 0.02498820796608925,
+    "rss_before_mb": 142.234375,
+    "rss_after_mb": 148.90625
+  },
+  {
+    "label": "popularity_user_1880",
+    "elapsed_s": 0.002506416756659746,
+    "rss_before_mb": 148.90625,
+    "rss_after_mb": 151.171875
+  },
+  {
+    "label": "exact_user_1880",
+    "elapsed_s": 0.01862591691315174,
+    "rss_before_mb": 151.171875,
+    "rss_after_mb": 154.734375
+  },
+  {
+    "label": "popularity_user_2065",
+    "elapsed_s": 0.002926040906459093,
+    "rss_before_mb": 154.734375,
+    "rss_after_mb": 162.484375
+  },
+  {
+    "label": "exact_user_2065",
+    "elapsed_s": 0.040094833355396986,
+    "rss_before_mb": 162.484375,
+    "rss_after_mb": 164.78125
+  },
+  {
+    "label": "popularity_user_2448",
+    "elapsed_s": 0.003127000294625759,
+    "rss_before_mb": 164.78125,
+    "rss_after_mb": 164.78125
+  },
+  {
+    "label": "exact_user_2448",
+    "elapsed_s": 0.01479791710153222,
+    "rss_before_mb": 164.78125,
+    "rss_after_mb": 164.859375
+  },
+  {
+    "label": "popularity_user_2765",
+    "elapsed_s": 0.003804540727287531,
+    "rss_before_mb": 164.859375,
+    "rss_after_mb": 172.609375
+  },
+  {
+    "label": "exact_user_2765",
+    "elapsed_s": 0.01970675028860569,
+    "rss_before_mb": 172.609375,
+    "rss_after_mb": 172.859375
+  },
+  {
+    "label": "popularity_user_2774",
+    "elapsed_s": 0.003561082761734724,
+    "rss_before_mb": 172.859375,
+    "rss_after_mb": 172.859375
+  },
+  {
+    "label": "exact_user_2774",
+    "elapsed_s": 0.018915915861725807,
+    "rss_before_mb": 172.859375,
+    "rss_after_mb": 173.03125
+  },
+  {
+    "label": "popularity_user_3249",
+    "elapsed_s": 0.003211792092770338,
+    "rss_before_mb": 173.03125,
+    "rss_after_mb": 180.78125
+  },
+  {
+    "label": "exact_user_3249",
+    "elapsed_s": 0.025193791836500168,
+    "rss_before_mb": 180.78125,
+    "rss_after_mb": 180.953125
+  },
+  {
+    "label": "popularity_user_3272",
+    "elapsed_s": 0.0027802088297903538,
+    "rss_before_mb": 180.953125,
+    "rss_after_mb": 180.953125
+  },
+  {
+    "label": "exact_user_3272",
+    "elapsed_s": 0.019556334242224693,
+    "rss_before_mb": 180.953125,
+    "rss_after_mb": 181.0625
+  },
+  {
+    "label": "popularity_user_3310",
+    "elapsed_s": 0.0026968340389430523,
+    "rss_before_mb": 181.0625,
+    "rss_after_mb": 181.078125
+  },
+  {
+    "label": "exact_user_3310",
+    "elapsed_s": 0.02828241605311632,
+    "rss_before_mb": 181.078125,
+    "rss_after_mb": 183.84375
+  },
+  {
+    "label": "popularity_user_3524",
+    "elapsed_s": 0.0038086669519543648,
+    "rss_before_mb": 183.84375,
+    "rss_after_mb": 183.84375
+  },
+  {
+    "label": "exact_user_3524",
+    "elapsed_s": 0.011978333350270987,
+    "rss_before_mb": 183.84375,
+    "rss_after_mb": 183.84375
+  },
+  {
+    "label": "popularity_user_3592",
+    "elapsed_s": 0.0027750409208238125,
+    "rss_before_mb": 183.84375,
+    "rss_after_mb": 183.84375
+  },
+  {
+    "label": "exact_user_3592",
+    "elapsed_s": 0.02096883300691843,
+    "rss_before_mb": 183.84375,
+    "rss_after_mb": 183.9375
+  },
+  {
+    "label": "popularity_user_3827",
+    "elapsed_s": 0.0028348341584205627,
+    "rss_before_mb": 183.9375,
+    "rss_after_mb": 183.9375
+  },
+  {
+    "label": "exact_user_3827",
+    "elapsed_s": 0.046587790828198195,
+    "rss_before_mb": 183.9375,
+    "rss_after_mb": 184.03125
+  },
+  {
+    "label": "popularity_user_4059",
+    "elapsed_s": 0.005303666926920414,
+    "rss_before_mb": 184.03125,
+    "rss_after_mb": 184.03125
+  },
+  {
+    "label": "exact_user_4059",
+    "elapsed_s": 0.018252999987453222,
+    "rss_before_mb": 184.0625,
+    "rss_after_mb": 184.265625
+  },
+  {
+    "label": "popularity_user_4328",
+    "elapsed_s": 0.003114833030849695,
+    "rss_before_mb": 184.265625,
+    "rss_after_mb": 184.265625
+  },
+  {
+    "label": "exact_user_4328",
+    "elapsed_s": 0.019912125077098608,
+    "rss_before_mb": 184.265625,
+    "rss_after_mb": 184.265625
+  },
+  {
+    "label": "popularity_user_4395",
+    "elapsed_s": 0.003300124779343605,
+    "rss_before_mb": 184.265625,
+    "rss_after_mb": 184.265625
+  },
+  {
+    "label": "exact_user_4395",
+    "elapsed_s": 0.030532916076481342,
+    "rss_before_mb": 184.265625,
+    "rss_after_mb": 184.296875
+  },
+  {
+    "label": "popularity_user_4627",
+    "elapsed_s": 0.0026482916437089443,
+    "rss_before_mb": 184.296875,
+    "rss_after_mb": 184.296875
+  },
+  {
+    "label": "exact_user_4627",
+    "elapsed_s": 0.011632875073701143,
+    "rss_before_mb": 184.296875,
+    "rss_after_mb": 184.453125
+  },
+  {
+    "label": "popularity_user_4641",
+    "elapsed_s": 0.0028175408951938152,
+    "rss_before_mb": 184.453125,
+    "rss_after_mb": 184.453125
+  },
+  {
+    "label": "exact_user_4641",
+    "elapsed_s": 0.01353604206815362,
+    "rss_before_mb": 184.453125,
+    "rss_after_mb": 184.5
+  },
+  {
+    "label": "popularity_user_4789",
+    "elapsed_s": 0.0027230000123381615,
+    "rss_before_mb": 184.5,
+    "rss_after_mb": 184.5
+  },
+  {
+    "label": "exact_user_4789",
+    "elapsed_s": 0.02090104203671217,
+    "rss_before_mb": 184.5,
+    "rss_after_mb": 184.546875
+  },
+  {
+    "label": "popularity_user_5117",
+    "elapsed_s": 0.0028640832751989365,
+    "rss_before_mb": 184.546875,
+    "rss_after_mb": 183.140625
+  },
+  {
+    "label": "exact_user_5117",
+    "elapsed_s": 0.015136666130274534,
+    "rss_before_mb": 183.140625,
+    "rss_after_mb": 183.1875
+  },
+  {
+    "label": "popularity_user_5206",
+    "elapsed_s": 0.0026926673017442226,
+    "rss_before_mb": 183.1875,
+    "rss_after_mb": 183.1875
+  },
+  {
+    "label": "exact_user_5206",
+    "elapsed_s": 0.02478199964389205,
+    "rss_before_mb": 183.1875,
+    "rss_after_mb": 184.484375
+  },
+  {
+    "label": "popularity_user_5263",
+    "elapsed_s": 0.0026294998824596405,
+    "rss_before_mb": 184.484375,
+    "rss_after_mb": 184.484375
+  },
+  {
+    "label": "exact_user_5263",
+    "elapsed_s": 0.019105833023786545,
+    "rss_before_mb": 184.484375,
+    "rss_after_mb": 184.484375
+  },
+  {
+    "label": "popularity_user_5693",
+    "elapsed_s": 0.003213999792933464,
+    "rss_before_mb": 184.484375,
+    "rss_after_mb": 192.234375
+  },
+  {
+    "label": "exact_user_5693",
+    "elapsed_s": 0.01717245765030384,
+    "rss_before_mb": 192.234375,
+    "rss_after_mb": 160.09375
+  },
+  {
+    "label": "popularity_user_5821",
+    "elapsed_s": 0.003974791616201401,
+    "rss_before_mb": 160.09375,
+    "rss_after_mb": 162.140625
+  },
+  {
+    "label": "exact_user_5821",
+    "elapsed_s": 0.024885958060622215,
+    "rss_before_mb": 162.140625,
+    "rss_after_mb": 153.375
+  },
+  {
+    "label": "popularity_user_5971",
+    "elapsed_s": 0.00651470897719264,
+    "rss_before_mb": 153.390625,
+    "rss_after_mb": 137.46875
+  },
+  {
+    "label": "exact_user_5971",
+    "elapsed_s": 0.0190118751488626,
+    "rss_before_mb": 136.546875,
+    "rss_after_mb": 112.46875
+  },
+  {
+    "label": "popularity_user_6144",
+    "elapsed_s": 0.0028884997591376305,
+    "rss_before_mb": 112.46875,
+    "rss_after_mb": 117.203125
+  },
+  {
+    "label": "exact_user_6144",
+    "elapsed_s": 0.014950333163142204,
+    "rss_before_mb": 117.203125,
+    "rss_after_mb": 117.265625
+  },
+  {
+    "label": "popularity_user_6157",
+    "elapsed_s": 0.002916540950536728,
+    "rss_before_mb": 117.265625,
+    "rss_after_mb": 120.65625
+  },
+  {
+    "label": "exact_user_6157",
+    "elapsed_s": 0.01675449963659048,
+    "rss_before_mb": 120.65625,
+    "rss_after_mb": 123.3125
+  },
+  {
+    "label": "popularity_user_6884",
+    "elapsed_s": 0.0027100411243736744,
+    "rss_before_mb": 123.3125,
+    "rss_after_mb": 127.6875
+  },
+  {
+    "label": "exact_user_6884",
+    "elapsed_s": 0.011002958752214909,
+    "rss_before_mb": 127.6875,
+    "rss_after_mb": 127.734375
+  },
+  {
+    "label": "popularity_user_7035",
+    "elapsed_s": 0.005352958105504513,
+    "rss_before_mb": 127.734375,
+    "rss_after_mb": 129.609375
+  },
+  {
+    "label": "exact_user_7035",
+    "elapsed_s": 0.014445208013057709,
+    "rss_before_mb": 129.609375,
+    "rss_after_mb": 126.5625
+  },
+  {
+    "label": "popularity_user_7303",
+    "elapsed_s": 0.0028067906387150288,
+    "rss_before_mb": 126.5625,
+    "rss_after_mb": 126.5625
+  },
+  {
+    "label": "exact_user_7303",
+    "elapsed_s": 0.012823875062167645,
+    "rss_before_mb": 126.5625,
+    "rss_after_mb": 126.609375
+  },
+  {
+    "label": "popularity_user_7902",
+    "elapsed_s": 0.00278283329680562,
+    "rss_before_mb": 126.609375,
+    "rss_after_mb": 126.609375
+  },
+  {
+    "label": "exact_user_7902",
+    "elapsed_s": 0.005847416818141937,
+    "rss_before_mb": 126.609375,
+    "rss_after_mb": 126.640625
+  },
+  {
+    "label": "popularity_user_8023",
+    "elapsed_s": 0.002579040825366974,
+    "rss_before_mb": 126.671875,
+    "rss_after_mb": 126.671875
+  },
+  {
+    "label": "exact_user_8023",
+    "elapsed_s": 0.008157416246831417,
+    "rss_before_mb": 126.671875,
+    "rss_after_mb": 126.765625
+  },
+  {
+    "label": "popularity_user_8526",
+    "elapsed_s": 0.002868791576474905,
+    "rss_before_mb": 126.78125,
+    "rss_after_mb": 126.78125
+  },
+  {
+    "label": "exact_user_8526",
+    "elapsed_s": 0.011449208948761225,
+    "rss_before_mb": 126.78125,
+    "rss_after_mb": 126.796875
+  },
+  {
+    "label": "popularity_user_8978",
+    "elapsed_s": 0.0025527500547468662,
+    "rss_before_mb": 126.796875,
+    "rss_after_mb": 126.796875
+  },
+  {
+    "label": "exact_user_8978",
+    "elapsed_s": 0.0038524167612195015,
+    "rss_before_mb": 126.796875,
+    "rss_after_mb": 126.859375
+  },
+  {
+    "label": "popularity_user_9094",
+    "elapsed_s": 0.002595416735857725,
+    "rss_before_mb": 126.859375,
+    "rss_after_mb": 126.859375
+  },
+  {
+    "label": "exact_user_9094",
+    "elapsed_s": 0.03147508297115564,
+    "rss_before_mb": 126.859375,
+    "rss_after_mb": 127.15625
+  },
+  {
+    "label": "popularity_user_9227",
+    "elapsed_s": 0.002782166004180908,
+    "rss_before_mb": 127.15625,
+    "rss_after_mb": 128.96875
+  },
+  {
+    "label": "exact_user_9227",
+    "elapsed_s": 0.0109417918138206,
+    "rss_before_mb": 128.96875,
+    "rss_after_mb": 129.0
+  },
+  {
+    "label": "popularity_user_9381",
+    "elapsed_s": 0.0030592079274356365,
+    "rss_before_mb": 129.015625,
+    "rss_after_mb": 129.015625
+  },
+  {
+    "label": "exact_user_9381",
+    "elapsed_s": 0.007011292036622763,
+    "rss_before_mb": 129.015625,
+    "rss_after_mb": 129.125
+  },
+  {
+    "label": "popularity_user_9426",
+    "elapsed_s": 0.02098729182034731,
+    "rss_before_mb": 129.140625,
+    "rss_after_mb": 126.59375
+  },
+  {
+    "label": "exact_user_9426",
+    "elapsed_s": 0.016264707781374454,
+    "rss_before_mb": 126.59375,
+    "rss_after_mb": 123.046875
+  },
+  {
+    "label": "popularity_user_9627",
+    "elapsed_s": 0.00309758260846138,
+    "rss_before_mb": 123.046875,
+    "rss_after_mb": 123.046875
+  },
+  {
+    "label": "exact_user_9627",
+    "elapsed_s": 0.015039207879453897,
+    "rss_before_mb": 123.046875,
+    "rss_after_mb": 123.09375
+  },
+  {
+    "label": "popularity_user_10207",
+    "elapsed_s": 0.0027290419675409794,
+    "rss_before_mb": 123.09375,
+    "rss_after_mb": 123.09375
+  },
+  {
+    "label": "exact_user_10207",
+    "elapsed_s": 0.012384708039462566,
+    "rss_before_mb": 123.09375,
+    "rss_after_mb": 123.140625
+  },
+  {
+    "label": "popularity_user_11002",
+    "elapsed_s": 0.0028945826925337315,
+    "rss_before_mb": 123.15625,
+    "rss_after_mb": 126.390625
+  },
+  {
+    "label": "exact_user_11002",
+    "elapsed_s": 0.003725332673639059,
+    "rss_before_mb": 126.390625,
+    "rss_after_mb": 126.390625
+  },
+  {
+    "label": "popularity_user_11051",
+    "elapsed_s": 0.009245917201042175,
+    "rss_before_mb": 126.390625,
+    "rss_after_mb": 126.390625
+  },
+  {
+    "label": "exact_user_11051",
+    "elapsed_s": 0.015287583228200674,
+    "rss_before_mb": 126.390625,
+    "rss_after_mb": 126.875
+  },
+  {
+    "label": "popularity_user_11119",
+    "elapsed_s": 0.0039020832628011703,
+    "rss_before_mb": 126.890625,
+    "rss_after_mb": 126.890625
+  },
+  {
+    "label": "exact_user_11119",
+    "elapsed_s": 0.03843833273276687,
+    "rss_before_mb": 126.890625,
+    "rss_after_mb": 131.640625
+  },
+  {
+    "label": "popularity_user_11353",
+    "elapsed_s": 0.0036635841242969036,
+    "rss_before_mb": 131.640625,
+    "rss_after_mb": 133.765625
+  },
+  {
+    "label": "exact_user_11353",
+    "elapsed_s": 0.010746666695922613,
+    "rss_before_mb": 133.765625,
+    "rss_after_mb": 134.453125
+  },
+  {
+    "label": "popularity_user_11571",
+    "elapsed_s": 0.0038726660422980785,
+    "rss_before_mb": 134.453125,
+    "rss_after_mb": 139.515625
+  },
+  {
+    "label": "exact_user_11571",
+    "elapsed_s": 0.02459470834583044,
+    "rss_before_mb": 139.515625,
+    "rss_after_mb": 139.53125
+  },
+  {
+    "label": "popularity_user_11731",
+    "elapsed_s": 0.013195666018873453,
+    "rss_before_mb": 139.53125,
+    "rss_after_mb": 139.09375
+  },
+  {
+    "label": "exact_user_11731",
+    "elapsed_s": 0.012048542033880949,
+    "rss_before_mb": 139.09375,
+    "rss_after_mb": 139.734375
+  },
+  {
+    "label": "popularity_user_11810",
+    "elapsed_s": 0.0028090421110391617,
+    "rss_before_mb": 139.734375,
+    "rss_after_mb": 139.734375
+  },
+  {
+    "label": "exact_user_11810",
+    "elapsed_s": 0.007366416044533253,
+    "rss_before_mb": 139.734375,
+    "rss_after_mb": 139.75
+  },
+  {
+    "label": "popularity_user_11880",
+    "elapsed_s": 0.003138165920972824,
+    "rss_before_mb": 139.75,
+    "rss_after_mb": 139.75
+  },
+  {
+    "label": "exact_user_11880",
+    "elapsed_s": 0.010985459201037884,
+    "rss_before_mb": 139.75,
+    "rss_after_mb": 139.828125
+  },
+  {
+    "label": "popularity_user_12032",
+    "elapsed_s": 0.0028528752736747265,
+    "rss_before_mb": 139.828125,
+    "rss_after_mb": 139.828125
+  },
+  {
+    "label": "exact_user_12032",
+    "elapsed_s": 0.008740291930735111,
+    "rss_before_mb": 139.828125,
+    "rss_after_mb": 140.390625
+  },
+  {
+    "label": "popularity_user_12123",
+    "elapsed_s": 0.003289040643721819,
+    "rss_before_mb": 140.390625,
+    "rss_after_mb": 140.390625
+  },
+  {
+    "label": "exact_user_12123",
+    "elapsed_s": 0.00500854104757309,
+    "rss_before_mb": 140.390625,
+    "rss_after_mb": 140.40625
+  },
+  {
+    "label": "popularity_user_12171",
+    "elapsed_s": 0.0028317919932305813,
+    "rss_before_mb": 140.40625,
+    "rss_after_mb": 140.40625
+  },
+  {
+    "label": "exact_user_12171",
+    "elapsed_s": 0.007052415981888771,
+    "rss_before_mb": 140.40625,
+    "rss_after_mb": 142.5
+  },
+  {
+    "label": "popularity_user_12361",
+    "elapsed_s": 0.0027228337712585926,
+    "rss_before_mb": 142.5,
+    "rss_after_mb": 142.5
+  },
+  {
+    "label": "exact_user_12361",
+    "elapsed_s": 0.0010887500829994678,
+    "rss_before_mb": 142.5,
+    "rss_after_mb": 142.5
+  },
+  {
+    "label": "popularity_user_12938",
+    "elapsed_s": 0.003101042006164789,
+    "rss_before_mb": 142.5,
+    "rss_after_mb": 142.5
+  },
+  {
+    "label": "exact_user_12938",
+    "elapsed_s": 0.00907204207032919,
+    "rss_before_mb": 142.5,
+    "rss_after_mb": 143.703125
+  },
+  {
+    "label": "popularity_user_13991",
+    "elapsed_s": 0.004245541989803314,
+    "rss_before_mb": 143.734375,
+    "rss_after_mb": 143.734375
+  },
+  {
+    "label": "exact_user_13991",
+    "elapsed_s": 0.00988708296790719,
+    "rss_before_mb": 143.734375,
+    "rss_after_mb": 143.75
+  },
+  {
+    "label": "popularity_user_14175",
+    "elapsed_s": 0.0026828330010175705,
+    "rss_before_mb": 143.75,
+    "rss_after_mb": 143.75
+  },
+  {
+    "label": "exact_user_14175",
+    "elapsed_s": 0.008447709027677774,
+    "rss_before_mb": 143.75,
+    "rss_after_mb": 143.75
+  },
+  {
+    "label": "popularity_user_14405",
+    "elapsed_s": 0.0028503751382231712,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "exact_user_14405",
+    "elapsed_s": 0.006236042361706495,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "popularity_user_14426",
+    "elapsed_s": 0.002976417075842619,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "exact_user_14426",
+    "elapsed_s": 0.0032249591313302517,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "popularity_user_14648",
+    "elapsed_s": 0.0025182091630995274,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "exact_user_14648",
+    "elapsed_s": 0.004622041713446379,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "popularity_user_15320",
+    "elapsed_s": 0.002600249834358692,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "exact_user_15320",
+    "elapsed_s": 0.003507208079099655,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "popularity_user_15557",
+    "elapsed_s": 0.002470749896019697,
+    "rss_before_mb": 143.78125,
+    "rss_after_mb": 143.78125
+  },
+  {
+    "label": "exact_user_15557",
+    "elapsed_s": 0.008668582886457443,
+    "rss_before_mb": 143.78125,
+    "rss_after_mb": 143.78125
+  },
+  {
+    "label": "popularity_user_15608",
+    "elapsed_s": 0.0027560843154788017,
+    "rss_before_mb": 143.78125,
+    "rss_after_mb": 143.78125
+  },
+  {
+    "label": "exact_user_15608",
+    "elapsed_s": 0.007954583037644625,
+    "rss_before_mb": 143.78125,
+    "rss_after_mb": 143.8125
+  },
+  {
+    "label": "popularity_user_15795",
+    "elapsed_s": 0.0025332081131637096,
+    "rss_before_mb": 143.8125,
+    "rss_after_mb": 143.8125
+  },
+  {
+    "label": "exact_user_15795",
+    "elapsed_s": 0.010023207869380713,
+    "rss_before_mb": 143.8125,
+    "rss_after_mb": 143.8125
+  },
+  {
+    "label": "popularity_user_15818",
+    "elapsed_s": 0.0027577499859035015,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.828125
+  },
+  {
+    "label": "exact_user_15818",
+    "elapsed_s": 0.0020212912932038307,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.828125
+  },
+  {
+    "label": "popularity_user_15831",
+    "elapsed_s": 0.0027810409665107727,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.828125
+  },
+  {
+    "label": "exact_user_15831",
+    "elapsed_s": 0.0029805409722030163,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.828125
+  },
+  {
+    "label": "popularity_user_16464",
+    "elapsed_s": 0.0025741667486727238,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.828125
+  },
+  {
+    "label": "exact_user_16464",
+    "elapsed_s": 0.005586792249232531,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.828125
+  },
+  {
+    "label": "popularity_user_16551",
+    "elapsed_s": 0.0025326660834252834,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.828125
+  },
+  {
+    "label": "exact_user_16551",
+    "elapsed_s": 0.0028665000572800636,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.828125
+  },
+  {
+    "label": "popularity_user_16828",
+    "elapsed_s": 0.002699458971619606,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.828125
+  },
+  {
+    "label": "exact_user_16828",
+    "elapsed_s": 0.006675667129456997,
+    "rss_before_mb": 143.828125,
+    "rss_after_mb": 143.859375
+  },
+  {
+    "label": "popularity_user_17053",
+    "elapsed_s": 0.0028802077285945415,
+    "rss_before_mb": 143.875,
+    "rss_after_mb": 143.875
+  },
+  {
+    "label": "exact_user_17053",
+    "elapsed_s": 0.0008627497591078281,
+    "rss_before_mb": 143.875,
+    "rss_after_mb": 143.875
+  },
+  {
+    "label": "popularity_user_17558",
+    "elapsed_s": 0.002774124965071678,
+    "rss_before_mb": 143.875,
+    "rss_after_mb": 143.875
+  },
+  {
+    "label": "exact_user_17558",
+    "elapsed_s": 0.006872208323329687,
+    "rss_before_mb": 143.875,
+    "rss_after_mb": 143.90625
+  },
+  {
+    "label": "popularity_user_17719",
+    "elapsed_s": 0.002598749939352274,
+    "rss_before_mb": 143.90625,
+    "rss_after_mb": 143.90625
+  },
+  {
+    "label": "exact_user_17719",
+    "elapsed_s": 0.001962583977729082,
+    "rss_before_mb": 143.90625,
+    "rss_after_mb": 143.9375
+  },
+  {
+    "label": "popularity_user_17914",
+    "elapsed_s": 0.0026724589988589287,
+    "rss_before_mb": 143.953125,
+    "rss_after_mb": 143.953125
+  },
+  {
+    "label": "exact_user_17914",
+    "elapsed_s": 0.004645333159714937,
+    "rss_before_mb": 143.953125,
+    "rss_after_mb": 144.09375
+  },
+  {
+    "label": "popularity_user_17940",
+    "elapsed_s": 0.0025163330137729645,
+    "rss_before_mb": 144.109375,
+    "rss_after_mb": 144.109375
+  },
+  {
+    "label": "exact_user_17940",
+    "elapsed_s": 0.0030005420558154583,
+    "rss_before_mb": 144.109375,
+    "rss_after_mb": 144.109375
+  },
+  {
+    "label": "popularity_user_18056",
+    "elapsed_s": 0.0036863749846816063,
+    "rss_before_mb": 144.125,
+    "rss_after_mb": 144.125
+  },
+  {
+    "label": "exact_user_18056",
+    "elapsed_s": 0.00458183279260993,
+    "rss_before_mb": 144.125,
+    "rss_after_mb": 144.015625
+  },
+  {
+    "label": "popularity_user_18105",
+    "elapsed_s": 0.0029166247695684433,
+    "rss_before_mb": 144.015625,
+    "rss_after_mb": 144.609375
+  },
+  {
+    "label": "exact_user_18105",
+    "elapsed_s": 0.005482125096023083,
+    "rss_before_mb": 144.609375,
+    "rss_after_mb": 144.84375
+  },
+  {
+    "label": "popularity_user_19093",
+    "elapsed_s": 0.0023960419930517673,
+    "rss_before_mb": 144.859375,
+    "rss_after_mb": 144.859375
+  },
+  {
+    "label": "exact_user_19093",
+    "elapsed_s": 0.0034958338364958763,
+    "rss_before_mb": 144.859375,
+    "rss_after_mb": 144.90625
+  },
+  {
+    "label": "popularity_user_19462",
+    "elapsed_s": 0.0024829162284731865,
+    "rss_before_mb": 144.90625,
+    "rss_after_mb": 144.90625
+  },
+  {
+    "label": "exact_user_19462",
+    "elapsed_s": 0.004262375179678202,
+    "rss_before_mb": 144.90625,
+    "rss_after_mb": 145.015625
+  },
+  {
+    "label": "popularity_user_19902",
+    "elapsed_s": 0.01104516675695777,
+    "rss_before_mb": 145.015625,
+    "rss_after_mb": 150.046875
+  },
+  {
+    "label": "exact_user_19902",
+    "elapsed_s": 0.026717042084783316,
+    "rss_before_mb": 150.046875,
+    "rss_after_mb": 145.453125
+  },
+  {
+    "label": "popularity_user_19954",
+    "elapsed_s": 0.003167250193655491,
+    "rss_before_mb": 145.46875,
+    "rss_after_mb": 145.46875
+  },
+  {
+    "label": "exact_user_19954",
+    "elapsed_s": 0.015652542002499104,
+    "rss_before_mb": 145.46875,
+    "rss_after_mb": 145.53125
+  },
+  {
+    "label": "popularity_user_20750",
+    "elapsed_s": 0.011647707782685757,
+    "rss_before_mb": 145.546875,
+    "rss_after_mb": 135.25
+  },
+  {
+    "label": "exact_user_20750",
+    "elapsed_s": 0.005975124891847372,
+    "rss_before_mb": 135.015625,
+    "rss_after_mb": 134.75
+  },
+  {
+    "label": "popularity_user_20930",
+    "elapsed_s": 0.00927579216659069,
+    "rss_before_mb": 134.75,
+    "rss_after_mb": 135.3125
+  },
+  {
+    "label": "exact_user_20930",
+    "elapsed_s": 0.02121145837008953,
+    "rss_before_mb": 135.3125,
+    "rss_after_mb": 121.671875
+  },
+  {
+    "label": "popularity_user_21014",
+    "elapsed_s": 0.005061792209744453,
+    "rss_before_mb": 121.671875,
+    "rss_after_mb": 126.359375
+  },
+  {
+    "label": "exact_user_21014",
+    "elapsed_s": 0.008414666168391705,
+    "rss_before_mb": 126.359375,
+    "rss_after_mb": 122.890625
+  },
+  {
+    "label": "popularity_user_21540",
+    "elapsed_s": 0.007787792012095451,
+    "rss_before_mb": 122.890625,
+    "rss_after_mb": 126.734375
+  },
+  {
+    "label": "exact_user_21540",
+    "elapsed_s": 0.01379266707226634,
+    "rss_before_mb": 126.734375,
+    "rss_after_mb": 127.6875
+  },
+  {
+    "label": "popularity_user_21631",
+    "elapsed_s": 0.002843291964381933,
+    "rss_before_mb": 127.6875,
+    "rss_after_mb": 127.6875
+  },
+  {
+    "label": "exact_user_21631",
+    "elapsed_s": 0.005112832877784967,
+    "rss_before_mb": 127.6875,
+    "rss_after_mb": 129.28125
+  },
+  {
+    "label": "popularity_user_22100",
+    "elapsed_s": 0.0026422501541674137,
+    "rss_before_mb": 129.28125,
+    "rss_after_mb": 133.3125
+  },
+  {
+    "label": "exact_user_22100",
+    "elapsed_s": 0.005081582814455032,
+    "rss_before_mb": 133.3125,
+    "rss_after_mb": 133.3125
+  },
+  {
+    "label": "popularity_user_22291",
+    "elapsed_s": 0.0027565830387175083,
+    "rss_before_mb": 133.3125,
+    "rss_after_mb": 133.3125
+  },
+  {
+    "label": "exact_user_22291",
+    "elapsed_s": 0.0057736667804419994,
+    "rss_before_mb": 133.3125,
+    "rss_after_mb": 134.8125
+  },
+  {
+    "label": "popularity_user_22652",
+    "elapsed_s": 0.0025878334417939186,
+    "rss_before_mb": 134.8125,
+    "rss_after_mb": 134.8125
+  },
+  {
+    "label": "exact_user_22652",
+    "elapsed_s": 0.00686341617256403,
+    "rss_before_mb": 134.8125,
+    "rss_after_mb": 135.28125
+  },
+  {
+    "label": "popularity_user_23001",
+    "elapsed_s": 0.0027476660907268524,
+    "rss_before_mb": 135.296875,
+    "rss_after_mb": 135.296875
+  },
+  {
+    "label": "exact_user_23001",
+    "elapsed_s": 0.010010707657784224,
+    "rss_before_mb": 135.296875,
+    "rss_after_mb": 135.390625
+  },
+  {
+    "label": "popularity_user_23037",
+    "elapsed_s": 0.0027632503770291805,
+    "rss_before_mb": 135.40625,
+    "rss_after_mb": 135.40625
+  },
+  {
+    "label": "exact_user_23037",
+    "elapsed_s": 0.00450145872309804,
+    "rss_before_mb": 135.40625,
+    "rss_after_mb": 135.421875
+  },
+  {
+    "label": "popularity_user_23410",
+    "elapsed_s": 0.002707208041101694,
+    "rss_before_mb": 135.421875,
+    "rss_after_mb": 138.421875
+  },
+  {
+    "label": "exact_user_23410",
+    "elapsed_s": 0.008614083286374807,
+    "rss_before_mb": 138.421875,
+    "rss_after_mb": 138.453125
+  },
+  {
+    "label": "popularity_user_23885",
+    "elapsed_s": 0.002871165983378887,
+    "rss_before_mb": 138.46875,
+    "rss_after_mb": 138.46875
+  },
+  {
+    "label": "exact_user_23885",
+    "elapsed_s": 0.0034448751248419285,
+    "rss_before_mb": 138.46875,
+    "rss_after_mb": 138.46875
+  },
+  {
+    "label": "popularity_user_24059",
+    "elapsed_s": 0.003945417236536741,
+    "rss_before_mb": 138.46875,
+    "rss_after_mb": 138.46875
+  },
+  {
+    "label": "exact_user_24059",
+    "elapsed_s": 0.0034362501464784145,
+    "rss_before_mb": 138.46875,
+    "rss_after_mb": 138.46875
+  },
+  {
+    "label": "popularity_user_24218",
+    "elapsed_s": 0.0027623330242931843,
+    "rss_before_mb": 138.46875,
+    "rss_after_mb": 138.46875
+  },
+  {
+    "label": "exact_user_24218",
+    "elapsed_s": 0.0037918747402727604,
+    "rss_before_mb": 138.46875,
+    "rss_after_mb": 138.46875
+  },
+  {
+    "label": "popularity_user_24295",
+    "elapsed_s": 0.002830584067851305,
+    "rss_before_mb": 138.46875,
+    "rss_after_mb": 138.46875
+  },
+  {
+    "label": "exact_user_24295",
+    "elapsed_s": 0.005467790644615889,
+    "rss_before_mb": 138.46875,
+    "rss_after_mb": 138.46875
+  },
+  {
+    "label": "popularity_user_24587",
+    "elapsed_s": 0.0031797923147678375,
+    "rss_before_mb": 138.46875,
+    "rss_after_mb": 138.484375
+  },
+  {
+    "label": "exact_user_24587",
+    "elapsed_s": 0.00488012470304966,
+    "rss_before_mb": 138.484375,
+    "rss_after_mb": 138.515625
+  },
+  {
+    "label": "popularity_user_24686",
+    "elapsed_s": 0.0026173749938607216,
+    "rss_before_mb": 138.515625,
+    "rss_after_mb": 138.515625
+  },
+  {
+    "label": "exact_user_24686",
+    "elapsed_s": 0.007277207914739847,
+    "rss_before_mb": 138.515625,
+    "rss_after_mb": 138.515625
+  },
+  {
+    "label": "popularity_user_25067",
+    "elapsed_s": 0.006158583331853151,
+    "rss_before_mb": 138.515625,
+    "rss_after_mb": 135.578125
+  },
+  {
+    "label": "exact_user_25067",
+    "elapsed_s": 0.0033771670423448086,
+    "rss_before_mb": 135.578125,
+    "rss_after_mb": 135.9375
+  },
+  {
+    "label": "popularity_user_25715",
+    "elapsed_s": 0.0025538341142237186,
+    "rss_before_mb": 135.953125,
+    "rss_after_mb": 136.15625
+  },
+  {
+    "label": "exact_user_25715",
+    "elapsed_s": 0.010650708340108395,
+    "rss_before_mb": 136.15625,
+    "rss_after_mb": 136.234375
+  },
+  {
+    "label": "popularity_user_26030",
+    "elapsed_s": 0.002477792091667652,
+    "rss_before_mb": 136.234375,
+    "rss_after_mb": 136.234375
+  },
+  {
+    "label": "exact_user_26030",
+    "elapsed_s": 0.004380041733384132,
+    "rss_before_mb": 136.234375,
+    "rss_after_mb": 136.234375
+  },
+  {
+    "label": "popularity_user_26082",
+    "elapsed_s": 0.0026235003024339676,
+    "rss_before_mb": 136.234375,
+    "rss_after_mb": 136.796875
+  },
+  {
+    "label": "exact_user_26082",
+    "elapsed_s": 0.008901083376258612,
+    "rss_before_mb": 136.796875,
+    "rss_after_mb": 137.28125
+  },
+  {
+    "label": "popularity_user_26269",
+    "elapsed_s": 0.002533583901822567,
+    "rss_before_mb": 137.28125,
+    "rss_after_mb": 137.28125
+  },
+  {
+    "label": "exact_user_26269",
+    "elapsed_s": 0.0005449582822620869,
+    "rss_before_mb": 137.28125,
+    "rss_after_mb": 137.28125
+  },
+  {
+    "label": "popularity_user_26473",
+    "elapsed_s": 0.0025815418921411037,
+    "rss_before_mb": 137.28125,
+    "rss_after_mb": 137.28125
+  },
+  {
+    "label": "exact_user_26473",
+    "elapsed_s": 0.003931249957531691,
+    "rss_before_mb": 137.28125,
+    "rss_after_mb": 137.28125
+  },
+  {
+    "label": "popularity_user_26517",
+    "elapsed_s": 0.0024160421453416348,
+    "rss_before_mb": 137.28125,
+    "rss_after_mb": 137.28125
+  },
+  {
+    "label": "exact_user_26517",
+    "elapsed_s": 0.004052834119647741,
+    "rss_before_mb": 137.28125,
+    "rss_after_mb": 138.40625
+  },
+  {
+    "label": "popularity_user_26530",
+    "elapsed_s": 0.0026375832967460155,
+    "rss_before_mb": 138.421875,
+    "rss_after_mb": 138.421875
+  },
+  {
+    "label": "exact_user_26530",
+    "elapsed_s": 0.008350292220711708,
+    "rss_before_mb": 138.421875,
+    "rss_after_mb": 139.40625
+  },
+  {
+    "label": "popularity_user_26706",
+    "elapsed_s": 0.0025242906995117664,
+    "rss_before_mb": 139.40625,
+    "rss_after_mb": 139.40625
+  },
+  {
+    "label": "exact_user_26706",
+    "elapsed_s": 0.0010703331790864468,
+    "rss_before_mb": 139.40625,
+    "rss_after_mb": 139.40625
+  },
+  {
+    "label": "popularity_user_26747",
+    "elapsed_s": 0.0025527500547468662,
+    "rss_before_mb": 139.421875,
+    "rss_after_mb": 139.421875
+  },
+  {
+    "label": "exact_user_26747",
+    "elapsed_s": 0.00478720897808671,
+    "rss_before_mb": 139.421875,
+    "rss_after_mb": 139.421875
+  },
+  {
+    "label": "popularity_user_26781",
+    "elapsed_s": 0.0025753751397132874,
+    "rss_before_mb": 139.4375,
+    "rss_after_mb": 139.4375
+  },
+  {
+    "label": "exact_user_26781",
+    "elapsed_s": 0.005341417156159878,
+    "rss_before_mb": 139.4375,
+    "rss_after_mb": 139.4375
+  },
+  {
+    "label": "popularity_user_26868",
+    "elapsed_s": 0.002528917044401169,
+    "rss_before_mb": 139.4375,
+    "rss_after_mb": 139.4375
+  },
+  {
+    "label": "exact_user_26868",
+    "elapsed_s": 0.003765583038330078,
+    "rss_before_mb": 139.4375,
+    "rss_after_mb": 139.578125
+  },
+  {
+    "label": "popularity_user_26927",
+    "elapsed_s": 0.0025106659159064293,
+    "rss_before_mb": 139.578125,
+    "rss_after_mb": 139.578125
+  },
+  {
+    "label": "exact_user_26927",
+    "elapsed_s": 0.0024457499384880066,
+    "rss_before_mb": 139.578125,
+    "rss_after_mb": 139.578125
+  },
+  {
+    "label": "popularity_user_27039",
+    "elapsed_s": 0.002633209340274334,
+    "rss_before_mb": 139.578125,
+    "rss_after_mb": 139.578125
+  },
+  {
+    "label": "exact_user_27039",
+    "elapsed_s": 0.0027491250075399876,
+    "rss_before_mb": 139.578125,
+    "rss_after_mb": 139.578125
+  },
+  {
+    "label": "popularity_user_27315",
+    "elapsed_s": 0.002493124920874834,
+    "rss_before_mb": 139.59375,
+    "rss_after_mb": 139.59375
+  },
+  {
+    "label": "exact_user_27315",
+    "elapsed_s": 0.005769082810729742,
+    "rss_before_mb": 139.59375,
+    "rss_after_mb": 139.59375
+  },
+  {
+    "label": "popularity_user_27559",
+    "elapsed_s": 0.0024100420996546745,
+    "rss_before_mb": 139.59375,
+    "rss_after_mb": 139.59375
+  },
+  {
+    "label": "exact_user_27559",
+    "elapsed_s": 0.01013908302411437,
+    "rss_before_mb": 139.59375,
+    "rss_after_mb": 139.59375
+  },
+  {
+    "label": "popularity_user_27732",
+    "elapsed_s": 0.002948957961052656,
+    "rss_before_mb": 139.59375,
+    "rss_after_mb": 139.59375
+  },
+  {
+    "label": "exact_user_27732",
+    "elapsed_s": 0.0038474579341709614,
+    "rss_before_mb": 139.59375,
+    "rss_after_mb": 139.59375
+  },
+  {
+    "label": "popularity_user_27954",
+    "elapsed_s": 0.0026582921855151653,
+    "rss_before_mb": 139.59375,
+    "rss_after_mb": 139.59375
+  },
+  {
+    "label": "exact_user_27954",
+    "elapsed_s": 0.0007763337343931198,
+    "rss_before_mb": 139.59375,
+    "rss_after_mb": 139.59375
+  },
+  {
+    "label": "popularity_user_28087",
+    "elapsed_s": 0.004770792089402676,
+    "rss_before_mb": 139.609375,
+    "rss_after_mb": 139.609375
+  },
+  {
+    "label": "exact_user_28087",
+    "elapsed_s": 0.0009342501871287823,
+    "rss_before_mb": 139.609375,
+    "rss_after_mb": 139.625
+  },
+  {
+    "label": "popularity_user_28202",
+    "elapsed_s": 0.0027079591527581215,
+    "rss_before_mb": 139.625,
+    "rss_after_mb": 139.625
+  },
+  {
+    "label": "exact_user_28202",
+    "elapsed_s": 0.005749084055423737,
+    "rss_before_mb": 139.625,
+    "rss_after_mb": 139.625
+  },
+  {
+    "label": "popularity_user_28437",
+    "elapsed_s": 0.0034312084317207336,
+    "rss_before_mb": 139.625,
+    "rss_after_mb": 139.625
+  },
+  {
+    "label": "exact_user_28437",
+    "elapsed_s": 0.0015927921049296856,
+    "rss_before_mb": 139.625,
+    "rss_after_mb": 139.625
+  },
+  {
+    "label": "popularity_user_28660",
+    "elapsed_s": 0.0033663748763501644,
+    "rss_before_mb": 139.625,
+    "rss_after_mb": 139.625
+  },
+  {
+    "label": "exact_user_28660",
+    "elapsed_s": 0.00895733293145895,
+    "rss_before_mb": 139.625,
+    "rss_after_mb": 139.671875
+  },
+  {
+    "label": "popularity_user_29003",
+    "elapsed_s": 0.003040124662220478,
+    "rss_before_mb": 139.671875,
+    "rss_after_mb": 139.671875
+  },
+  {
+    "label": "exact_user_29003",
+    "elapsed_s": 0.009049541782587767,
+    "rss_before_mb": 139.671875,
+    "rss_after_mb": 139.71875
+  },
+  {
+    "label": "popularity_user_29112",
+    "elapsed_s": 0.002822332549840212,
+    "rss_before_mb": 139.71875,
+    "rss_after_mb": 139.71875
+  },
+  {
+    "label": "exact_user_29112",
+    "elapsed_s": 0.002905250061303377,
+    "rss_before_mb": 139.71875,
+    "rss_after_mb": 139.71875
+  },
+  {
+    "label": "popularity_user_29194",
+    "elapsed_s": 0.00274841720238328,
+    "rss_before_mb": 139.734375,
+    "rss_after_mb": 139.734375
+  },
+  {
+    "label": "exact_user_29194",
+    "elapsed_s": 0.005563667044043541,
+    "rss_before_mb": 139.734375,
+    "rss_after_mb": 142.375
+  },
+  {
+    "label": "popularity_user_29525",
+    "elapsed_s": 0.002829959150403738,
+    "rss_before_mb": 142.375,
+    "rss_after_mb": 142.375
+  },
+  {
+    "label": "exact_user_29525",
+    "elapsed_s": 0.000954959075897932,
+    "rss_before_mb": 142.375,
+    "rss_after_mb": 142.375
+  },
+  {
+    "label": "popularity_user_29769",
+    "elapsed_s": 0.003026166930794716,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "exact_user_29769",
+    "elapsed_s": 0.0035963747650384903,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "popularity_user_29835",
+    "elapsed_s": 0.002754165790975094,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "exact_user_29835",
+    "elapsed_s": 0.004767250269651413,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "popularity_user_30081",
+    "elapsed_s": 0.002563874702900648,
+    "rss_before_mb": 142.40625,
+    "rss_after_mb": 142.40625
+  },
+  {
+    "label": "exact_user_30081",
+    "elapsed_s": 0.003418250009417534,
+    "rss_before_mb": 142.40625,
+    "rss_after_mb": 142.4375
+  },
+  {
+    "label": "popularity_user_30183",
+    "elapsed_s": 0.0026071248576045036,
+    "rss_before_mb": 142.4375,
+    "rss_after_mb": 142.4375
+  },
+  {
+    "label": "exact_user_30183",
+    "elapsed_s": 0.0009206659160554409,
+    "rss_before_mb": 142.4375,
+    "rss_after_mb": 142.4375
+  },
+  {
+    "label": "popularity_user_30199",
+    "elapsed_s": 0.0026457076892256737,
+    "rss_before_mb": 142.4375,
+    "rss_after_mb": 142.4375
+  },
+  {
+    "label": "exact_user_30199",
+    "elapsed_s": 0.0018542082980275154,
+    "rss_before_mb": 142.4375,
+    "rss_after_mb": 142.4375
+  },
+  {
+    "label": "popularity_user_30308",
+    "elapsed_s": 0.002555292099714279,
+    "rss_before_mb": 142.4375,
+    "rss_after_mb": 142.4375
+  },
+  {
+    "label": "exact_user_30308",
+    "elapsed_s": 0.005701582878828049,
+    "rss_before_mb": 142.4375,
+    "rss_after_mb": 142.71875
+  },
+  {
+    "label": "popularity_user_30324",
+    "elapsed_s": 0.0024755001068115234,
+    "rss_before_mb": 142.71875,
+    "rss_after_mb": 142.71875
+  },
+  {
+    "label": "exact_user_30324",
+    "elapsed_s": 0.007449000142514706,
+    "rss_before_mb": 142.71875,
+    "rss_after_mb": 142.71875
+  },
+  {
+    "label": "popularity_user_30531",
+    "elapsed_s": 0.003290916793048382,
+    "rss_before_mb": 142.703125,
+    "rss_after_mb": 142.203125
+  },
+  {
+    "label": "exact_user_30531",
+    "elapsed_s": 0.010799375362694263,
+    "rss_before_mb": 142.203125,
+    "rss_after_mb": 142.21875
+  },
+  {
+    "label": "popularity_user_30575",
+    "elapsed_s": 0.003021291922777891,
+    "rss_before_mb": 142.21875,
+    "rss_after_mb": 142.21875
+  },
+  {
+    "label": "exact_user_30575",
+    "elapsed_s": 0.0013986658304929733,
+    "rss_before_mb": 142.21875,
+    "rss_after_mb": 142.21875
+  },
+  {
+    "label": "popularity_user_30670",
+    "elapsed_s": 0.0028129173442721367,
+    "rss_before_mb": 142.21875,
+    "rss_after_mb": 142.21875
+  },
+  {
+    "label": "exact_user_30670",
+    "elapsed_s": 0.011990833096206188,
+    "rss_before_mb": 142.21875,
+    "rss_after_mb": 142.25
+  },
+  {
+    "label": "popularity_user_31059",
+    "elapsed_s": 0.002702374942600727,
+    "rss_before_mb": 142.25,
+    "rss_after_mb": 142.25
+  },
+  {
+    "label": "exact_user_31059",
+    "elapsed_s": 0.0027443747967481613,
+    "rss_before_mb": 142.25,
+    "rss_after_mb": 142.25
+  },
+  {
+    "label": "popularity_user_31262",
+    "elapsed_s": 0.002682083286345005,
+    "rss_before_mb": 142.25,
+    "rss_after_mb": 142.25
+  },
+  {
+    "label": "exact_user_31262",
+    "elapsed_s": 0.0017911670729517937,
+    "rss_before_mb": 142.25,
+    "rss_after_mb": 142.25
+  },
+  {
+    "label": "popularity_user_31571",
+    "elapsed_s": 0.002641125116497278,
+    "rss_before_mb": 142.265625,
+    "rss_after_mb": 142.265625
+  },
+  {
+    "label": "exact_user_31571",
+    "elapsed_s": 0.003780708182603121,
+    "rss_before_mb": 142.265625,
+    "rss_after_mb": 142.265625
+  },
+  {
+    "label": "popularity_user_31974",
+    "elapsed_s": 0.0025479160249233246,
+    "rss_before_mb": 142.28125,
+    "rss_after_mb": 142.28125
+  },
+  {
+    "label": "exact_user_31974",
+    "elapsed_s": 0.005740916822105646,
+    "rss_before_mb": 142.28125,
+    "rss_after_mb": 142.28125
+  },
+  {
+    "label": "popularity_user_32232",
+    "elapsed_s": 0.0026221671141684055,
+    "rss_before_mb": 142.28125,
+    "rss_after_mb": 142.28125
+  },
+  {
+    "label": "exact_user_32232",
+    "elapsed_s": 0.004653041251003742,
+    "rss_before_mb": 142.28125,
+    "rss_after_mb": 142.296875
+  },
+  {
+    "label": "popularity_user_32496",
+    "elapsed_s": 0.00250691594555974,
+    "rss_before_mb": 142.296875,
+    "rss_after_mb": 142.296875
+  },
+  {
+    "label": "exact_user_32496",
+    "elapsed_s": 0.010135207790881395,
+    "rss_before_mb": 142.296875,
+    "rss_after_mb": 142.375
+  },
+  {
+    "label": "popularity_user_32549",
+    "elapsed_s": 0.0025879577733576298,
+    "rss_before_mb": 142.375,
+    "rss_after_mb": 142.375
+  },
+  {
+    "label": "exact_user_32549",
+    "elapsed_s": 0.005751667078584433,
+    "rss_before_mb": 142.375,
+    "rss_after_mb": 142.375
+  },
+  {
+    "label": "popularity_user_32763",
+    "elapsed_s": 0.0025502918288111687,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "exact_user_32763",
+    "elapsed_s": 0.006040457636117935,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "popularity_user_33840",
+    "elapsed_s": 0.00244695832952857,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "exact_user_33840",
+    "elapsed_s": 0.0031565423123538494,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "popularity_user_33912",
+    "elapsed_s": 0.002527375239878893,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "exact_user_33912",
+    "elapsed_s": 0.003001582808792591,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "popularity_user_33934",
+    "elapsed_s": 0.003376500215381384,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 142.390625
+  },
+  {
+    "label": "exact_user_33934",
+    "elapsed_s": 0.008445375133305788,
+    "rss_before_mb": 142.390625,
+    "rss_after_mb": 141.734375
+  },
+  {
+    "label": "popularity_user_34070",
+    "elapsed_s": 0.0027588331140577793,
+    "rss_before_mb": 140.234375,
+    "rss_after_mb": 137.03125
+  },
+  {
+    "label": "exact_user_34070",
+    "elapsed_s": 0.002291542012244463,
+    "rss_before_mb": 137.03125,
+    "rss_after_mb": 129.46875
+  },
+  {
+    "label": "popularity_user_34301",
+    "elapsed_s": 0.0026534171774983406,
+    "rss_before_mb": 129.484375,
+    "rss_after_mb": 129.484375
+  },
+  {
+    "label": "exact_user_34301",
+    "elapsed_s": 0.004620791878551245,
+    "rss_before_mb": 129.484375,
+    "rss_after_mb": 129.484375
+  },
+  {
+    "label": "popularity_user_34464",
+    "elapsed_s": 0.0027035828679800034,
+    "rss_before_mb": 129.5,
+    "rss_after_mb": 129.5
+  },
+  {
+    "label": "exact_user_34464",
+    "elapsed_s": 0.004771459382027388,
+    "rss_before_mb": 129.5,
+    "rss_after_mb": 129.578125
+  },
+  {
+    "label": "popularity_user_35732",
+    "elapsed_s": 0.0027051251381635666,
+    "rss_before_mb": 129.578125,
+    "rss_after_mb": 129.578125
+  },
+  {
+    "label": "exact_user_35732",
+    "elapsed_s": 0.003209332935512066,
+    "rss_before_mb": 129.578125,
+    "rss_after_mb": 129.59375
+  },
+  {
+    "label": "popularity_user_35752",
+    "elapsed_s": 0.0027590827085077763,
+    "rss_before_mb": 129.59375,
+    "rss_after_mb": 129.59375
+  },
+  {
+    "label": "exact_user_35752",
+    "elapsed_s": 0.00032458314672112465,
+    "rss_before_mb": 129.59375,
+    "rss_after_mb": 129.59375
+  },
+  {
+    "label": "popularity_user_35843",
+    "elapsed_s": 0.0027673328295350075,
+    "rss_before_mb": 129.59375,
+    "rss_after_mb": 129.59375
+  },
+  {
+    "label": "exact_user_35843",
+    "elapsed_s": 0.0028970842249691486,
+    "rss_before_mb": 129.59375,
+    "rss_after_mb": 129.609375
+  },
+  {
+    "label": "popularity_user_35948",
+    "elapsed_s": 0.0030068750493228436,
+    "rss_before_mb": 129.609375,
+    "rss_after_mb": 129.609375
+  },
+  {
+    "label": "exact_user_35948",
+    "elapsed_s": 0.0034760418348014355,
+    "rss_before_mb": 129.609375,
+    "rss_after_mb": 129.609375
+  },
+  {
+    "label": "popularity_user_37321",
+    "elapsed_s": 0.0027073747478425503,
+    "rss_before_mb": 129.625,
+    "rss_after_mb": 130.84375
+  },
+  {
+    "label": "exact_user_37321",
+    "elapsed_s": 0.00033679092302918434,
+    "rss_before_mb": 130.84375,
+    "rss_after_mb": 130.84375
+  },
+  {
+    "label": "popularity_user_38341",
+    "elapsed_s": 0.0028510000556707382,
+    "rss_before_mb": 130.84375,
+    "rss_after_mb": 130.84375
+  },
+  {
+    "label": "exact_user_38341",
+    "elapsed_s": 0.0057069999165833,
+    "rss_before_mb": 130.84375,
+    "rss_after_mb": 130.875
+  },
+  {
+    "label": "popularity_user_38813",
+    "elapsed_s": 0.002662000246345997,
+    "rss_before_mb": 130.875,
+    "rss_after_mb": 130.875
+  },
+  {
+    "label": "exact_user_38813",
+    "elapsed_s": 0.0026669162325561047,
+    "rss_before_mb": 130.875,
+    "rss_after_mb": 130.875
+  },
+  {
+    "label": "popularity_user_39005",
+    "elapsed_s": 0.0027429996989667416,
+    "rss_before_mb": 130.890625,
+    "rss_after_mb": 130.890625
+  },
+  {
+    "label": "exact_user_39005",
+    "elapsed_s": 0.0015062917955219746,
+    "rss_before_mb": 130.890625,
+    "rss_after_mb": 130.890625
+  },
+  {
+    "label": "popularity_user_39140",
+    "elapsed_s": 0.0026955828070640564,
+    "rss_before_mb": 130.890625,
+    "rss_after_mb": 130.890625
+  },
+  {
+    "label": "exact_user_39140",
+    "elapsed_s": 0.0020775417797267437,
+    "rss_before_mb": 130.890625,
+    "rss_after_mb": 130.890625
+  },
+  {
+    "label": "popularity_user_39232",
+    "elapsed_s": 0.0027869590558111668,
+    "rss_before_mb": 130.90625,
+    "rss_after_mb": 130.90625
+  },
+  {
+    "label": "exact_user_39232",
+    "elapsed_s": 0.005036375019699335,
+    "rss_before_mb": 130.90625,
+    "rss_after_mb": 131.0
+  },
+  {
+    "label": "popularity_user_40190",
+    "elapsed_s": 0.0027955002151429653,
+    "rss_before_mb": 131.03125,
+    "rss_after_mb": 131.03125
+  },
+  {
+    "label": "exact_user_40190",
+    "elapsed_s": 0.0012709591537714005,
+    "rss_before_mb": 131.03125,
+    "rss_after_mb": 131.03125
+  },
+  {
+    "label": "popularity_user_40918",
+    "elapsed_s": 0.0071715423837304115,
+    "rss_before_mb": 131.03125,
+    "rss_after_mb": 129.4375
+  },
+  {
+    "label": "exact_user_40918",
+    "elapsed_s": 0.0018589156679809093,
+    "rss_before_mb": 129.4375,
+    "rss_after_mb": 124.53125
+  },
+  {
+    "label": "popularity_user_40931",
+    "elapsed_s": 0.0030643329955637455,
+    "rss_before_mb": 124.53125,
+    "rss_after_mb": 124.6875
+  },
+  {
+    "label": "exact_user_40931",
+    "elapsed_s": 0.002603499684482813,
+    "rss_before_mb": 124.6875,
+    "rss_after_mb": 124.6875
+  },
+  {
+    "label": "popularity_user_41656",
+    "elapsed_s": 0.0030681248754262924,
+    "rss_before_mb": 124.6875,
+    "rss_after_mb": 124.6875
+  },
+  {
+    "label": "exact_user_41656",
+    "elapsed_s": 0.002308458089828491,
+    "rss_before_mb": 124.6875,
+    "rss_after_mb": 124.6875
+  },
+  {
+    "label": "popularity_user_41939",
+    "elapsed_s": 0.0031334590166807175,
+    "rss_before_mb": 124.6875,
+    "rss_after_mb": 125.125
+  },
+  {
+    "label": "exact_user_41939",
+    "elapsed_s": 0.005578333046287298,
+    "rss_before_mb": 125.125,
+    "rss_after_mb": 125.125
+  },
+  {
+    "label": "popularity_user_42019",
+    "elapsed_s": 0.002884957939386368,
+    "rss_before_mb": 125.125,
+    "rss_after_mb": 127.578125
+  },
+  {
+    "label": "exact_user_42019",
+    "elapsed_s": 0.00348650012165308,
+    "rss_before_mb": 127.578125,
+    "rss_after_mb": 127.609375
+  },
+  {
+    "label": "popularity_user_42510",
+    "elapsed_s": 0.002646874636411667,
+    "rss_before_mb": 127.625,
+    "rss_after_mb": 127.625
+  },
+  {
+    "label": "exact_user_42510",
+    "elapsed_s": 0.001572625245898962,
+    "rss_before_mb": 127.625,
+    "rss_after_mb": 127.625
+  },
+  {
+    "label": "popularity_user_42655",
+    "elapsed_s": 0.0027331672608852386,
+    "rss_before_mb": 127.640625,
+    "rss_after_mb": 127.640625
+  },
+  {
+    "label": "exact_user_42655",
+    "elapsed_s": 0.008456915616989136,
+    "rss_before_mb": 127.640625,
+    "rss_after_mb": 127.734375
+  },
+  {
+    "label": "popularity_user_43290",
+    "elapsed_s": 0.002671500202268362,
+    "rss_before_mb": 127.734375,
+    "rss_after_mb": 127.734375
+  },
+  {
+    "label": "exact_user_43290",
+    "elapsed_s": 0.0063242497853934765,
+    "rss_before_mb": 127.734375,
+    "rss_after_mb": 127.734375
+  },
+  {
+    "label": "popularity_user_43838",
+    "elapsed_s": 0.0026068752631545067,
+    "rss_before_mb": 127.734375,
+    "rss_after_mb": 127.734375
+  },
+  {
+    "label": "exact_user_43838",
+    "elapsed_s": 0.004556457977741957,
+    "rss_before_mb": 127.734375,
+    "rss_after_mb": 127.734375
+  },
+  {
+    "label": "popularity_user_44186",
+    "elapsed_s": 0.002721792086958885,
+    "rss_before_mb": 127.734375,
+    "rss_after_mb": 127.734375
+  },
+  {
+    "label": "exact_user_44186",
+    "elapsed_s": 0.0036999168805778027,
+    "rss_before_mb": 127.734375,
+    "rss_after_mb": 127.78125
+  },
+  {
+    "label": "popularity_user_44321",
+    "elapsed_s": 0.008603000082075596,
+    "rss_before_mb": 127.859375,
+    "rss_after_mb": 127.859375
+  },
+  {
+    "label": "exact_user_44321",
+    "elapsed_s": 0.011467291042208672,
+    "rss_before_mb": 127.859375,
+    "rss_after_mb": 127.375
+  },
+  {
+    "label": "popularity_user_44370",
+    "elapsed_s": 0.0026688342913985252,
+    "rss_before_mb": 127.375,
+    "rss_after_mb": 129.71875
+  },
+  {
+    "label": "exact_user_44370",
+    "elapsed_s": 0.003363042138516903,
+    "rss_before_mb": 129.71875,
+    "rss_after_mb": 129.71875
+  },
+  {
+    "label": "popularity_user_44562",
+    "elapsed_s": 0.0027481657452881336,
+    "rss_before_mb": 129.71875,
+    "rss_after_mb": 129.71875
+  },
+  {
+    "label": "exact_user_44562",
+    "elapsed_s": 0.004802832845598459,
+    "rss_before_mb": 129.71875,
+    "rss_after_mb": 129.734375
+  },
+  {
+    "label": "popularity_user_44772",
+    "elapsed_s": 0.002588916104286909,
+    "rss_before_mb": 129.734375,
+    "rss_after_mb": 129.734375
+  },
+  {
+    "label": "exact_user_44772",
+    "elapsed_s": 0.007314749993383884,
+    "rss_before_mb": 129.734375,
+    "rss_after_mb": 129.765625
+  },
+  {
+    "label": "popularity_user_45014",
+    "elapsed_s": 0.0025836662389338017,
+    "rss_before_mb": 129.765625,
+    "rss_after_mb": 129.765625
+  },
+  {
+    "label": "exact_user_45014",
+    "elapsed_s": 0.002320874948054552,
+    "rss_before_mb": 129.765625,
+    "rss_after_mb": 129.765625
+  },
+  {
+    "label": "popularity_user_45185",
+    "elapsed_s": 0.003015166148543358,
+    "rss_before_mb": 129.78125,
+    "rss_after_mb": 129.78125
+  },
+  {
+    "label": "exact_user_45185",
+    "elapsed_s": 0.006282750051468611,
+    "rss_before_mb": 129.78125,
+    "rss_after_mb": 129.78125
+  },
+  {
+    "label": "popularity_user_45462",
+    "elapsed_s": 0.0025551668368279934,
+    "rss_before_mb": 129.796875,
+    "rss_after_mb": 129.796875
+  },
+  {
+    "label": "exact_user_45462",
+    "elapsed_s": 0.0026244167238473892,
+    "rss_before_mb": 129.796875,
+    "rss_after_mb": 129.796875
+  },
+  {
+    "label": "popularity_user_45596",
+    "elapsed_s": 0.0028780843131244183,
+    "rss_before_mb": 129.828125,
+    "rss_after_mb": 129.828125
+  },
+  {
+    "label": "exact_user_45596",
+    "elapsed_s": 0.0076021249406039715,
+    "rss_before_mb": 129.828125,
+    "rss_after_mb": 129.84375
+  },
+  {
+    "label": "popularity_user_45906",
+    "elapsed_s": 0.002547082956880331,
+    "rss_before_mb": 129.84375,
+    "rss_after_mb": 129.84375
+  },
+  {
+    "label": "exact_user_45906",
+    "elapsed_s": 0.007716374937444925,
+    "rss_before_mb": 129.84375,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "popularity_user_46113",
+    "elapsed_s": 0.0026004998944699764,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "exact_user_46113",
+    "elapsed_s": 0.0017386660911142826,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "popularity_user_46415",
+    "elapsed_s": 0.002556292340159416,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "exact_user_46415",
+    "elapsed_s": 0.0027505001053214073,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "popularity_user_46575",
+    "elapsed_s": 0.0028242077678442,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "exact_user_46575",
+    "elapsed_s": 0.00045216595754027367,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "popularity_user_46580",
+    "elapsed_s": 0.0026406669057905674,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "exact_user_46580",
+    "elapsed_s": 0.0024574999697506428,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "popularity_user_46954",
+    "elapsed_s": 0.0027994168922305107,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "exact_user_46954",
+    "elapsed_s": 0.0008262079209089279,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "popularity_user_47261",
+    "elapsed_s": 0.0027816249057650566,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "exact_user_47261",
+    "elapsed_s": 0.00030058296397328377,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 129.890625
+  },
+  {
+    "label": "popularity_user_47272",
+    "elapsed_s": 0.0039533330127596855,
+    "rss_before_mb": 129.890625,
+    "rss_after_mb": 127.03125
+  },
+  {
+    "label": "exact_user_47272",
+    "elapsed_s": 0.0027759172953665257,
+    "rss_before_mb": 127.03125,
+    "rss_after_mb": 127.03125
+  },
+  {
+    "label": "popularity_user_47978",
+    "elapsed_s": 0.005365791730582714,
+    "rss_before_mb": 127.046875,
+    "rss_after_mb": 127.046875
+  },
+  {
+    "label": "exact_user_47978",
+    "elapsed_s": 0.001968666911125183,
+    "rss_before_mb": 127.046875,
+    "rss_after_mb": 127.046875
+  },
+  {
+    "label": "popularity_user_48109",
+    "elapsed_s": 0.002734625246375799,
+    "rss_before_mb": 127.046875,
+    "rss_after_mb": 127.046875
+  },
+  {
+    "label": "exact_user_48109",
+    "elapsed_s": 0.0019899997860193253,
+    "rss_before_mb": 127.046875,
+    "rss_after_mb": 127.609375
+  },
+  {
+    "label": "popularity_user_48443",
+    "elapsed_s": 0.002762709278613329,
+    "rss_before_mb": 127.609375,
+    "rss_after_mb": 133.171875
+  },
+  {
+    "label": "exact_user_48443",
+    "elapsed_s": 0.002887291833758354,
+    "rss_before_mb": 133.171875,
+    "rss_after_mb": 133.171875
+  },
+  {
+    "label": "popularity_user_48585",
+    "elapsed_s": 0.0029349583201110363,
+    "rss_before_mb": 133.171875,
+    "rss_after_mb": 133.171875
+  },
+  {
+    "label": "exact_user_48585",
+    "elapsed_s": 0.0006369161419570446,
+    "rss_before_mb": 133.171875,
+    "rss_after_mb": 133.203125
+  },
+  {
+    "label": "popularity_user_48999",
+    "elapsed_s": 0.002713040914386511,
+    "rss_before_mb": 133.21875,
+    "rss_after_mb": 133.21875
+  },
+  {
+    "label": "exact_user_48999",
+    "elapsed_s": 0.0012427088804543018,
+    "rss_before_mb": 133.21875,
+    "rss_after_mb": 133.625
+  },
+  {
+    "label": "popularity_user_49402",
+    "elapsed_s": 0.0028747920878231525,
+    "rss_before_mb": 133.625,
+    "rss_after_mb": 133.625
+  },
+  {
+    "label": "exact_user_49402",
+    "elapsed_s": 0.0022968752309679985,
+    "rss_before_mb": 133.625,
+    "rss_after_mb": 133.625
+  },
+  {
+    "label": "popularity_user_49734",
+    "elapsed_s": 0.0030798749066889286,
+    "rss_before_mb": 133.625,
+    "rss_after_mb": 133.625
+  },
+  {
+    "label": "exact_user_49734",
+    "elapsed_s": 0.002105582971125841,
+    "rss_before_mb": 133.625,
+    "rss_after_mb": 133.625
+  },
+  {
+    "label": "popularity_user_49848",
+    "elapsed_s": 0.0027290829457342625,
+    "rss_before_mb": 133.65625,
+    "rss_after_mb": 133.65625
+  },
+  {
+    "label": "exact_user_49848",
+    "elapsed_s": 0.001103291753679514,
+    "rss_before_mb": 133.65625,
+    "rss_after_mb": 133.65625
+  },
+  {
+    "label": "popularity_user_50173",
+    "elapsed_s": 0.0029045837000012398,
+    "rss_before_mb": 133.65625,
+    "rss_after_mb": 133.65625
+  },
+  {
+    "label": "exact_user_50173",
+    "elapsed_s": 0.0030427081510424614,
+    "rss_before_mb": 133.65625,
+    "rss_after_mb": 133.6875
+  },
+  {
+    "label": "popularity_user_50225",
+    "elapsed_s": 0.002809000201523304,
+    "rss_before_mb": 133.6875,
+    "rss_after_mb": 133.6875
+  },
+  {
+    "label": "exact_user_50225",
+    "elapsed_s": 0.002626208122819662,
+    "rss_before_mb": 133.6875,
+    "rss_after_mb": 133.71875
+  },
+  {
+    "label": "popularity_user_50307",
+    "elapsed_s": 0.002846874762326479,
+    "rss_before_mb": 133.734375,
+    "rss_after_mb": 133.734375
+  },
+  {
+    "label": "exact_user_50307",
+    "elapsed_s": 0.00026124995201826096,
+    "rss_before_mb": 133.734375,
+    "rss_after_mb": 133.734375
+  },
+  {
+    "label": "popularity_user_50586",
+    "elapsed_s": 0.002956708427518606,
+    "rss_before_mb": 133.75,
+    "rss_after_mb": 133.75
+  },
+  {
+    "label": "exact_user_50586",
+    "elapsed_s": 0.005598082672804594,
+    "rss_before_mb": 133.75,
+    "rss_after_mb": 133.765625
+  },
+  {
+    "label": "popularity_user_50615",
+    "elapsed_s": 0.0028626671992242336,
+    "rss_before_mb": 133.78125,
+    "rss_after_mb": 133.78125
+  },
+  {
+    "label": "exact_user_50615",
+    "elapsed_s": 0.0017211250960826874,
+    "rss_before_mb": 133.78125,
+    "rss_after_mb": 133.796875
+  },
+  {
+    "label": "popularity_user_50651",
+    "elapsed_s": 0.0034702089615166187,
+    "rss_before_mb": 133.8125,
+    "rss_after_mb": 133.8125
+  },
+  {
+    "label": "exact_user_50651",
+    "elapsed_s": 0.00022683292627334595,
+    "rss_before_mb": 133.8125,
+    "rss_after_mb": 133.8125
+  },
+  {
+    "label": "popularity_user_50674",
+    "elapsed_s": 0.002833832986652851,
+    "rss_before_mb": 133.8125,
+    "rss_after_mb": 133.8125
+  },
+  {
+    "label": "exact_user_50674",
+    "elapsed_s": 0.0017182077281177044,
+    "rss_before_mb": 133.8125,
+    "rss_after_mb": 133.84375
+  },
+  {
+    "label": "popularity_user_50826",
+    "elapsed_s": 0.002824875060468912,
+    "rss_before_mb": 133.84375,
+    "rss_after_mb": 133.84375
+  },
+  {
+    "label": "exact_user_50826",
+    "elapsed_s": 0.009361749980598688,
+    "rss_before_mb": 133.84375,
+    "rss_after_mb": 134.078125
+  },
+  {
+    "label": "popularity_user_50829",
+    "elapsed_s": 0.004846000112593174,
+    "rss_before_mb": 134.078125,
+    "rss_after_mb": 134.078125
+  },
+  {
+    "label": "exact_user_50829",
+    "elapsed_s": 0.0033389171585440636,
+    "rss_before_mb": 134.078125,
+    "rss_after_mb": 134.78125
+  },
+  {
+    "label": "popularity_user_50879",
+    "elapsed_s": 0.003287749830633402,
+    "rss_before_mb": 134.78125,
+    "rss_after_mb": 141.875
+  },
+  {
+    "label": "exact_user_50879",
+    "elapsed_s": 0.0012150420807301998,
+    "rss_before_mb": 141.875,
+    "rss_after_mb": 141.875
+  },
+  {
+    "label": "popularity_user_51105",
+    "elapsed_s": 0.0029637087136507034,
+    "rss_before_mb": 141.875,
+    "rss_after_mb": 141.875
+  },
+  {
+    "label": "exact_user_51105",
+    "elapsed_s": 0.004290875047445297,
+    "rss_before_mb": 141.875,
+    "rss_after_mb": 141.90625
+  },
+  {
+    "label": "popularity_user_51277",
+    "elapsed_s": 0.0030907075852155685,
+    "rss_before_mb": 141.921875,
+    "rss_after_mb": 141.921875
+  },
+  {
+    "label": "exact_user_51277",
+    "elapsed_s": 0.0025663329288363457,
+    "rss_before_mb": 141.921875,
+    "rss_after_mb": 141.9375
+  },
+  {
+    "label": "popularity_user_51627",
+    "elapsed_s": 0.0028667920269072056,
+    "rss_before_mb": 141.9375,
+    "rss_after_mb": 141.9375
+  },
+  {
+    "label": "exact_user_51627",
+    "elapsed_s": 0.0023001250810921192,
+    "rss_before_mb": 141.9375,
+    "rss_after_mb": 141.9375
+  },
+  {
+    "label": "popularity_user_51798",
+    "elapsed_s": 0.0025960830971598625,
+    "rss_before_mb": 141.9375,
+    "rss_after_mb": 141.9375
+  },
+  {
+    "label": "exact_user_51798",
+    "elapsed_s": 0.0028647081926465034,
+    "rss_before_mb": 141.9375,
+    "rss_after_mb": 141.9375
+  },
+  {
+    "label": "popularity_user_51828",
+    "elapsed_s": 0.0026410003192722797,
+    "rss_before_mb": 141.9375,
+    "rss_after_mb": 141.9375
+  },
+  {
+    "label": "exact_user_51828",
+    "elapsed_s": 0.003143666312098503,
+    "rss_before_mb": 141.9375,
+    "rss_after_mb": 141.9375
+  },
+  {
+    "label": "popularity_user_51998",
+    "elapsed_s": 0.002706000115722418,
+    "rss_before_mb": 141.9375,
+    "rss_after_mb": 141.9375
+  },
+  {
+    "label": "exact_user_51998",
+    "elapsed_s": 0.0017041657119989395,
+    "rss_before_mb": 141.9375,
+    "rss_after_mb": 141.96875
+  },
+  {
+    "label": "popularity_user_52197",
+    "elapsed_s": 0.002911709249019623,
+    "rss_before_mb": 142.046875,
+    "rss_after_mb": 142.046875
+  },
+  {
+    "label": "exact_user_52197",
+    "elapsed_s": 0.0014483751729130745,
+    "rss_before_mb": 142.046875,
+    "rss_after_mb": 142.0625
+  },
+  {
+    "label": "popularity_user_52355",
+    "elapsed_s": 0.0029201251454651356,
+    "rss_before_mb": 142.0625,
+    "rss_after_mb": 142.0625
+  },
+  {
+    "label": "exact_user_52355",
+    "elapsed_s": 0.003739417064934969,
+    "rss_before_mb": 142.0625,
+    "rss_after_mb": 142.0625
+  },
+  {
+    "label": "popularity_user_52750",
+    "elapsed_s": 0.002858332823961973,
+    "rss_before_mb": 142.078125,
+    "rss_after_mb": 142.078125
+  },
+  {
+    "label": "exact_user_52750",
+    "elapsed_s": 0.0027208332903683186,
+    "rss_before_mb": 142.078125,
+    "rss_after_mb": 142.53125
+  },
+  {
+    "label": "popularity_user_52935",
+    "elapsed_s": 0.0038027502596378326,
+    "rss_before_mb": 142.53125,
+    "rss_after_mb": 142.53125
+  },
+  {
+    "label": "exact_user_52935",
+    "elapsed_s": 0.0046074166893959045,
+    "rss_before_mb": 142.53125,
+    "rss_after_mb": 142.5625
+  },
+  {
+    "label": "popularity_user_53326",
+    "elapsed_s": 0.0027290000580251217,
+    "rss_before_mb": 142.578125,
+    "rss_after_mb": 142.578125
+  },
+  {
+    "label": "exact_user_53326",
+    "elapsed_s": 0.0037736669182777405,
+    "rss_before_mb": 142.578125,
+    "rss_after_mb": 142.625
+  },
+  {
+    "label": "popularity_user_53495",
+    "elapsed_s": 0.002675666008144617,
+    "rss_before_mb": 142.640625,
+    "rss_after_mb": 142.640625
+  },
+  {
+    "label": "exact_user_53495",
+    "elapsed_s": 0.0016126660630106926,
+    "rss_before_mb": 142.640625,
+    "rss_after_mb": 142.640625
+  },
+  {
+    "label": "popularity_user_53574",
+    "elapsed_s": 0.0026017078198492527,
+    "rss_before_mb": 142.640625,
+    "rss_after_mb": 142.640625
+  },
+  {
+    "label": "exact_user_53574",
+    "elapsed_s": 0.0023834588937461376,
+    "rss_before_mb": 142.640625,
+    "rss_after_mb": 142.640625
+  },
+  {
+    "label": "popularity_user_54212",
+    "elapsed_s": 0.0028244592249393463,
+    "rss_before_mb": 142.640625,
+    "rss_after_mb": 142.640625
+  },
+  {
+    "label": "exact_user_54212",
+    "elapsed_s": 0.0019926661625504494,
+    "rss_before_mb": 142.640625,
+    "rss_after_mb": 142.640625
+  },
+  {
+    "label": "popularity_user_54910",
+    "elapsed_s": 0.00317100016400218,
+    "rss_before_mb": 142.65625,
+    "rss_after_mb": 142.65625
+  },
+  {
+    "label": "exact_user_54910",
+    "elapsed_s": 0.001766958273947239,
+    "rss_before_mb": 142.65625,
+    "rss_after_mb": 142.65625
+  },
+  {
+    "label": "popularity_user_54978",
+    "elapsed_s": 0.0026177079416811466,
+    "rss_before_mb": 142.671875,
+    "rss_after_mb": 142.671875
+  },
+  {
+    "label": "exact_user_54978",
+    "elapsed_s": 0.0014379587955772877,
+    "rss_before_mb": 142.671875,
+    "rss_after_mb": 142.671875
+  },
+  {
+    "label": "popularity_user_55106",
+    "elapsed_s": 0.0026142499409615993,
+    "rss_before_mb": 142.671875,
+    "rss_after_mb": 142.671875
+  },
+  {
+    "label": "exact_user_55106",
+    "elapsed_s": 0.0040384577587246895,
+    "rss_before_mb": 142.671875,
+    "rss_after_mb": 142.703125
+  },
+  {
+    "label": "popularity_user_55577",
+    "elapsed_s": 0.002588250208646059,
+    "rss_before_mb": 142.703125,
+    "rss_after_mb": 142.703125
+  },
+  {
+    "label": "exact_user_55577",
+    "elapsed_s": 0.0013009589165449142,
+    "rss_before_mb": 142.703125,
+    "rss_after_mb": 142.71875
+  },
+  {
+    "label": "popularity_user_56230",
+    "elapsed_s": 0.0026604156009852886,
+    "rss_before_mb": 142.71875,
+    "rss_after_mb": 142.71875
+  },
+  {
+    "label": "exact_user_56230",
+    "elapsed_s": 0.0028669582679867744,
+    "rss_before_mb": 142.71875,
+    "rss_after_mb": 142.71875
+  },
+  {
+    "label": "popularity_user_56260",
+    "elapsed_s": 0.002618917264044285,
+    "rss_before_mb": 142.71875,
+    "rss_after_mb": 142.71875
+  },
+  {
+    "label": "exact_user_56260",
+    "elapsed_s": 0.0018379581160843372,
+    "rss_before_mb": 142.71875,
+    "rss_after_mb": 142.734375
+  },
+  {
+    "label": "popularity_user_56802",
+    "elapsed_s": 0.002603250090032816,
+    "rss_before_mb": 142.734375,
+    "rss_after_mb": 142.734375
+  },
+  {
+    "label": "exact_user_56802",
+    "elapsed_s": 0.001274624839425087,
+    "rss_before_mb": 142.734375,
+    "rss_after_mb": 142.734375
+  },
+  {
+    "label": "popularity_user_59344",
+    "elapsed_s": 0.0026317909359931946,
+    "rss_before_mb": 142.765625,
+    "rss_after_mb": 142.765625
+  },
+  {
+    "label": "exact_user_59344",
+    "elapsed_s": 0.0015645422972738743,
+    "rss_before_mb": 142.765625,
+    "rss_after_mb": 142.78125
+  },
+  {
+    "label": "popularity_user_59435",
+    "elapsed_s": 0.003335499670356512,
+    "rss_before_mb": 142.8125,
+    "rss_after_mb": 142.8125
+  },
+  {
+    "label": "exact_user_59435",
+    "elapsed_s": 0.0028562499210238457,
+    "rss_before_mb": 142.8125,
+    "rss_after_mb": 142.921875
+  },
+  {
+    "label": "popularity_user_59485",
+    "elapsed_s": 0.0025864169001579285,
+    "rss_before_mb": 142.921875,
+    "rss_after_mb": 142.921875
+  },
+  {
+    "label": "exact_user_59485",
+    "elapsed_s": 0.001348291989415884,
+    "rss_before_mb": 142.921875,
+    "rss_after_mb": 142.921875
+  },
+  {
+    "label": "popularity_user_59502",
+    "elapsed_s": 0.0025881254114210606,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "exact_user_59502",
+    "elapsed_s": 0.00298633286729455,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "popularity_user_59815",
+    "elapsed_s": 0.002729083877056837,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "exact_user_59815",
+    "elapsed_s": 0.0033975420519709587,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "popularity_user_59853",
+    "elapsed_s": 0.002854333259165287,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "exact_user_59853",
+    "elapsed_s": 0.0013479581102728844,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "popularity_user_59877",
+    "elapsed_s": 0.00284416601061821,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "exact_user_59877",
+    "elapsed_s": 0.0026617497205734253,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "popularity_user_59957",
+    "elapsed_s": 0.0026628333143889904,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "exact_user_59957",
+    "elapsed_s": 0.0011516246013343334,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "popularity_user_60114",
+    "elapsed_s": 0.0026479586958885193,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 142.984375
+  },
+  {
+    "label": "exact_user_60114",
+    "elapsed_s": 0.005255500320345163,
+    "rss_before_mb": 142.984375,
+    "rss_after_mb": 143.453125
+  },
+  {
+    "label": "popularity_user_60304",
+    "elapsed_s": 0.0024584163911640644,
+    "rss_before_mb": 143.46875,
+    "rss_after_mb": 143.46875
+  },
+  {
+    "label": "exact_user_60304",
+    "elapsed_s": 0.0006888750940561295,
+    "rss_before_mb": 143.46875,
+    "rss_after_mb": 143.46875
+  },
+  {
+    "label": "popularity_user_60445",
+    "elapsed_s": 0.0025071250274777412,
+    "rss_before_mb": 143.484375,
+    "rss_after_mb": 143.484375
+  },
+  {
+    "label": "exact_user_60445",
+    "elapsed_s": 0.005248375236988068,
+    "rss_before_mb": 143.484375,
+    "rss_after_mb": 143.5
+  },
+  {
+    "label": "popularity_user_60446",
+    "elapsed_s": 0.002496375236660242,
+    "rss_before_mb": 143.5,
+    "rss_after_mb": 143.5
+  },
+  {
+    "label": "exact_user_60446",
+    "elapsed_s": 0.0006769169121980667,
+    "rss_before_mb": 143.5,
+    "rss_after_mb": 143.5
+  },
+  {
+    "label": "popularity_user_60699",
+    "elapsed_s": 0.0025232089683413506,
+    "rss_before_mb": 143.5,
+    "rss_after_mb": 143.5
+  },
+  {
+    "label": "exact_user_60699",
+    "elapsed_s": 0.0008585001341998577,
+    "rss_before_mb": 143.5,
+    "rss_after_mb": 143.53125
+  },
+  {
+    "label": "popularity_user_60730",
+    "elapsed_s": 0.0024998332373797894,
+    "rss_before_mb": 143.53125,
+    "rss_after_mb": 143.53125
+  },
+  {
+    "label": "exact_user_60730",
+    "elapsed_s": 0.0027660406194627285,
+    "rss_before_mb": 143.53125,
+    "rss_after_mb": 143.625
+  },
+  {
+    "label": "popularity_user_60970",
+    "elapsed_s": 0.0037847082130610943,
+    "rss_before_mb": 143.625,
+    "rss_after_mb": 143.640625
+  },
+  {
+    "label": "exact_user_60970",
+    "elapsed_s": 0.007811957970261574,
+    "rss_before_mb": 143.640625,
+    "rss_after_mb": 145.015625
+  },
+  {
+    "label": "popularity_user_61024",
+    "elapsed_s": 0.01567866699770093,
+    "rss_before_mb": 145.015625,
+    "rss_after_mb": 145.75
+  },
+  {
+    "label": "exact_user_61024",
+    "elapsed_s": 0.025587082840502262,
+    "rss_before_mb": 145.75,
+    "rss_after_mb": 142.109375
+  },
+  {
+    "label": "popularity_user_61119",
+    "elapsed_s": 0.02458274969831109,
+    "rss_before_mb": 141.328125,
+    "rss_after_mb": 145.8125
+  },
+  {
+    "label": "exact_user_61119",
+    "elapsed_s": 0.0024372912012040615,
+    "rss_before_mb": 145.8125,
+    "rss_after_mb": 144.875
+  },
+  {
+    "label": "popularity_user_61251",
+    "elapsed_s": 0.01924999989569187,
+    "rss_before_mb": 144.578125,
+    "rss_after_mb": 141.453125
+  },
+  {
+    "label": "exact_user_61251",
+    "elapsed_s": 0.006545583251863718,
+    "rss_before_mb": 141.453125,
+    "rss_after_mb": 142.609375
+  },
+  {
+    "label": "popularity_user_61281",
+    "elapsed_s": 0.009126333054155111,
+    "rss_before_mb": 141.859375,
+    "rss_after_mb": 141.859375
+  },
+  {
+    "label": "exact_user_61281",
+    "elapsed_s": 0.014136250130832195,
+    "rss_before_mb": 141.859375,
+    "rss_after_mb": 141.859375
+  },
+  {
+    "label": "popularity_user_61388",
+    "elapsed_s": 0.0028774579986929893,
+    "rss_before_mb": 141.859375,
+    "rss_after_mb": 142.609375
+  },
+  {
+    "label": "exact_user_61388",
+    "elapsed_s": 0.002383999992161989,
+    "rss_before_mb": 142.609375,
+    "rss_after_mb": 142.609375
+  },
+  {
+    "label": "popularity_user_61677",
+    "elapsed_s": 0.0026179999113082886,
+    "rss_before_mb": 142.609375,
+    "rss_after_mb": 142.9375
+  },
+  {
+    "label": "exact_user_61677",
+    "elapsed_s": 0.0016027092933654785,
+    "rss_before_mb": 142.9375,
+    "rss_after_mb": 143.03125
+  },
+  {
+    "label": "popularity_user_61717",
+    "elapsed_s": 0.0030124159529805183,
+    "rss_before_mb": 143.03125,
+    "rss_after_mb": 143.03125
+  },
+  {
+    "label": "exact_user_61717",
+    "elapsed_s": 0.002169374842196703,
+    "rss_before_mb": 143.03125,
+    "rss_after_mb": 143.46875
+  },
+  {
+    "label": "popularity_user_61804",
+    "elapsed_s": 0.002558416686952114,
+    "rss_before_mb": 143.46875,
+    "rss_after_mb": 143.46875
+  },
+  {
+    "label": "exact_user_61804",
+    "elapsed_s": 0.0031330003403127193,
+    "rss_before_mb": 143.46875,
+    "rss_after_mb": 143.484375
+  },
+  {
+    "label": "popularity_user_62662",
+    "elapsed_s": 0.002537792082875967,
+    "rss_before_mb": 143.515625,
+    "rss_after_mb": 143.515625
+  },
+  {
+    "label": "exact_user_62662",
+    "elapsed_s": 0.0017296671867370605,
+    "rss_before_mb": 143.515625,
+    "rss_after_mb": 143.5625
+  },
+  {
+    "label": "popularity_user_63018",
+    "elapsed_s": 0.002596084028482437,
+    "rss_before_mb": 143.5625,
+    "rss_after_mb": 143.5625
+  },
+  {
+    "label": "exact_user_63018",
+    "elapsed_s": 0.005405916832387447,
+    "rss_before_mb": 143.5625,
+    "rss_after_mb": 139.9375
+  },
+  {
+    "label": "popularity_user_63192",
+    "elapsed_s": 0.0031906249932944775,
+    "rss_before_mb": 139.140625,
+    "rss_after_mb": 134.734375
+  },
+  {
+    "label": "exact_user_63192",
+    "elapsed_s": 0.0009062918834388256,
+    "rss_before_mb": 134.46875,
+    "rss_after_mb": 134.46875
+  },
+  {
+    "label": "popularity_user_63527",
+    "elapsed_s": 0.0029000421054661274,
+    "rss_before_mb": 134.46875,
+    "rss_after_mb": 134.46875
+  },
+  {
+    "label": "exact_user_63527",
+    "elapsed_s": 0.003011958207935095,
+    "rss_before_mb": 134.46875,
+    "rss_after_mb": 134.578125
+  },
+  {
+    "label": "popularity_user_63843",
+    "elapsed_s": 0.002545500174164772,
+    "rss_before_mb": 134.578125,
+    "rss_after_mb": 134.578125
+  },
+  {
+    "label": "exact_user_63843",
+    "elapsed_s": 0.004869500175118446,
+    "rss_before_mb": 134.578125,
+    "rss_after_mb": 135.125
+  },
+  {
+    "label": "popularity_user_64170",
+    "elapsed_s": 0.005272833164781332,
+    "rss_before_mb": 135.125,
+    "rss_after_mb": 138.140625
+  },
+  {
+    "label": "exact_user_64170",
+    "elapsed_s": 0.00037800008431077003,
+    "rss_before_mb": 137.828125,
+    "rss_after_mb": 136.265625
+  },
+  {
+    "label": "popularity_user_64200",
+    "elapsed_s": 0.0034452909603714943,
+    "rss_before_mb": 136.265625,
+    "rss_after_mb": 133.75
+  },
+  {
+    "label": "exact_user_64200",
+    "elapsed_s": 0.0012994580902159214,
+    "rss_before_mb": 133.75,
+    "rss_after_mb": 133.75
+  },
+  {
+    "label": "popularity_user_64258",
+    "elapsed_s": 0.002796459011733532,
+    "rss_before_mb": 133.75,
+    "rss_after_mb": 136.6875
+  },
+  {
+    "label": "exact_user_64258",
+    "elapsed_s": 0.00036345887929201126,
+    "rss_before_mb": 136.6875,
+    "rss_after_mb": 136.6875
+  },
+  {
+    "label": "popularity_user_64297",
+    "elapsed_s": 0.0028993329033255577,
+    "rss_before_mb": 136.6875,
+    "rss_after_mb": 138.125
+  },
+  {
+    "label": "exact_user_64297",
+    "elapsed_s": 0.0014673750847578049,
+    "rss_before_mb": 138.125,
+    "rss_after_mb": 138.140625
+  },
+  {
+    "label": "popularity_user_64356",
+    "elapsed_s": 0.0025320840068161488,
+    "rss_before_mb": 138.140625,
+    "rss_after_mb": 138.140625
+  },
+  {
+    "label": "exact_user_64356",
+    "elapsed_s": 0.004439249634742737,
+    "rss_before_mb": 138.140625,
+    "rss_after_mb": 138.15625
+  },
+  {
+    "label": "popularity_user_64670",
+    "elapsed_s": 0.0026789577677845955,
+    "rss_before_mb": 138.171875,
+    "rss_after_mb": 138.171875
+  },
+  {
+    "label": "exact_user_64670",
+    "elapsed_s": 0.0005242498591542244,
+    "rss_before_mb": 138.171875,
+    "rss_after_mb": 138.171875
+  },
+  {
+    "label": "popularity_user_65169",
+    "elapsed_s": 0.002638292033225298,
+    "rss_before_mb": 138.1875,
+    "rss_after_mb": 138.1875
+  },
+  {
+    "label": "exact_user_65169",
+    "elapsed_s": 0.0012489589862525463,
+    "rss_before_mb": 138.1875,
+    "rss_after_mb": 138.1875
+  },
+  {
+    "label": "popularity_user_65262",
+    "elapsed_s": 0.0026668328791856766,
+    "rss_before_mb": 138.1875,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "exact_user_65262",
+    "elapsed_s": 0.0024171671830117702,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "popularity_user_65445",
+    "elapsed_s": 0.002632583025842905,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "exact_user_65445",
+    "elapsed_s": 0.0016792910173535347,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "popularity_user_65593",
+    "elapsed_s": 0.00263120885938406,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "exact_user_65593",
+    "elapsed_s": 0.0002936669625341892,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 143.765625
+  },
+  {
+    "label": "popularity_user_65636",
+    "elapsed_s": 0.0029137078672647476,
+    "rss_before_mb": 143.765625,
+    "rss_after_mb": 148.484375
+  },
+  {
+    "label": "exact_user_65636",
+    "elapsed_s": 0.0002960828132927418,
+    "rss_before_mb": 148.484375,
+    "rss_after_mb": 148.484375
+  },
+  {
+    "label": "popularity_user_65751",
+    "elapsed_s": 0.00263570761308074,
+    "rss_before_mb": 148.484375,
+    "rss_after_mb": 148.484375
+  },
+  {
+    "label": "exact_user_65751",
+    "elapsed_s": 0.00035716593265533447,
+    "rss_before_mb": 148.484375,
+    "rss_after_mb": 148.484375
+  },
+  {
+    "label": "popularity_user_66056",
+    "elapsed_s": 0.0027450830675661564,
+    "rss_before_mb": 148.484375,
+    "rss_after_mb": 148.484375
+  },
+  {
+    "label": "exact_user_66056",
+    "elapsed_s": 0.0024935840629041195,
+    "rss_before_mb": 148.484375,
+    "rss_after_mb": 148.484375
+  },
+  {
+    "label": "popularity_user_66067",
+    "elapsed_s": 0.0027957079000771046,
+    "rss_before_mb": 148.484375,
+    "rss_after_mb": 148.671875
+  },
+  {
+    "label": "exact_user_66067",
+    "elapsed_s": 0.004557542037218809,
+    "rss_before_mb": 148.671875,
+    "rss_after_mb": 148.671875
+  },
+  {
+    "label": "popularity_user_66238",
+    "elapsed_s": 0.0024948338977992535,
+    "rss_before_mb": 148.671875,
+    "rss_after_mb": 148.671875
+  },
+  {
+    "label": "exact_user_66238",
+    "elapsed_s": 0.0021638749167323112,
+    "rss_before_mb": 148.671875,
+    "rss_after_mb": 148.671875
+  },
+  {
+    "label": "popularity_user_66314",
+    "elapsed_s": 0.0025217081420123577,
+    "rss_before_mb": 148.671875,
+    "rss_after_mb": 148.671875
+  },
+  {
+    "label": "exact_user_66314",
+    "elapsed_s": 0.0019073328003287315,
+    "rss_before_mb": 148.671875,
+    "rss_after_mb": 148.671875
+  },
+  {
+    "label": "popularity_user_66731",
+    "elapsed_s": 0.002593416254967451,
+    "rss_before_mb": 148.671875,
+    "rss_after_mb": 148.671875
+  },
+  {
+    "label": "exact_user_66731",
+    "elapsed_s": 0.006702791899442673,
+    "rss_before_mb": 148.671875,
+    "rss_after_mb": 148.6875
+  },
+  {
+    "label": "popularity_user_67272",
+    "elapsed_s": 0.0028724586591124535,
+    "rss_before_mb": 148.6875,
+    "rss_after_mb": 148.6875
+  },
+  {
+    "label": "exact_user_67272",
+    "elapsed_s": 0.00028691627085208893,
+    "rss_before_mb": 148.6875,
+    "rss_after_mb": 148.6875
+  },
+  {
+    "label": "popularity_user_67396",
+    "elapsed_s": 0.0034691249020397663,
+    "rss_before_mb": 148.6875,
+    "rss_after_mb": 148.6875
+  },
+  {
+    "label": "exact_user_67396",
+    "elapsed_s": 0.0019272910431027412,
+    "rss_before_mb": 148.6875,
+    "rss_after_mb": 148.6875
+  },
+  {
+    "label": "popularity_user_68258",
+    "elapsed_s": 0.0028237500227987766,
+    "rss_before_mb": 148.703125,
+    "rss_after_mb": 148.703125
+  },
+  {
+    "label": "exact_user_68258",
+    "elapsed_s": 0.0008482919074594975,
+    "rss_before_mb": 148.703125,
+    "rss_after_mb": 148.703125
+  },
+  {
+    "label": "popularity_user_68312",
+    "elapsed_s": 0.002656708937138319,
+    "rss_before_mb": 148.703125,
+    "rss_after_mb": 148.703125
+  },
+  {
+    "label": "exact_user_68312",
+    "elapsed_s": 0.0005044587887823582,
+    "rss_before_mb": 148.703125,
+    "rss_after_mb": 148.703125
+  },
+  {
+    "label": "popularity_user_68392",
+    "elapsed_s": 0.002688624896109104,
+    "rss_before_mb": 148.71875,
+    "rss_after_mb": 148.71875
+  },
+  {
+    "label": "exact_user_68392",
+    "elapsed_s": 0.0015942919999361038,
+    "rss_before_mb": 148.71875,
+    "rss_after_mb": 148.765625
+  },
+  {
+    "label": "popularity_user_68501",
+    "elapsed_s": 0.0025542499497532845,
+    "rss_before_mb": 148.765625,
+    "rss_after_mb": 148.765625
+  },
+  {
+    "label": "exact_user_68501",
+    "elapsed_s": 0.0031307083554565907,
+    "rss_before_mb": 148.765625,
+    "rss_after_mb": 148.875
+  },
+  {
+    "label": "popularity_user_69165",
+    "elapsed_s": 0.0026942500844597816,
+    "rss_before_mb": 148.875,
+    "rss_after_mb": 148.875
+  },
+  {
+    "label": "exact_user_69165",
+    "elapsed_s": 0.002323416993021965,
+    "rss_before_mb": 148.875,
+    "rss_after_mb": 148.875
+  },
+  {
+    "label": "popularity_user_69181",
+    "elapsed_s": 0.0028438749723136425,
+    "rss_before_mb": 148.875,
+    "rss_after_mb": 148.875
+  },
+  {
+    "label": "exact_user_69181",
+    "elapsed_s": 0.001575208269059658,
+    "rss_before_mb": 148.875,
+    "rss_after_mb": 148.9375
+  },
+  {
+    "label": "popularity_user_69570",
+    "elapsed_s": 0.0025604581460356712,
+    "rss_before_mb": 148.9375,
+    "rss_after_mb": 148.9375
+  },
+  {
+    "label": "exact_user_69570",
+    "elapsed_s": 0.00032012537121772766,
+    "rss_before_mb": 148.9375,
+    "rss_after_mb": 148.9375
+  },
+  {
+    "label": "popularity_user_69812",
+    "elapsed_s": 0.00443724961951375,
+    "rss_before_mb": 148.9375,
+    "rss_after_mb": 148.9375
+  },
+  {
+    "label": "exact_user_69812",
+    "elapsed_s": 0.0036463341675698757,
+    "rss_before_mb": 148.9375,
+    "rss_after_mb": 148.984375
+  },
+  {
+    "label": "popularity_user_69876",
+    "elapsed_s": 0.0027547087520360947,
+    "rss_before_mb": 148.984375,
+    "rss_after_mb": 148.984375
+  },
+  {
+    "label": "exact_user_69876",
+    "elapsed_s": 0.00024949992075562477,
+    "rss_before_mb": 148.984375,
+    "rss_after_mb": 148.984375
+  },
+  {
+    "label": "popularity_user_69880",
+    "elapsed_s": 0.002627833280712366,
+    "rss_before_mb": 148.984375,
+    "rss_after_mb": 148.984375
+  },
+  {
+    "label": "exact_user_69880",
+    "elapsed_s": 0.00039029214531183243,
+    "rss_before_mb": 148.984375,
+    "rss_after_mb": 148.984375
+  },
+  {
+    "label": "popularity_user_69883",
+    "elapsed_s": 0.003119541797786951,
+    "rss_before_mb": 148.984375,
+    "rss_after_mb": 148.984375
+  },
+  {
+    "label": "exact_user_69883",
+    "elapsed_s": 0.0033518746495246887,
+    "rss_before_mb": 148.984375,
+    "rss_after_mb": 148.984375
+  },
+  {
+    "label": "popularity_user_70009",
+    "elapsed_s": 0.0029157912358641624,
+    "rss_before_mb": 148.984375,
+    "rss_after_mb": 148.984375
+  },
+  {
+    "label": "exact_user_70009",
+    "elapsed_s": 0.0013494170270860195,
+    "rss_before_mb": 148.984375,
+    "rss_after_mb": 148.984375
+  },
+  {
+    "label": "popularity_user_70542",
+    "elapsed_s": 0.002795499749481678,
+    "rss_before_mb": 149.0,
+    "rss_after_mb": 149.0
+  },
+  {
+    "label": "exact_user_70542",
+    "elapsed_s": 0.0029137078672647476,
+    "rss_before_mb": 149.0,
+    "rss_after_mb": 149.03125
+  },
+  {
+    "label": "popularity_user_70574",
+    "elapsed_s": 0.003346707671880722,
+    "rss_before_mb": 149.03125,
+    "rss_after_mb": 149.03125
+  },
+  {
+    "label": "exact_user_70574",
+    "elapsed_s": 0.002341624815016985,
+    "rss_before_mb": 149.03125,
+    "rss_after_mb": 149.578125
+  },
+  {
+    "label": "popularity_user_71008",
+    "elapsed_s": 0.002906958106905222,
+    "rss_before_mb": 149.578125,
+    "rss_after_mb": 149.578125
+  },
+  {
+    "label": "exact_user_71008",
+    "elapsed_s": 0.002270500175654888,
+    "rss_before_mb": 149.578125,
+    "rss_after_mb": 149.765625
+  },
+  {
+    "label": "popularity_user_71122",
+    "elapsed_s": 0.002875000238418579,
+    "rss_before_mb": 149.765625,
+    "rss_after_mb": 149.765625
+  },
+  {
+    "label": "exact_user_71122",
+    "elapsed_s": 0.0006762910634279251,
+    "rss_before_mb": 149.765625,
+    "rss_after_mb": 149.765625
+  },
+  {
+    "label": "popularity_user_71184",
+    "elapsed_s": 0.0027297078631818295,
+    "rss_before_mb": 149.78125,
+    "rss_after_mb": 149.78125
+  },
+  {
+    "label": "exact_user_71184",
+    "elapsed_s": 0.0011014998890459538,
+    "rss_before_mb": 149.78125,
+    "rss_after_mb": 149.796875
+  },
+  {
+    "label": "popularity_user_71532",
+    "elapsed_s": 0.0026361248455941677,
+    "rss_before_mb": 149.8125,
+    "rss_after_mb": 149.8125
+  },
+  {
+    "label": "exact_user_71532",
+    "elapsed_s": 0.0012672501616179943,
+    "rss_before_mb": 149.8125,
+    "rss_after_mb": 149.859375
+  },
+  {
+    "label": "popularity_user_72165",
+    "elapsed_s": 0.002687165979295969,
+    "rss_before_mb": 149.859375,
+    "rss_after_mb": 149.859375
+  },
+  {
+    "label": "exact_user_72165",
+    "elapsed_s": 0.0011194590479135513,
+    "rss_before_mb": 149.859375,
+    "rss_after_mb": 149.859375
+  },
+  {
+    "label": "popularity_user_72795",
+    "elapsed_s": 0.0026024170219898224,
+    "rss_before_mb": 149.859375,
+    "rss_after_mb": 149.859375
+  },
+  {
+    "label": "exact_user_72795",
+    "elapsed_s": 0.0029057911597192287,
+    "rss_before_mb": 149.859375,
+    "rss_after_mb": 149.859375
+  },
+  {
+    "label": "popularity_user_72831",
+    "elapsed_s": 0.0025401669554412365,
+    "rss_before_mb": 149.859375,
+    "rss_after_mb": 149.859375
+  },
+  {
+    "label": "exact_user_72831",
+    "elapsed_s": 0.0007992084138095379,
+    "rss_before_mb": 149.859375,
+    "rss_after_mb": 149.859375
+  },
+  {
+    "label": "popularity_user_73575",
+    "elapsed_s": 0.0026216250844299793,
+    "rss_before_mb": 149.875,
+    "rss_after_mb": 149.875
+  },
+  {
+    "label": "exact_user_73575",
+    "elapsed_s": 0.0023259161971509457,
+    "rss_before_mb": 149.875,
+    "rss_after_mb": 149.875
+  },
+  {
+    "label": "popularity_user_74085",
+    "elapsed_s": 0.002596166916191578,
+    "rss_before_mb": 149.890625,
+    "rss_after_mb": 149.890625
+  },
+  {
+    "label": "exact_user_74085",
+    "elapsed_s": 0.0008235001005232334,
+    "rss_before_mb": 149.890625,
+    "rss_after_mb": 149.890625
+  },
+  {
+    "label": "popularity_user_74188",
+    "elapsed_s": 0.0026216250844299793,
+    "rss_before_mb": 149.90625,
+    "rss_after_mb": 149.90625
+  },
+  {
+    "label": "exact_user_74188",
+    "elapsed_s": 0.0037596672773361206,
+    "rss_before_mb": 149.90625,
+    "rss_after_mb": 149.953125
+  },
+  {
+    "label": "popularity_user_74308",
+    "elapsed_s": 0.002594541758298874,
+    "rss_before_mb": 149.953125,
+    "rss_after_mb": 149.953125
+  },
+  {
+    "label": "exact_user_74308",
+    "elapsed_s": 0.00036558322608470917,
+    "rss_before_mb": 149.953125,
+    "rss_after_mb": 149.953125
+  },
+  {
+    "label": "popularity_user_74537",
+    "elapsed_s": 0.002652375027537346,
+    "rss_before_mb": 149.953125,
+    "rss_after_mb": 149.953125
+  },
+  {
+    "label": "exact_user_74537",
+    "elapsed_s": 0.004732874687761068,
+    "rss_before_mb": 149.953125,
+    "rss_after_mb": 149.953125
+  },
+  {
+    "label": "popularity_user_74807",
+    "elapsed_s": 0.0028709587641060352,
+    "rss_before_mb": 149.96875,
+    "rss_after_mb": 149.96875
+  },
+  {
+    "label": "exact_user_74807",
+    "elapsed_s": 0.0024419166147708893,
+    "rss_before_mb": 149.96875,
+    "rss_after_mb": 150.0
+  },
+  {
+    "label": "popularity_user_75132",
+    "elapsed_s": 0.0026566660962998867,
+    "rss_before_mb": 150.015625,
+    "rss_after_mb": 150.015625
+  },
+  {
+    "label": "exact_user_75132",
+    "elapsed_s": 0.00037137512117624283,
+    "rss_before_mb": 150.015625,
+    "rss_after_mb": 150.015625
+  },
+  {
+    "label": "popularity_user_75473",
+    "elapsed_s": 0.0027689579874277115,
+    "rss_before_mb": 150.015625,
+    "rss_after_mb": 150.015625
+  },
+  {
+    "label": "exact_user_75473",
+    "elapsed_s": 0.0013314997777342796,
+    "rss_before_mb": 150.015625,
+    "rss_after_mb": 150.015625
+  },
+  {
+    "label": "popularity_user_76162",
+    "elapsed_s": 0.0026798327453434467,
+    "rss_before_mb": 150.03125,
+    "rss_after_mb": 150.03125
+  },
+  {
+    "label": "exact_user_76162",
+    "elapsed_s": 0.002000042237341404,
+    "rss_before_mb": 150.03125,
+    "rss_after_mb": 150.0625
+  },
+  {
+    "label": "popularity_user_76183",
+    "elapsed_s": 0.002609875053167343,
+    "rss_before_mb": 150.0625,
+    "rss_after_mb": 150.0625
+  },
+  {
+    "label": "exact_user_76183",
+    "elapsed_s": 0.005453416611999273,
+    "rss_before_mb": 150.0625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "popularity_user_76195",
+    "elapsed_s": 0.0025552501901984215,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "exact_user_76195",
+    "elapsed_s": 0.0041874167509377,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "popularity_user_76247",
+    "elapsed_s": 0.0028273328207433224,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "exact_user_76247",
+    "elapsed_s": 0.000221125315874815,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "popularity_user_76329",
+    "elapsed_s": 0.0027334578335285187,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "exact_user_76329",
+    "elapsed_s": 0.0012187911197543144,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "popularity_user_76589",
+    "elapsed_s": 0.0026820837520062923,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "exact_user_76589",
+    "elapsed_s": 0.002599624916911125,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "popularity_user_76874",
+    "elapsed_s": 0.002654958050698042,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "exact_user_76874",
+    "elapsed_s": 0.0006062500178813934,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "popularity_user_77147",
+    "elapsed_s": 0.00261149974539876,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "exact_user_77147",
+    "elapsed_s": 0.0025580418296158314,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "popularity_user_77487",
+    "elapsed_s": 0.002526917029172182,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "exact_user_77487",
+    "elapsed_s": 0.0002865837886929512,
+    "rss_before_mb": 150.15625,
+    "rss_after_mb": 150.15625
+  },
+  {
+    "label": "popularity_user_78116",
+    "elapsed_s": 0.003006167244166136,
+    "rss_before_mb": 150.1875,
+    "rss_after_mb": 150.1875
+  },
+  {
+    "label": "exact_user_78116",
+    "elapsed_s": 0.000765250064432621,
+    "rss_before_mb": 150.1875,
+    "rss_after_mb": 150.1875
+  },
+  {
+    "label": "popularity_user_78279",
+    "elapsed_s": 0.0029302500188350677,
+    "rss_before_mb": 150.1875,
+    "rss_after_mb": 150.1875
+  },
+  {
+    "label": "exact_user_78279",
+    "elapsed_s": 0.0026584998704493046,
+    "rss_before_mb": 150.1875,
+    "rss_after_mb": 150.1875
+  },
+  {
+    "label": "popularity_user_78783",
+    "elapsed_s": 0.0028816661797463894,
+    "rss_before_mb": 150.1875,
+    "rss_after_mb": 150.1875
+  },
+  {
+    "label": "exact_user_78783",
+    "elapsed_s": 0.0032217921689152718,
+    "rss_before_mb": 150.1875,
+    "rss_after_mb": 150.203125
+  },
+  {
+    "label": "popularity_user_78842",
+    "elapsed_s": 0.0030012079514563084,
+    "rss_before_mb": 150.203125,
+    "rss_after_mb": 150.203125
+  },
+  {
+    "label": "exact_user_78842",
+    "elapsed_s": 0.0016375826671719551,
+    "rss_before_mb": 150.203125,
+    "rss_after_mb": 150.203125
+  },
+  {
+    "label": "popularity_user_78914",
+    "elapsed_s": 0.002925375010818243,
+    "rss_before_mb": 150.203125,
+    "rss_after_mb": 150.203125
+  },
+  {
+    "label": "exact_user_78914",
+    "elapsed_s": 0.0008190418593585491,
+    "rss_before_mb": 150.203125,
+    "rss_after_mb": 150.203125
+  },
+  {
+    "label": "popularity_user_79018",
+    "elapsed_s": 0.002668708097189665,
+    "rss_before_mb": 150.203125,
+    "rss_after_mb": 150.203125
+  },
+  {
+    "label": "exact_user_79018",
+    "elapsed_s": 0.0010524997487664223,
+    "rss_before_mb": 150.203125,
+    "rss_after_mb": 150.21875
+  },
+  {
+    "label": "popularity_user_79488",
+    "elapsed_s": 0.002891958225518465,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.234375
+  },
+  {
+    "label": "exact_user_79488",
+    "elapsed_s": 0.004478000104427338,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.265625
+  },
+  {
+    "label": "popularity_user_79516",
+    "elapsed_s": 0.0029445840045809746,
+    "rss_before_mb": 150.265625,
+    "rss_after_mb": 150.265625
+  },
+  {
+    "label": "exact_user_79516",
+    "elapsed_s": 0.005723415873944759,
+    "rss_before_mb": 150.265625,
+    "rss_after_mb": 150.3125
+  },
+  {
+    "label": "popularity_user_79639",
+    "elapsed_s": 0.002598957624286413,
+    "rss_before_mb": 150.34375,
+    "rss_after_mb": 150.34375
+  },
+  {
+    "label": "exact_user_79639",
+    "elapsed_s": 0.0048008328303694725,
+    "rss_before_mb": 150.34375,
+    "rss_after_mb": 150.359375
+  },
+  {
+    "label": "popularity_user_79792",
+    "elapsed_s": 0.0032356660813093185,
+    "rss_before_mb": 150.375,
+    "rss_after_mb": 150.375
+  },
+  {
+    "label": "exact_user_79792",
+    "elapsed_s": 0.0028241672553122044,
+    "rss_before_mb": 150.375,
+    "rss_after_mb": 150.46875
+  },
+  {
+    "label": "popularity_user_79852",
+    "elapsed_s": 0.00260629178956151,
+    "rss_before_mb": 150.46875,
+    "rss_after_mb": 150.46875
+  },
+  {
+    "label": "exact_user_79852",
+    "elapsed_s": 0.0016765003092586994,
+    "rss_before_mb": 150.46875,
+    "rss_after_mb": 150.5
+  },
+  {
+    "label": "popularity_user_80001",
+    "elapsed_s": 0.0029035420157015324,
+    "rss_before_mb": 150.515625,
+    "rss_after_mb": 150.515625
+  },
+  {
+    "label": "exact_user_80001",
+    "elapsed_s": 0.0037697921507060528,
+    "rss_before_mb": 150.515625,
+    "rss_after_mb": 150.515625
+  },
+  {
+    "label": "popularity_user_80073",
+    "elapsed_s": 0.003155666869133711,
+    "rss_before_mb": 150.515625,
+    "rss_after_mb": 150.515625
+  },
+  {
+    "label": "exact_user_80073",
+    "elapsed_s": 0.000628334004431963,
+    "rss_before_mb": 150.515625,
+    "rss_after_mb": 150.515625
+  },
+  {
+    "label": "popularity_user_80445",
+    "elapsed_s": 0.002650124952197075,
+    "rss_before_mb": 150.515625,
+    "rss_after_mb": 150.515625
+  },
+  {
+    "label": "exact_user_80445",
+    "elapsed_s": 0.005694666877388954,
+    "rss_before_mb": 150.515625,
+    "rss_after_mb": 151.734375
+  },
+  {
+    "label": "popularity_user_81196",
+    "elapsed_s": 0.005234832875430584,
+    "rss_before_mb": 151.75,
+    "rss_after_mb": 151.734375
+  },
+  {
+    "label": "exact_user_81196",
+    "elapsed_s": 0.0080030825920403,
+    "rss_before_mb": 151.734375,
+    "rss_after_mb": 151.75
+  },
+  {
+    "label": "popularity_user_82694",
+    "elapsed_s": 0.0027674580924212933,
+    "rss_before_mb": 151.796875,
+    "rss_after_mb": 151.8125
+  },
+  {
+    "label": "exact_user_82694",
+    "elapsed_s": 0.0003438331186771393,
+    "rss_before_mb": 151.8125,
+    "rss_after_mb": 151.8125
+  },
+  {
+    "label": "popularity_user_82802",
+    "elapsed_s": 0.0031852079555392265,
+    "rss_before_mb": 151.8125,
+    "rss_after_mb": 151.8125
+  },
+  {
+    "label": "exact_user_82802",
+    "elapsed_s": 0.0030697076581418514,
+    "rss_before_mb": 151.8125,
+    "rss_after_mb": 151.8125
+  },
+  {
+    "label": "popularity_user_82902",
+    "elapsed_s": 0.0029184590093791485,
+    "rss_before_mb": 151.84375,
+    "rss_after_mb": 151.84375
+  },
+  {
+    "label": "exact_user_82902",
+    "elapsed_s": 0.0011615827679634094,
+    "rss_before_mb": 151.84375,
+    "rss_after_mb": 151.84375
+  },
+  {
+    "label": "popularity_user_84174",
+    "elapsed_s": 0.003067625220865011,
+    "rss_before_mb": 151.84375,
+    "rss_after_mb": 151.84375
+  },
+  {
+    "label": "exact_user_84174",
+    "elapsed_s": 0.004720958415418863,
+    "rss_before_mb": 151.84375,
+    "rss_after_mb": 151.84375
+  },
+  {
+    "label": "popularity_user_84237",
+    "elapsed_s": 0.0029941671527922153,
+    "rss_before_mb": 151.84375,
+    "rss_after_mb": 151.84375
+  },
+  {
+    "label": "exact_user_84237",
+    "elapsed_s": 0.0043393331579864025,
+    "rss_before_mb": 151.84375,
+    "rss_after_mb": 151.890625
+  },
+  {
+    "label": "popularity_user_84275",
+    "elapsed_s": 0.0027937497943639755,
+    "rss_before_mb": 151.890625,
+    "rss_after_mb": 151.890625
+  },
+  {
+    "label": "exact_user_84275",
+    "elapsed_s": 0.0019280421547591686,
+    "rss_before_mb": 151.890625,
+    "rss_after_mb": 151.90625
+  },
+  {
+    "label": "popularity_user_84468",
+    "elapsed_s": 0.002671749796718359,
+    "rss_before_mb": 151.90625,
+    "rss_after_mb": 151.90625
+  },
+  {
+    "label": "exact_user_84468",
+    "elapsed_s": 0.0015994156710803509,
+    "rss_before_mb": 151.90625,
+    "rss_after_mb": 151.90625
+  },
+  {
+    "label": "popularity_user_84781",
+    "elapsed_s": 0.0026657921262085438,
+    "rss_before_mb": 151.921875,
+    "rss_after_mb": 151.921875
+  },
+  {
+    "label": "exact_user_84781",
+    "elapsed_s": 0.0009824172593653202,
+    "rss_before_mb": 151.921875,
+    "rss_after_mb": 151.921875
+  },
+  {
+    "label": "popularity_user_85253",
+    "elapsed_s": 0.002798832952976227,
+    "rss_before_mb": 151.953125,
+    "rss_after_mb": 151.953125
+  },
+  {
+    "label": "exact_user_85253",
+    "elapsed_s": 0.001236666925251484,
+    "rss_before_mb": 151.953125,
+    "rss_after_mb": 151.96875
+  },
+  {
+    "label": "popularity_user_85604",
+    "elapsed_s": 0.002774499822407961,
+    "rss_before_mb": 151.96875,
+    "rss_after_mb": 151.96875
+  },
+  {
+    "label": "exact_user_85604",
+    "elapsed_s": 0.00044779200106859207,
+    "rss_before_mb": 151.96875,
+    "rss_after_mb": 151.96875
+  },
+  {
+    "label": "popularity_user_85804",
+    "elapsed_s": 0.0027101668529212475,
+    "rss_before_mb": 152.03125,
+    "rss_after_mb": 152.03125
+  },
+  {
+    "label": "exact_user_85804",
+    "elapsed_s": 0.0045862081460654736,
+    "rss_before_mb": 152.03125,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "popularity_user_86152",
+    "elapsed_s": 0.0028707501478493214,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "exact_user_86152",
+    "elapsed_s": 0.001609915867447853,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "popularity_user_87661",
+    "elapsed_s": 0.0027577499859035015,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "exact_user_87661",
+    "elapsed_s": 0.0036360421217978,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "popularity_user_87664",
+    "elapsed_s": 0.002777708228677511,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "exact_user_87664",
+    "elapsed_s": 0.00029916688799858093,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "popularity_user_87796",
+    "elapsed_s": 0.0027215001173317432,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "exact_user_87796",
+    "elapsed_s": 0.004121792037039995,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.109375
+  },
+  {
+    "label": "popularity_user_88802",
+    "elapsed_s": 0.0026344163343310356,
+    "rss_before_mb": 152.125,
+    "rss_after_mb": 152.125
+  },
+  {
+    "label": "exact_user_88802",
+    "elapsed_s": 0.00031741708517074585,
+    "rss_before_mb": 152.125,
+    "rss_after_mb": 152.125
+  },
+  {
+    "label": "popularity_user_89175",
+    "elapsed_s": 0.0027299588546156883,
+    "rss_before_mb": 152.125,
+    "rss_after_mb": 152.125
+  },
+  {
+    "label": "exact_user_89175",
+    "elapsed_s": 0.0003875838592648506,
+    "rss_before_mb": 152.125,
+    "rss_after_mb": 152.125
+  },
+  {
+    "label": "popularity_user_89276",
+    "elapsed_s": 0.002811125013977289,
+    "rss_before_mb": 152.125,
+    "rss_after_mb": 152.125
+  },
+  {
+    "label": "exact_user_89276",
+    "elapsed_s": 0.0011397497728466988,
+    "rss_before_mb": 152.125,
+    "rss_after_mb": 152.125
+  },
+  {
+    "label": "popularity_user_89787",
+    "elapsed_s": 0.0027196672745049,
+    "rss_before_mb": 152.125,
+    "rss_after_mb": 152.125
+  },
+  {
+    "label": "exact_user_89787",
+    "elapsed_s": 0.002064540982246399,
+    "rss_before_mb": 152.125,
+    "rss_after_mb": 152.140625
+  },
+  {
+    "label": "popularity_user_90690",
+    "elapsed_s": 0.002710415981709957,
+    "rss_before_mb": 152.171875,
+    "rss_after_mb": 152.171875
+  },
+  {
+    "label": "exact_user_90690",
+    "elapsed_s": 0.002567832823842764,
+    "rss_before_mb": 152.171875,
+    "rss_after_mb": 152.203125
+  },
+  {
+    "label": "popularity_user_90801",
+    "elapsed_s": 0.0027023330330848694,
+    "rss_before_mb": 152.21875,
+    "rss_after_mb": 152.21875
+  },
+  {
+    "label": "exact_user_90801",
+    "elapsed_s": 0.000687458086758852,
+    "rss_before_mb": 152.21875,
+    "rss_after_mb": 152.21875
+  },
+  {
+    "label": "popularity_user_90846",
+    "elapsed_s": 0.002770999912172556,
+    "rss_before_mb": 152.21875,
+    "rss_after_mb": 152.21875
+  },
+  {
+    "label": "exact_user_90846",
+    "elapsed_s": 0.0011363332159817219,
+    "rss_before_mb": 152.21875,
+    "rss_after_mb": 152.234375
+  },
+  {
+    "label": "popularity_user_91420",
+    "elapsed_s": 0.0026984168216586113,
+    "rss_before_mb": 152.234375,
+    "rss_after_mb": 152.234375
+  },
+  {
+    "label": "exact_user_91420",
+    "elapsed_s": 0.0005736658349633217,
+    "rss_before_mb": 152.234375,
+    "rss_after_mb": 152.234375
+  },
+  {
+    "label": "popularity_user_91656",
+    "elapsed_s": 0.0027147503569722176,
+    "rss_before_mb": 152.234375,
+    "rss_after_mb": 152.234375
+  },
+  {
+    "label": "exact_user_91656",
+    "elapsed_s": 0.0022567911073565483,
+    "rss_before_mb": 152.234375,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "popularity_user_91758",
+    "elapsed_s": 0.0025244583375751972,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "exact_user_91758",
+    "elapsed_s": 0.0018465840257704258,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "popularity_user_92778",
+    "elapsed_s": 0.0024426253512501717,
+    "rss_before_mb": 152.28125,
+    "rss_after_mb": 152.28125
+  },
+  {
+    "label": "exact_user_92778",
+    "elapsed_s": 0.00032345904037356377,
+    "rss_before_mb": 152.28125,
+    "rss_after_mb": 152.28125
+  },
+  {
+    "label": "popularity_user_93095",
+    "elapsed_s": 0.0025058751925826073,
+    "rss_before_mb": 152.3125,
+    "rss_after_mb": 152.3125
+  },
+  {
+    "label": "exact_user_93095",
+    "elapsed_s": 0.0017879996448755264,
+    "rss_before_mb": 152.3125,
+    "rss_after_mb": 152.421875
+  },
+  {
+    "label": "popularity_user_93736",
+    "elapsed_s": 0.0025651673786342144,
+    "rss_before_mb": 152.4375,
+    "rss_after_mb": 152.4375
+  },
+  {
+    "label": "exact_user_93736",
+    "elapsed_s": 0.0027766251005232334,
+    "rss_before_mb": 152.4375,
+    "rss_after_mb": 152.4375
+  },
+  {
+    "label": "popularity_user_93792",
+    "elapsed_s": 0.0026078326627612114,
+    "rss_before_mb": 152.4375,
+    "rss_after_mb": 152.4375
+  },
+  {
+    "label": "exact_user_93792",
+    "elapsed_s": 0.003361792303621769,
+    "rss_before_mb": 152.4375,
+    "rss_after_mb": 152.4375
+  },
+  {
+    "label": "popularity_user_94036",
+    "elapsed_s": 0.0026310826651751995,
+    "rss_before_mb": 152.4375,
+    "rss_after_mb": 152.4375
+  },
+  {
+    "label": "exact_user_94036",
+    "elapsed_s": 0.001187499612569809,
+    "rss_before_mb": 152.4375,
+    "rss_after_mb": 152.4375
+  },
+  {
+    "label": "popularity_user_94238",
+    "elapsed_s": 0.0024154172278940678,
+    "rss_before_mb": 152.4375,
+    "rss_after_mb": 152.4375
+  },
+  {
+    "label": "exact_user_94238",
+    "elapsed_s": 0.001775457989424467,
+    "rss_before_mb": 152.4375,
+    "rss_after_mb": 152.46875
+  },
+  {
+    "label": "popularity_user_94323",
+    "elapsed_s": 0.0024710423313081264,
+    "rss_before_mb": 152.46875,
+    "rss_after_mb": 152.46875
+  },
+  {
+    "label": "exact_user_94323",
+    "elapsed_s": 0.0010449578985571861,
+    "rss_before_mb": 152.46875,
+    "rss_after_mb": 152.46875
+  },
+  {
+    "label": "popularity_user_94647",
+    "elapsed_s": 0.0024220002815127373,
+    "rss_before_mb": 152.46875,
+    "rss_after_mb": 152.46875
+  },
+  {
+    "label": "exact_user_94647",
+    "elapsed_s": 0.0030106250196695328,
+    "rss_before_mb": 152.46875,
+    "rss_after_mb": 152.484375
+  },
+  {
+    "label": "popularity_user_94660",
+    "elapsed_s": 0.002480083145201206,
+    "rss_before_mb": 152.5,
+    "rss_after_mb": 152.5
+  },
+  {
+    "label": "exact_user_94660",
+    "elapsed_s": 0.0003282078541815281,
+    "rss_before_mb": 152.5,
+    "rss_after_mb": 152.5
+  },
+  {
+    "label": "popularity_user_94844",
+    "elapsed_s": 0.002691083587706089,
+    "rss_before_mb": 152.5,
+    "rss_after_mb": 152.546875
+  },
+  {
+    "label": "exact_user_94844",
+    "elapsed_s": 0.0013767080381512642,
+    "rss_before_mb": 152.546875,
+    "rss_after_mb": 152.578125
+  },
+  {
+    "label": "popularity_user_95196",
+    "elapsed_s": 0.002525291871279478,
+    "rss_before_mb": 152.578125,
+    "rss_after_mb": 152.8125
+  },
+  {
+    "label": "exact_user_95196",
+    "elapsed_s": 0.005177666898816824,
+    "rss_before_mb": 152.8125,
+    "rss_after_mb": 149.09375
+  },
+  {
+    "label": "popularity_user_95426",
+    "elapsed_s": 0.0027184169739484787,
+    "rss_before_mb": 149.109375,
+    "rss_after_mb": 149.125
+  },
+  {
+    "label": "exact_user_95426",
+    "elapsed_s": 0.002124458085745573,
+    "rss_before_mb": 149.125,
+    "rss_after_mb": 149.125
+  },
+  {
+    "label": "popularity_user_95702",
+    "elapsed_s": 0.003866666927933693,
+    "rss_before_mb": 149.125,
+    "rss_after_mb": 149.125
+  },
+  {
+    "label": "exact_user_95702",
+    "elapsed_s": 0.005706749856472015,
+    "rss_before_mb": 149.125,
+    "rss_after_mb": 149.328125
+  },
+  {
+    "label": "popularity_user_95943",
+    "elapsed_s": 0.0032580001279711723,
+    "rss_before_mb": 149.328125,
+    "rss_after_mb": 149.96875
+  },
+  {
+    "label": "exact_user_95943",
+    "elapsed_s": 0.0006638332270085812,
+    "rss_before_mb": 149.96875,
+    "rss_after_mb": 149.96875
+  },
+  {
+    "label": "popularity_user_96154",
+    "elapsed_s": 0.003360792063176632,
+    "rss_before_mb": 149.96875,
+    "rss_after_mb": 149.96875
+  },
+  {
+    "label": "exact_user_96154",
+    "elapsed_s": 0.0020388751290738583,
+    "rss_before_mb": 149.96875,
+    "rss_after_mb": 149.96875
+  },
+  {
+    "label": "popularity_user_96268",
+    "elapsed_s": 0.003067249897867441,
+    "rss_before_mb": 149.96875,
+    "rss_after_mb": 150.171875
+  },
+  {
+    "label": "exact_user_96268",
+    "elapsed_s": 0.0009869998320937157,
+    "rss_before_mb": 150.171875,
+    "rss_after_mb": 150.171875
+  },
+  {
+    "label": "popularity_user_96309",
+    "elapsed_s": 0.0029642079025506973,
+    "rss_before_mb": 150.171875,
+    "rss_after_mb": 150.171875
+  },
+  {
+    "label": "exact_user_96309",
+    "elapsed_s": 0.00034633371978998184,
+    "rss_before_mb": 150.171875,
+    "rss_after_mb": 150.171875
+  },
+  {
+    "label": "popularity_user_96419",
+    "elapsed_s": 0.0028771250508725643,
+    "rss_before_mb": 150.171875,
+    "rss_after_mb": 150.171875
+  },
+  {
+    "label": "exact_user_96419",
+    "elapsed_s": 0.0006293333135545254,
+    "rss_before_mb": 150.171875,
+    "rss_after_mb": 150.171875
+  },
+  {
+    "label": "popularity_user_97606",
+    "elapsed_s": 0.00319733377546072,
+    "rss_before_mb": 150.1875,
+    "rss_after_mb": 150.1875
+  },
+  {
+    "label": "exact_user_97606",
+    "elapsed_s": 0.002963040955364704,
+    "rss_before_mb": 150.1875,
+    "rss_after_mb": 150.234375
+  },
+  {
+    "label": "popularity_user_97625",
+    "elapsed_s": 0.0028375000692903996,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.234375
+  },
+  {
+    "label": "exact_user_97625",
+    "elapsed_s": 0.0012381249107420444,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.234375
+  },
+  {
+    "label": "popularity_user_97792",
+    "elapsed_s": 0.0030092080123722553,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.234375
+  },
+  {
+    "label": "exact_user_97792",
+    "elapsed_s": 0.0014925841242074966,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.234375
+  },
+  {
+    "label": "popularity_user_98093",
+    "elapsed_s": 0.002841124776750803,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.234375
+  },
+  {
+    "label": "exact_user_98093",
+    "elapsed_s": 0.0009399158880114555,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.234375
+  },
+  {
+    "label": "popularity_user_98218",
+    "elapsed_s": 0.0028011249378323555,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.234375
+  },
+  {
+    "label": "exact_user_98218",
+    "elapsed_s": 0.0010276250541210175,
+    "rss_before_mb": 150.234375,
+    "rss_after_mb": 150.25
+  },
+  {
+    "label": "popularity_user_98226",
+    "elapsed_s": 0.002489333041012287,
+    "rss_before_mb": 150.296875,
+    "rss_after_mb": 150.296875
+  },
+  {
+    "label": "exact_user_98226",
+    "elapsed_s": 0.0007743332535028458,
+    "rss_before_mb": 150.296875,
+    "rss_after_mb": 150.328125
+  },
+  {
+    "label": "popularity_user_98383",
+    "elapsed_s": 0.0026396671310067177,
+    "rss_before_mb": 150.34375,
+    "rss_after_mb": 150.34375
+  },
+  {
+    "label": "exact_user_98383",
+    "elapsed_s": 0.000991791021078825,
+    "rss_before_mb": 150.34375,
+    "rss_after_mb": 150.359375
+  },
+  {
+    "label": "popularity_user_98679",
+    "elapsed_s": 0.0025399578735232353,
+    "rss_before_mb": 150.375,
+    "rss_after_mb": 150.375
+  },
+  {
+    "label": "exact_user_98679",
+    "elapsed_s": 0.0023133750073611736,
+    "rss_before_mb": 150.375,
+    "rss_after_mb": 150.390625
+  },
+  {
+    "label": "popularity_user_98746",
+    "elapsed_s": 0.0026243748143315315,
+    "rss_before_mb": 150.390625,
+    "rss_after_mb": 150.40625
+  },
+  {
+    "label": "exact_user_98746",
+    "elapsed_s": 0.001341917086392641,
+    "rss_before_mb": 150.40625,
+    "rss_after_mb": 150.40625
+  },
+  {
+    "label": "popularity_user_99036",
+    "elapsed_s": 0.0026287916116416454,
+    "rss_before_mb": 150.40625,
+    "rss_after_mb": 150.40625
+  },
+  {
+    "label": "exact_user_99036",
+    "elapsed_s": 0.002479707822203636,
+    "rss_before_mb": 150.40625,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "popularity_user_99042",
+    "elapsed_s": 0.0024448749609291553,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "exact_user_99042",
+    "elapsed_s": 0.0002649580128490925,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "popularity_user_99169",
+    "elapsed_s": 0.002584707923233509,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "exact_user_99169",
+    "elapsed_s": 0.00032625021412968636,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "popularity_user_100256",
+    "elapsed_s": 0.002465541008859873,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "exact_user_100256",
+    "elapsed_s": 0.00029620761051774025,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "popularity_user_100279",
+    "elapsed_s": 0.002562666777521372,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "exact_user_100279",
+    "elapsed_s": 0.0002742917276918888,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "popularity_user_100701",
+    "elapsed_s": 0.002495583612471819,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "exact_user_100701",
+    "elapsed_s": 0.0014692498371005058,
+    "rss_before_mb": 150.984375,
+    "rss_after_mb": 150.984375
+  },
+  {
+    "label": "popularity_user_101221",
+    "elapsed_s": 0.0026645828038454056,
+    "rss_before_mb": 151.0,
+    "rss_after_mb": 151.0
+  },
+  {
+    "label": "exact_user_101221",
+    "elapsed_s": 0.002013750374317169,
+    "rss_before_mb": 151.0,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "popularity_user_101605",
+    "elapsed_s": 0.0028442922048270702,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "exact_user_101605",
+    "elapsed_s": 0.000340375117957592,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "popularity_user_102336",
+    "elapsed_s": 0.0025493339635431767,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "exact_user_102336",
+    "elapsed_s": 0.0010380423627793789,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "popularity_user_102391",
+    "elapsed_s": 0.002494208049029112,
+    "rss_before_mb": 151.046875,
+    "rss_after_mb": 151.046875
+  },
+  {
+    "label": "exact_user_102391",
+    "elapsed_s": 0.00032183295115828514,
+    "rss_before_mb": 151.046875,
+    "rss_after_mb": 151.046875
+  },
+  {
+    "label": "popularity_user_102673",
+    "elapsed_s": 0.0025008749216794968,
+    "rss_before_mb": 151.046875,
+    "rss_after_mb": 151.046875
+  },
+  {
+    "label": "exact_user_102673",
+    "elapsed_s": 0.0011251247487962246,
+    "rss_before_mb": 151.046875,
+    "rss_after_mb": 151.046875
+  },
+  {
+    "label": "popularity_user_102738",
+    "elapsed_s": 0.0025539170019328594,
+    "rss_before_mb": 151.046875,
+    "rss_after_mb": 151.046875
+  },
+  {
+    "label": "exact_user_102738",
+    "elapsed_s": 0.0007264590822160244,
+    "rss_before_mb": 151.046875,
+    "rss_after_mb": 151.046875
+  },
+  {
+    "label": "popularity_user_102877",
+    "elapsed_s": 0.002473750151693821,
+    "rss_before_mb": 151.0625,
+    "rss_after_mb": 151.0625
+  },
+  {
+    "label": "exact_user_102877",
+    "elapsed_s": 0.0010537076741456985,
+    "rss_before_mb": 151.0625,
+    "rss_after_mb": 151.09375
+  },
+  {
+    "label": "popularity_user_103224",
+    "elapsed_s": 0.00251391576603055,
+    "rss_before_mb": 151.09375,
+    "rss_after_mb": 151.09375
+  },
+  {
+    "label": "exact_user_103224",
+    "elapsed_s": 0.0034282496199011803,
+    "rss_before_mb": 151.09375,
+    "rss_after_mb": 151.125
+  },
+  {
+    "label": "popularity_user_103443",
+    "elapsed_s": 0.0025008749216794968,
+    "rss_before_mb": 151.125,
+    "rss_after_mb": 151.125
+  },
+  {
+    "label": "exact_user_103443",
+    "elapsed_s": 0.00032616686075925827,
+    "rss_before_mb": 151.125,
+    "rss_after_mb": 151.125
+  },
+  {
+    "label": "popularity_user_103768",
+    "elapsed_s": 0.0029631666839122772,
+    "rss_before_mb": 151.125,
+    "rss_after_mb": 151.125
+  },
+  {
+    "label": "exact_user_103768",
+    "elapsed_s": 0.004248917102813721,
+    "rss_before_mb": 151.125,
+    "rss_after_mb": 151.140625
+  },
+  {
+    "label": "popularity_user_103938",
+    "elapsed_s": 0.002700416836887598,
+    "rss_before_mb": 151.140625,
+    "rss_after_mb": 151.140625
+  },
+  {
+    "label": "exact_user_103938",
+    "elapsed_s": 0.001872790977358818,
+    "rss_before_mb": 151.140625,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "popularity_user_104039",
+    "elapsed_s": 0.0027362918481230736,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "exact_user_104039",
+    "elapsed_s": 0.0029504592530429363,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "popularity_user_104093",
+    "elapsed_s": 0.0031777918338775635,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "exact_user_104093",
+    "elapsed_s": 0.0007368749938905239,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "popularity_user_104379",
+    "elapsed_s": 0.0027386662550270557,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "exact_user_104379",
+    "elapsed_s": 0.000903458334505558,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "popularity_user_105126",
+    "elapsed_s": 0.002854791935533285,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "exact_user_105126",
+    "elapsed_s": 0.001070209313184023,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "popularity_user_105182",
+    "elapsed_s": 0.0031496668234467506,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.234375
+  },
+  {
+    "label": "exact_user_105182",
+    "elapsed_s": 0.0030619590543210506,
+    "rss_before_mb": 151.234375,
+    "rss_after_mb": 151.25
+  },
+  {
+    "label": "popularity_user_105902",
+    "elapsed_s": 0.00263404194265604,
+    "rss_before_mb": 151.25,
+    "rss_after_mb": 151.25
+  },
+  {
+    "label": "exact_user_105902",
+    "elapsed_s": 0.00585158308967948,
+    "rss_before_mb": 151.25,
+    "rss_after_mb": 151.25
+  },
+  {
+    "label": "popularity_user_106228",
+    "elapsed_s": 0.002699000295251608,
+    "rss_before_mb": 151.25,
+    "rss_after_mb": 151.25
+  },
+  {
+    "label": "exact_user_106228",
+    "elapsed_s": 0.00035462481901049614,
+    "rss_before_mb": 151.25,
+    "rss_after_mb": 151.25
+  },
+  {
+    "label": "popularity_user_107142",
+    "elapsed_s": 0.002833416685461998,
+    "rss_before_mb": 151.25,
+    "rss_after_mb": 151.25
+  },
+  {
+    "label": "exact_user_107142",
+    "elapsed_s": 0.0029040412046015263,
+    "rss_before_mb": 151.25,
+    "rss_after_mb": 151.296875
+  },
+  {
+    "label": "popularity_user_107493",
+    "elapsed_s": 0.002563958056271076,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.328125
+  },
+  {
+    "label": "exact_user_107493",
+    "elapsed_s": 0.0003047501668334007,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.328125
+  },
+  {
+    "label": "popularity_user_107530",
+    "elapsed_s": 0.002566792070865631,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.328125
+  },
+  {
+    "label": "exact_user_107530",
+    "elapsed_s": 0.00047670910134911537,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.328125
+  },
+  {
+    "label": "popularity_user_107856",
+    "elapsed_s": 0.002491041086614132,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.328125
+  },
+  {
+    "label": "exact_user_107856",
+    "elapsed_s": 0.0010726670734584332,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.328125
+  },
+  {
+    "label": "popularity_user_108400",
+    "elapsed_s": 0.002495334018021822,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.328125
+  },
+  {
+    "label": "exact_user_108400",
+    "elapsed_s": 0.003928124904632568,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.34375
+  },
+  {
+    "label": "popularity_user_109075",
+    "elapsed_s": 0.002493542153388262,
+    "rss_before_mb": 151.34375,
+    "rss_after_mb": 151.34375
+  },
+  {
+    "label": "exact_user_109075",
+    "elapsed_s": 0.0018514590337872505,
+    "rss_before_mb": 151.34375,
+    "rss_after_mb": 151.34375
+  },
+  {
+    "label": "popularity_user_109087",
+    "elapsed_s": 0.0024572499096393585,
+    "rss_before_mb": 151.359375,
+    "rss_after_mb": 151.359375
+  },
+  {
+    "label": "exact_user_109087",
+    "elapsed_s": 0.0006467499770224094,
+    "rss_before_mb": 151.359375,
+    "rss_after_mb": 151.359375
+  },
+  {
+    "label": "popularity_user_109140",
+    "elapsed_s": 0.0030591250397264957,
+    "rss_before_mb": 151.359375,
+    "rss_after_mb": 151.359375
+  },
+  {
+    "label": "exact_user_109140",
+    "elapsed_s": 0.0011560418643057346,
+    "rss_before_mb": 151.359375,
+    "rss_after_mb": 151.375
+  },
+  {
+    "label": "popularity_user_109569",
+    "elapsed_s": 0.002612834330648184,
+    "rss_before_mb": 151.375,
+    "rss_after_mb": 151.375
+  },
+  {
+    "label": "exact_user_109569",
+    "elapsed_s": 0.0016997079364955425,
+    "rss_before_mb": 151.375,
+    "rss_after_mb": 151.40625
+  },
+  {
+    "label": "popularity_user_109730",
+    "elapsed_s": 0.002627125009894371,
+    "rss_before_mb": 151.40625,
+    "rss_after_mb": 151.40625
+  },
+  {
+    "label": "exact_user_109730",
+    "elapsed_s": 0.0020328331738710403,
+    "rss_before_mb": 151.40625,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "popularity_user_110600",
+    "elapsed_s": 0.0026775002479553223,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "exact_user_110600",
+    "elapsed_s": 0.0011484581045806408,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "popularity_user_110712",
+    "elapsed_s": 0.0030799168162047863,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "exact_user_110712",
+    "elapsed_s": 0.002786083146929741,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "popularity_user_110822",
+    "elapsed_s": 0.003129333723336458,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "exact_user_110822",
+    "elapsed_s": 0.001435750164091587,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "popularity_user_110824",
+    "elapsed_s": 0.002836707979440689,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "exact_user_110824",
+    "elapsed_s": 0.0005664583295583725,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "popularity_user_111318",
+    "elapsed_s": 0.002918417099863291,
+    "rss_before_mb": 151.453125,
+    "rss_after_mb": 151.453125
+  },
+  {
+    "label": "exact_user_111318",
+    "elapsed_s": 0.002394791692495346,
+    "rss_before_mb": 151.453125,
+    "rss_after_mb": 151.453125
+  },
+  {
+    "label": "popularity_user_111403",
+    "elapsed_s": 0.0029208329506218433,
+    "rss_before_mb": 151.46875,
+    "rss_after_mb": 151.46875
+  },
+  {
+    "label": "exact_user_111403",
+    "elapsed_s": 0.0003248751163482666,
+    "rss_before_mb": 151.46875,
+    "rss_after_mb": 151.46875
+  },
+  {
+    "label": "popularity_user_111705",
+    "elapsed_s": 0.0027624592185020447,
+    "rss_before_mb": 151.484375,
+    "rss_after_mb": 151.484375
+  },
+  {
+    "label": "exact_user_111705",
+    "elapsed_s": 0.00031025009229779243,
+    "rss_before_mb": 151.484375,
+    "rss_after_mb": 151.484375
+  },
+  {
+    "label": "popularity_user_111987",
+    "elapsed_s": 0.0033550839871168137,
+    "rss_before_mb": 151.484375,
+    "rss_after_mb": 151.484375
+  },
+  {
+    "label": "exact_user_111987",
+    "elapsed_s": 0.0006926250644028187,
+    "rss_before_mb": 151.484375,
+    "rss_after_mb": 151.484375
+  },
+  {
+    "label": "popularity_user_112119",
+    "elapsed_s": 0.0034421253949403763,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "exact_user_112119",
+    "elapsed_s": 0.0003736247308552265,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "popularity_user_112121",
+    "elapsed_s": 0.002781209070235491,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "exact_user_112121",
+    "elapsed_s": 0.00031579192727804184,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "popularity_user_112236",
+    "elapsed_s": 0.003200625069439411,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "exact_user_112236",
+    "elapsed_s": 0.001408291980624199,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "popularity_user_112977",
+    "elapsed_s": 0.0031187920831143856,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "exact_user_112977",
+    "elapsed_s": 0.00186187494546175,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "popularity_user_113066",
+    "elapsed_s": 0.0029226671904325485,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "exact_user_113066",
+    "elapsed_s": 0.0002871667966246605,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "popularity_user_113070",
+    "elapsed_s": 0.0030619590543210506,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "exact_user_113070",
+    "elapsed_s": 0.003909208346158266,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "popularity_user_113225",
+    "elapsed_s": 0.0028588748537003994,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "exact_user_113225",
+    "elapsed_s": 0.0016850829124450684,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "popularity_user_114139",
+    "elapsed_s": 0.002672916278243065,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "exact_user_114139",
+    "elapsed_s": 0.0007749581709504128,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "popularity_user_114639",
+    "elapsed_s": 0.0029746252112090588,
+    "rss_before_mb": 151.625,
+    "rss_after_mb": 151.625
+  },
+  {
+    "label": "exact_user_114639",
+    "elapsed_s": 0.0019892086274921894,
+    "rss_before_mb": 151.625,
+    "rss_after_mb": 151.625
+  },
+  {
+    "label": "popularity_user_115333",
+    "elapsed_s": 0.0029743327759206295,
+    "rss_before_mb": 151.625,
+    "rss_after_mb": 151.625
+  },
+  {
+    "label": "exact_user_115333",
+    "elapsed_s": 0.0013427501544356346,
+    "rss_before_mb": 151.625,
+    "rss_after_mb": 151.625
+  },
+  {
+    "label": "popularity_user_115726",
+    "elapsed_s": 0.002798916772007942,
+    "rss_before_mb": 151.625,
+    "rss_after_mb": 151.625
+  },
+  {
+    "label": "exact_user_115726",
+    "elapsed_s": 0.0003411252982914448,
+    "rss_before_mb": 151.625,
+    "rss_after_mb": 151.625
+  },
+  {
+    "label": "popularity_user_116232",
+    "elapsed_s": 0.002608375158160925,
+    "rss_before_mb": 151.640625,
+    "rss_after_mb": 151.640625
+  },
+  {
+    "label": "exact_user_116232",
+    "elapsed_s": 0.0007590837776660919,
+    "rss_before_mb": 151.640625,
+    "rss_after_mb": 151.640625
+  },
+  {
+    "label": "popularity_user_116319",
+    "elapsed_s": 0.0027975421398878098,
+    "rss_before_mb": 151.640625,
+    "rss_after_mb": 151.640625
+  },
+  {
+    "label": "exact_user_116319",
+    "elapsed_s": 0.002003167290240526,
+    "rss_before_mb": 151.640625,
+    "rss_after_mb": 151.640625
+  },
+  {
+    "label": "popularity_user_116602",
+    "elapsed_s": 0.0025598746724426746,
+    "rss_before_mb": 151.640625,
+    "rss_after_mb": 151.640625
+  },
+  {
+    "label": "exact_user_116602",
+    "elapsed_s": 0.0011417907662689686,
+    "rss_before_mb": 151.640625,
+    "rss_after_mb": 151.640625
+  },
+  {
+    "label": "popularity_user_117270",
+    "elapsed_s": 0.0029267077334225178,
+    "rss_before_mb": 151.65625,
+    "rss_after_mb": 151.65625
+  },
+  {
+    "label": "exact_user_117270",
+    "elapsed_s": 0.004581165965646505,
+    "rss_before_mb": 151.65625,
+    "rss_after_mb": 151.6875
+  },
+  {
+    "label": "popularity_user_117523",
+    "elapsed_s": 0.002735499758273363,
+    "rss_before_mb": 151.6875,
+    "rss_after_mb": 151.6875
+  },
+  {
+    "label": "exact_user_117523",
+    "elapsed_s": 0.0006069997325539589,
+    "rss_before_mb": 151.6875,
+    "rss_after_mb": 151.6875
+  },
+  {
+    "label": "popularity_user_117810",
+    "elapsed_s": 0.002716041635721922,
+    "rss_before_mb": 151.6875,
+    "rss_after_mb": 151.6875
+  },
+  {
+    "label": "exact_user_117810",
+    "elapsed_s": 0.003377458080649376,
+    "rss_before_mb": 151.6875,
+    "rss_after_mb": 151.703125
+  },
+  {
+    "label": "popularity_user_117888",
+    "elapsed_s": 0.0026467908173799515,
+    "rss_before_mb": 151.71875,
+    "rss_after_mb": 151.71875
+  },
+  {
+    "label": "exact_user_117888",
+    "elapsed_s": 0.001269832719117403,
+    "rss_before_mb": 151.71875,
+    "rss_after_mb": 151.734375
+  },
+  {
+    "label": "popularity_user_118046",
+    "elapsed_s": 0.002978874836117029,
+    "rss_before_mb": 151.734375,
+    "rss_after_mb": 151.734375
+  },
+  {
+    "label": "exact_user_118046",
+    "elapsed_s": 0.00025791721418499947,
+    "rss_before_mb": 151.734375,
+    "rss_after_mb": 151.734375
+  },
+  {
+    "label": "popularity_user_118293",
+    "elapsed_s": 0.002947042230516672,
+    "rss_before_mb": 151.734375,
+    "rss_after_mb": 151.734375
+  },
+  {
+    "label": "exact_user_118293",
+    "elapsed_s": 0.00026920903474092484,
+    "rss_before_mb": 151.734375,
+    "rss_after_mb": 151.734375
+  },
+  {
+    "label": "popularity_user_118310",
+    "elapsed_s": 0.002681958954781294,
+    "rss_before_mb": 151.75,
+    "rss_after_mb": 151.75
+  },
+  {
+    "label": "exact_user_118310",
+    "elapsed_s": 0.0013668336905539036,
+    "rss_before_mb": 151.75,
+    "rss_after_mb": 151.765625
+  },
+  {
+    "label": "popularity_user_118398",
+    "elapsed_s": 0.0028511672280728817,
+    "rss_before_mb": 151.78125,
+    "rss_after_mb": 151.78125
+  },
+  {
+    "label": "exact_user_118398",
+    "elapsed_s": 0.002803875133395195,
+    "rss_before_mb": 151.78125,
+    "rss_after_mb": 149.75
+  },
+  {
+    "label": "popularity_user_118472",
+    "elapsed_s": 0.002988167107105255,
+    "rss_before_mb": 149.75,
+    "rss_after_mb": 149.75
+  },
+  {
+    "label": "exact_user_118472",
+    "elapsed_s": 0.00038029206916689873,
+    "rss_before_mb": 149.75,
+    "rss_after_mb": 149.75
+  },
+  {
+    "label": "popularity_user_118648",
+    "elapsed_s": 0.0058971671387553215,
+    "rss_before_mb": 149.75,
+    "rss_after_mb": 149.75
+  },
+  {
+    "label": "exact_user_118648",
+    "elapsed_s": 0.0016742078587412834,
+    "rss_before_mb": 149.75,
+    "rss_after_mb": 149.75
+  },
+  {
+    "label": "popularity_user_119027",
+    "elapsed_s": 0.0028818752616643906,
+    "rss_before_mb": 149.75,
+    "rss_after_mb": 149.75
+  },
+  {
+    "label": "exact_user_119027",
+    "elapsed_s": 0.0023727500811219215,
+    "rss_before_mb": 149.75,
+    "rss_after_mb": 149.765625
+  },
+  {
+    "label": "popularity_user_119308",
+    "elapsed_s": 0.0028570001013576984,
+    "rss_before_mb": 149.78125,
+    "rss_after_mb": 149.78125
+  },
+  {
+    "label": "exact_user_119308",
+    "elapsed_s": 0.0014088749885559082,
+    "rss_before_mb": 149.78125,
+    "rss_after_mb": 150.4375
+  },
+  {
+    "label": "popularity_user_120020",
+    "elapsed_s": 0.003005458042025566,
+    "rss_before_mb": 150.453125,
+    "rss_after_mb": 150.453125
+  },
+  {
+    "label": "exact_user_120020",
+    "elapsed_s": 0.0004031253047287464,
+    "rss_before_mb": 150.453125,
+    "rss_after_mb": 150.453125
+  },
+  {
+    "label": "popularity_user_120312",
+    "elapsed_s": 0.00299904216080904,
+    "rss_before_mb": 150.46875,
+    "rss_after_mb": 150.46875
+  },
+  {
+    "label": "exact_user_120312",
+    "elapsed_s": 0.0013264999724924564,
+    "rss_before_mb": 150.46875,
+    "rss_after_mb": 150.46875
+  },
+  {
+    "label": "popularity_user_120792",
+    "elapsed_s": 0.0028037079609930515,
+    "rss_before_mb": 150.484375,
+    "rss_after_mb": 150.484375
+  },
+  {
+    "label": "exact_user_120792",
+    "elapsed_s": 0.0003975830040872097,
+    "rss_before_mb": 150.484375,
+    "rss_after_mb": 150.484375
+  },
+  {
+    "label": "popularity_user_121418",
+    "elapsed_s": 0.0026086666621267796,
+    "rss_before_mb": 150.484375,
+    "rss_after_mb": 150.484375
+  },
+  {
+    "label": "exact_user_121418",
+    "elapsed_s": 0.0010047079995274544,
+    "rss_before_mb": 150.484375,
+    "rss_after_mb": 150.5
+  },
+  {
+    "label": "popularity_user_121678",
+    "elapsed_s": 0.0026052906177937984,
+    "rss_before_mb": 150.5,
+    "rss_after_mb": 150.5
+  },
+  {
+    "label": "exact_user_121678",
+    "elapsed_s": 0.00033912481740117073,
+    "rss_before_mb": 150.5,
+    "rss_after_mb": 150.5
+  },
+  {
+    "label": "popularity_user_122596",
+    "elapsed_s": 0.002559792250394821,
+    "rss_before_mb": 150.515625,
+    "rss_after_mb": 150.515625
+  },
+  {
+    "label": "exact_user_122596",
+    "elapsed_s": 0.0003037918359041214,
+    "rss_before_mb": 150.515625,
+    "rss_after_mb": 150.515625
+  },
+  {
+    "label": "popularity_user_122898",
+    "elapsed_s": 0.002600042149424553,
+    "rss_before_mb": 150.53125,
+    "rss_after_mb": 150.53125
+  },
+  {
+    "label": "exact_user_122898",
+    "elapsed_s": 0.00029520783573389053,
+    "rss_before_mb": 150.53125,
+    "rss_after_mb": 150.53125
+  },
+  {
+    "label": "popularity_user_123496",
+    "elapsed_s": 0.0026132501661777496,
+    "rss_before_mb": 150.53125,
+    "rss_after_mb": 150.53125
+  },
+  {
+    "label": "exact_user_123496",
+    "elapsed_s": 0.00032408256083726883,
+    "rss_before_mb": 150.53125,
+    "rss_after_mb": 150.53125
+  },
+  {
+    "label": "popularity_user_123831",
+    "elapsed_s": 0.002694208174943924,
+    "rss_before_mb": 150.5625,
+    "rss_after_mb": 150.5625
+  },
+  {
+    "label": "exact_user_123831",
+    "elapsed_s": 0.0013845409266650677,
+    "rss_before_mb": 150.5625,
+    "rss_after_mb": 150.578125
+  },
+  {
+    "label": "popularity_user_123902",
+    "elapsed_s": 0.002894042059779167,
+    "rss_before_mb": 150.578125,
+    "rss_after_mb": 150.578125
+  },
+  {
+    "label": "exact_user_123902",
+    "elapsed_s": 0.0012974999845027924,
+    "rss_before_mb": 150.578125,
+    "rss_after_mb": 150.578125
+  },
+  {
+    "label": "popularity_user_124142",
+    "elapsed_s": 0.0028526671230793,
+    "rss_before_mb": 150.578125,
+    "rss_after_mb": 150.578125
+  },
+  {
+    "label": "exact_user_124142",
+    "elapsed_s": 0.0005754996091127396,
+    "rss_before_mb": 150.578125,
+    "rss_after_mb": 150.578125
+  },
+  {
+    "label": "popularity_user_124204",
+    "elapsed_s": 0.002704042010009289,
+    "rss_before_mb": 150.609375,
+    "rss_after_mb": 150.609375
+  },
+  {
+    "label": "exact_user_124204",
+    "elapsed_s": 0.0004371250979602337,
+    "rss_before_mb": 150.609375,
+    "rss_after_mb": 150.609375
+  },
+  {
+    "label": "popularity_user_124326",
+    "elapsed_s": 0.003042166121304035,
+    "rss_before_mb": 150.609375,
+    "rss_after_mb": 150.609375
+  },
+  {
+    "label": "exact_user_124326",
+    "elapsed_s": 0.0014935838989913464,
+    "rss_before_mb": 150.609375,
+    "rss_after_mb": 150.625
+  },
+  {
+    "label": "popularity_user_124333",
+    "elapsed_s": 0.002710584085434675,
+    "rss_before_mb": 150.625,
+    "rss_after_mb": 150.625
+  },
+  {
+    "label": "exact_user_124333",
+    "elapsed_s": 0.00038166576996445656,
+    "rss_before_mb": 150.625,
+    "rss_after_mb": 150.625
+  },
+  {
+    "label": "popularity_user_124527",
+    "elapsed_s": 0.002565542235970497,
+    "rss_before_mb": 150.625,
+    "rss_after_mb": 150.625
+  },
+  {
+    "label": "exact_user_124527",
+    "elapsed_s": 0.001821999903768301,
+    "rss_before_mb": 150.625,
+    "rss_after_mb": 150.640625
+  },
+  {
+    "label": "popularity_user_124870",
+    "elapsed_s": 0.002628583926707506,
+    "rss_before_mb": 150.640625,
+    "rss_after_mb": 150.640625
+  },
+  {
+    "label": "exact_user_124870",
+    "elapsed_s": 0.0014201248995959759,
+    "rss_before_mb": 150.640625,
+    "rss_after_mb": 150.65625
+  },
+  {
+    "label": "popularity_user_124892",
+    "elapsed_s": 0.002744083758443594,
+    "rss_before_mb": 150.65625,
+    "rss_after_mb": 150.65625
+  },
+  {
+    "label": "exact_user_124892",
+    "elapsed_s": 0.00028679100796580315,
+    "rss_before_mb": 150.671875,
+    "rss_after_mb": 150.671875
+  },
+  {
+    "label": "popularity_user_124927",
+    "elapsed_s": 0.00253362488001585,
+    "rss_before_mb": 150.6875,
+    "rss_after_mb": 150.6875
+  },
+  {
+    "label": "exact_user_124927",
+    "elapsed_s": 0.00037333322688937187,
+    "rss_before_mb": 150.6875,
+    "rss_after_mb": 150.6875
+  },
+  {
+    "label": "popularity_user_125072",
+    "elapsed_s": 0.0026550842449069023,
+    "rss_before_mb": 150.703125,
+    "rss_after_mb": 150.703125
+  },
+  {
+    "label": "exact_user_125072",
+    "elapsed_s": 0.002381207887083292,
+    "rss_before_mb": 150.703125,
+    "rss_after_mb": 150.71875
+  },
+  {
+    "label": "popularity_user_125296",
+    "elapsed_s": 0.002845624927431345,
+    "rss_before_mb": 150.71875,
+    "rss_after_mb": 150.71875
+  },
+  {
+    "label": "exact_user_125296",
+    "elapsed_s": 0.0023725838400423527,
+    "rss_before_mb": 150.71875,
+    "rss_after_mb": 150.75
+  },
+  {
+    "label": "popularity_user_125605",
+    "elapsed_s": 0.002602917142212391,
+    "rss_before_mb": 150.765625,
+    "rss_after_mb": 150.765625
+  },
+  {
+    "label": "exact_user_125605",
+    "elapsed_s": 0.0009027081541717052,
+    "rss_before_mb": 150.765625,
+    "rss_after_mb": 150.78125
+  },
+  {
+    "label": "popularity_user_126421",
+    "elapsed_s": 0.0027265832759439945,
+    "rss_before_mb": 150.78125,
+    "rss_after_mb": 150.78125
+  },
+  {
+    "label": "exact_user_126421",
+    "elapsed_s": 0.000664999708533287,
+    "rss_before_mb": 150.78125,
+    "rss_after_mb": 150.78125
+  },
+  {
+    "label": "popularity_user_126874",
+    "elapsed_s": 0.0025236248038709164,
+    "rss_before_mb": 150.78125,
+    "rss_after_mb": 150.78125
+  },
+  {
+    "label": "exact_user_126874",
+    "elapsed_s": 0.0018497910350561142,
+    "rss_before_mb": 150.78125,
+    "rss_after_mb": 150.796875
+  },
+  {
+    "label": "popularity_user_127186",
+    "elapsed_s": 0.002561457920819521,
+    "rss_before_mb": 150.796875,
+    "rss_after_mb": 150.796875
+  },
+  {
+    "label": "exact_user_127186",
+    "elapsed_s": 0.0025435001589357853,
+    "rss_before_mb": 150.796875,
+    "rss_after_mb": 150.8125
+  },
+  {
+    "label": "popularity_user_127338",
+    "elapsed_s": 0.0025342907756567,
+    "rss_before_mb": 150.8125,
+    "rss_after_mb": 150.8125
+  },
+  {
+    "label": "exact_user_127338",
+    "elapsed_s": 0.0037020831368863583,
+    "rss_before_mb": 150.8125,
+    "rss_after_mb": 150.859375
+  },
+  {
+    "label": "popularity_user_128118",
+    "elapsed_s": 0.0027145002968609333,
+    "rss_before_mb": 150.875,
+    "rss_after_mb": 150.875
+  },
+  {
+    "label": "exact_user_128118",
+    "elapsed_s": 0.001649457961320877,
+    "rss_before_mb": 150.875,
+    "rss_after_mb": 150.875
+  },
+  {
+    "label": "popularity_user_128470",
+    "elapsed_s": 0.0028517921455204487,
+    "rss_before_mb": 150.875,
+    "rss_after_mb": 150.875
+  },
+  {
+    "label": "exact_user_128470",
+    "elapsed_s": 0.0025244997814297676,
+    "rss_before_mb": 150.875,
+    "rss_after_mb": 150.875
+  },
+  {
+    "label": "popularity_user_128491",
+    "elapsed_s": 0.0026764576323330402,
+    "rss_before_mb": 150.875,
+    "rss_after_mb": 150.875
+  },
+  {
+    "label": "exact_user_128491",
+    "elapsed_s": 0.001240250188857317,
+    "rss_before_mb": 150.875,
+    "rss_after_mb": 150.890625
+  },
+  {
+    "label": "popularity_user_128778",
+    "elapsed_s": 0.002659041900187731,
+    "rss_before_mb": 150.890625,
+    "rss_after_mb": 150.890625
+  },
+  {
+    "label": "exact_user_128778",
+    "elapsed_s": 0.0006527500227093697,
+    "rss_before_mb": 150.890625,
+    "rss_after_mb": 150.890625
+  },
+  {
+    "label": "popularity_user_128804",
+    "elapsed_s": 0.002513458952307701,
+    "rss_before_mb": 150.890625,
+    "rss_after_mb": 150.890625
+  },
+  {
+    "label": "exact_user_128804",
+    "elapsed_s": 0.000295375008136034,
+    "rss_before_mb": 150.890625,
+    "rss_after_mb": 150.890625
+  },
+  {
+    "label": "popularity_user_129436",
+    "elapsed_s": 0.002567458897829056,
+    "rss_before_mb": 150.90625,
+    "rss_after_mb": 150.90625
+  },
+  {
+    "label": "exact_user_129436",
+    "elapsed_s": 0.0006311251781880856,
+    "rss_before_mb": 150.90625,
+    "rss_after_mb": 150.921875
+  },
+  {
+    "label": "popularity_user_129854",
+    "elapsed_s": 0.00260487524792552,
+    "rss_before_mb": 150.921875,
+    "rss_after_mb": 150.921875
+  },
+  {
+    "label": "exact_user_129854",
+    "elapsed_s": 0.0011478341184556484,
+    "rss_before_mb": 150.921875,
+    "rss_after_mb": 150.921875
+  },
+  {
+    "label": "popularity_user_130067",
+    "elapsed_s": 0.0026732906699180603,
+    "rss_before_mb": 150.9375,
+    "rss_after_mb": 150.9375
+  },
+  {
+    "label": "exact_user_130067",
+    "elapsed_s": 0.00033245794475078583,
+    "rss_before_mb": 150.9375,
+    "rss_after_mb": 150.9375
+  },
+  {
+    "label": "popularity_user_130085",
+    "elapsed_s": 0.0029782908968627453,
+    "rss_before_mb": 150.953125,
+    "rss_after_mb": 150.953125
+  },
+  {
+    "label": "exact_user_130085",
+    "elapsed_s": 0.005810624919831753,
+    "rss_before_mb": 150.953125,
+    "rss_after_mb": 151.015625
+  },
+  {
+    "label": "popularity_user_130173",
+    "elapsed_s": 0.0026078750379383564,
+    "rss_before_mb": 151.015625,
+    "rss_after_mb": 151.015625
+  },
+  {
+    "label": "exact_user_130173",
+    "elapsed_s": 0.0025309170596301556,
+    "rss_before_mb": 151.015625,
+    "rss_after_mb": 151.015625
+  },
+  {
+    "label": "popularity_user_131311",
+    "elapsed_s": 0.0029711658135056496,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "exact_user_131311",
+    "elapsed_s": 0.002598125021904707,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "popularity_user_131346",
+    "elapsed_s": 0.0026732501573860645,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "exact_user_131346",
+    "elapsed_s": 0.002561833243817091,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "popularity_user_131395",
+    "elapsed_s": 0.0026346249505877495,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "exact_user_131395",
+    "elapsed_s": 0.0012667500413954258,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "popularity_user_131678",
+    "elapsed_s": 0.003177416045218706,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.03125
+  },
+  {
+    "label": "exact_user_131678",
+    "elapsed_s": 0.0007156250067055225,
+    "rss_before_mb": 151.03125,
+    "rss_after_mb": 151.046875
+  },
+  {
+    "label": "popularity_user_131745",
+    "elapsed_s": 0.0028070001862943172,
+    "rss_before_mb": 151.046875,
+    "rss_after_mb": 151.046875
+  },
+  {
+    "label": "exact_user_131745",
+    "elapsed_s": 0.0014579156413674355,
+    "rss_before_mb": 151.046875,
+    "rss_after_mb": 151.0625
+  },
+  {
+    "label": "popularity_user_132770",
+    "elapsed_s": 0.0027970829978585243,
+    "rss_before_mb": 151.078125,
+    "rss_after_mb": 151.078125
+  },
+  {
+    "label": "exact_user_132770",
+    "elapsed_s": 0.00034837517887353897,
+    "rss_before_mb": 151.078125,
+    "rss_after_mb": 151.078125
+  },
+  {
+    "label": "popularity_user_132849",
+    "elapsed_s": 0.0028548329137265682,
+    "rss_before_mb": 151.078125,
+    "rss_after_mb": 151.078125
+  },
+  {
+    "label": "exact_user_132849",
+    "elapsed_s": 0.0012895422987639904,
+    "rss_before_mb": 151.078125,
+    "rss_after_mb": 151.09375
+  },
+  {
+    "label": "popularity_user_132949",
+    "elapsed_s": 0.00270137470215559,
+    "rss_before_mb": 151.109375,
+    "rss_after_mb": 151.109375
+  },
+  {
+    "label": "exact_user_132949",
+    "elapsed_s": 0.0016800840385258198,
+    "rss_before_mb": 151.109375,
+    "rss_after_mb": 151.140625
+  },
+  {
+    "label": "popularity_user_133138",
+    "elapsed_s": 0.002809000201523304,
+    "rss_before_mb": 151.140625,
+    "rss_after_mb": 151.140625
+  },
+  {
+    "label": "exact_user_133138",
+    "elapsed_s": 0.000333667267113924,
+    "rss_before_mb": 151.140625,
+    "rss_after_mb": 151.140625
+  },
+  {
+    "label": "popularity_user_133609",
+    "elapsed_s": 0.0027749170549213886,
+    "rss_before_mb": 151.140625,
+    "rss_after_mb": 151.140625
+  },
+  {
+    "label": "exact_user_133609",
+    "elapsed_s": 0.0014378749765455723,
+    "rss_before_mb": 151.140625,
+    "rss_after_mb": 151.15625
+  },
+  {
+    "label": "popularity_user_133983",
+    "elapsed_s": 0.0027645411901175976,
+    "rss_before_mb": 151.15625,
+    "rss_after_mb": 151.15625
+  },
+  {
+    "label": "exact_user_133983",
+    "elapsed_s": 0.00036962516605854034,
+    "rss_before_mb": 151.15625,
+    "rss_after_mb": 151.15625
+  },
+  {
+    "label": "popularity_user_134044",
+    "elapsed_s": 0.002907499670982361,
+    "rss_before_mb": 151.15625,
+    "rss_after_mb": 151.15625
+  },
+  {
+    "label": "exact_user_134044",
+    "elapsed_s": 0.0029782080091536045,
+    "rss_before_mb": 151.15625,
+    "rss_after_mb": 151.203125
+  },
+  {
+    "label": "popularity_user_134201",
+    "elapsed_s": 0.0027319593355059624,
+    "rss_before_mb": 151.203125,
+    "rss_after_mb": 151.203125
+  },
+  {
+    "label": "exact_user_134201",
+    "elapsed_s": 0.0012087495997548103,
+    "rss_before_mb": 151.203125,
+    "rss_after_mb": 151.203125
+  },
+  {
+    "label": "popularity_user_134228",
+    "elapsed_s": 0.002698917407542467,
+    "rss_before_mb": 151.203125,
+    "rss_after_mb": 151.203125
+  },
+  {
+    "label": "exact_user_134228",
+    "elapsed_s": 0.0033382498659193516,
+    "rss_before_mb": 151.203125,
+    "rss_after_mb": 151.203125
+  },
+  {
+    "label": "popularity_user_134338",
+    "elapsed_s": 0.0027411673218011856,
+    "rss_before_mb": 151.203125,
+    "rss_after_mb": 151.203125
+  },
+  {
+    "label": "exact_user_134338",
+    "elapsed_s": 0.0003314577043056488,
+    "rss_before_mb": 151.203125,
+    "rss_after_mb": 151.203125
+  },
+  {
+    "label": "popularity_user_134533",
+    "elapsed_s": 0.0026548332534730434,
+    "rss_before_mb": 151.21875,
+    "rss_after_mb": 151.21875
+  },
+  {
+    "label": "exact_user_134533",
+    "elapsed_s": 0.0012957500293850899,
+    "rss_before_mb": 151.21875,
+    "rss_after_mb": 151.25
+  },
+  {
+    "label": "popularity_user_134813",
+    "elapsed_s": 0.002661540638655424,
+    "rss_before_mb": 151.25,
+    "rss_after_mb": 151.25
+  },
+  {
+    "label": "exact_user_134813",
+    "elapsed_s": 0.001964000053703785,
+    "rss_before_mb": 151.25,
+    "rss_after_mb": 151.265625
+  },
+  {
+    "label": "popularity_user_135038",
+    "elapsed_s": 0.002760708797723055,
+    "rss_before_mb": 151.28125,
+    "rss_after_mb": 151.28125
+  },
+  {
+    "label": "exact_user_135038",
+    "elapsed_s": 0.0014432501047849655,
+    "rss_before_mb": 151.28125,
+    "rss_after_mb": 151.28125
+  },
+  {
+    "label": "popularity_user_135695",
+    "elapsed_s": 0.002581041306257248,
+    "rss_before_mb": 151.28125,
+    "rss_after_mb": 151.28125
+  },
+  {
+    "label": "exact_user_135695",
+    "elapsed_s": 0.0004926249384880066,
+    "rss_before_mb": 151.28125,
+    "rss_after_mb": 151.28125
+  },
+  {
+    "label": "popularity_user_136475",
+    "elapsed_s": 0.002687457948923111,
+    "rss_before_mb": 151.296875,
+    "rss_after_mb": 151.296875
+  },
+  {
+    "label": "exact_user_136475",
+    "elapsed_s": 0.0016036671586334705,
+    "rss_before_mb": 151.296875,
+    "rss_after_mb": 151.328125
+  },
+  {
+    "label": "popularity_user_136504",
+    "elapsed_s": 0.00260695768520236,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.328125
+  },
+  {
+    "label": "exact_user_136504",
+    "elapsed_s": 0.002825874835252762,
+    "rss_before_mb": 151.328125,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "popularity_user_137455",
+    "elapsed_s": 0.002608292270451784,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "exact_user_137455",
+    "elapsed_s": 0.0003405418246984482,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "popularity_user_137494",
+    "elapsed_s": 0.0029277498833835125,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "exact_user_137494",
+    "elapsed_s": 0.000420417170971632,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "popularity_user_138374",
+    "elapsed_s": 0.0027364999987185,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "exact_user_138374",
+    "elapsed_s": 0.00018120883032679558,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "popularity_user_138556",
+    "elapsed_s": 0.0026790830306708813,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "exact_user_138556",
+    "elapsed_s": 0.0023970422334969044,
+    "rss_before_mb": 151.421875,
+    "rss_after_mb": 151.421875
+  },
+  {
+    "label": "popularity_user_138803",
+    "elapsed_s": 0.002488125115633011,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "exact_user_138803",
+    "elapsed_s": 0.0013979999348521233,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "popularity_user_138968",
+    "elapsed_s": 0.0027864580042660236,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "exact_user_138968",
+    "elapsed_s": 0.0019659167155623436,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "popularity_user_139270",
+    "elapsed_s": 0.0027859173715114594,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "exact_user_139270",
+    "elapsed_s": 0.0003526248037815094,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "popularity_user_139279",
+    "elapsed_s": 0.0029270420782268047,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "exact_user_139279",
+    "elapsed_s": 0.0007977909408509731,
+    "rss_before_mb": 151.4375,
+    "rss_after_mb": 151.4375
+  },
+  {
+    "label": "popularity_user_139705",
+    "elapsed_s": 0.0027742907404899597,
+    "rss_before_mb": 151.453125,
+    "rss_after_mb": 151.453125
+  },
+  {
+    "label": "exact_user_139705",
+    "elapsed_s": 0.00209145899862051,
+    "rss_before_mb": 151.453125,
+    "rss_after_mb": 151.484375
+  },
+  {
+    "label": "popularity_user_139832",
+    "elapsed_s": 0.002882249653339386,
+    "rss_before_mb": 151.484375,
+    "rss_after_mb": 151.484375
+  },
+  {
+    "label": "exact_user_139832",
+    "elapsed_s": 0.0015192502178251743,
+    "rss_before_mb": 151.484375,
+    "rss_after_mb": 151.484375
+  },
+  {
+    "label": "popularity_user_139991",
+    "elapsed_s": 0.0027749999426305294,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.5
+  },
+  {
+    "label": "exact_user_139991",
+    "elapsed_s": 0.0032671247608959675,
+    "rss_before_mb": 151.5,
+    "rss_after_mb": 151.515625
+  },
+  {
+    "label": "popularity_user_140494",
+    "elapsed_s": 0.0029320833273231983,
+    "rss_before_mb": 151.515625,
+    "rss_after_mb": 151.515625
+  },
+  {
+    "label": "exact_user_140494",
+    "elapsed_s": 0.0008053751662373543,
+    "rss_before_mb": 151.515625,
+    "rss_after_mb": 151.515625
+  },
+  {
+    "label": "popularity_user_140663",
+    "elapsed_s": 0.002568707801401615,
+    "rss_before_mb": 151.515625,
+    "rss_after_mb": 151.515625
+  },
+  {
+    "label": "exact_user_140663",
+    "elapsed_s": 0.0021838326938450336,
+    "rss_before_mb": 151.515625,
+    "rss_after_mb": 151.53125
+  },
+  {
+    "label": "popularity_user_141262",
+    "elapsed_s": 0.0029476252384483814,
+    "rss_before_mb": 151.53125,
+    "rss_after_mb": 151.53125
+  },
+  {
+    "label": "exact_user_141262",
+    "elapsed_s": 0.0014515840448439121,
+    "rss_before_mb": 151.53125,
+    "rss_after_mb": 151.53125
+  },
+  {
+    "label": "popularity_user_141326",
+    "elapsed_s": 0.004974416922777891,
+    "rss_before_mb": 151.53125,
+    "rss_after_mb": 151.53125
+  },
+  {
+    "label": "exact_user_141326",
+    "elapsed_s": 0.001885875128209591,
+    "rss_before_mb": 151.53125,
+    "rss_after_mb": 151.546875
+  },
+  {
+    "label": "popularity_user_141492",
+    "elapsed_s": 0.005235083866864443,
+    "rss_before_mb": 151.5625,
+    "rss_after_mb": 151.5625
+  },
+  {
+    "label": "exact_user_141492",
+    "elapsed_s": 0.0005570421926677227,
+    "rss_before_mb": 151.5625,
+    "rss_after_mb": 151.5625
+  },
+  {
+    "label": "popularity_user_141676",
+    "elapsed_s": 0.0029460000805556774,
+    "rss_before_mb": 151.5625,
+    "rss_after_mb": 151.5625
+  },
+  {
+    "label": "exact_user_141676",
+    "elapsed_s": 0.0005135838873684406,
+    "rss_before_mb": 151.5625,
+    "rss_after_mb": 151.5625
+  },
+  {
+    "label": "popularity_user_142110",
+    "elapsed_s": 0.0029770839028060436,
+    "rss_before_mb": 151.5625,
+    "rss_after_mb": 151.5625
+  },
+  {
+    "label": "exact_user_142110",
+    "elapsed_s": 0.0004071672447025776,
+    "rss_before_mb": 151.5625,
+    "rss_after_mb": 151.5625
+  },
+  {
+    "label": "popularity_user_142614",
+    "elapsed_s": 0.002767500001937151,
+    "rss_before_mb": 151.578125,
+    "rss_after_mb": 151.578125
+  },
+  {
+    "label": "exact_user_142614",
+    "elapsed_s": 0.00029904209077358246,
+    "rss_before_mb": 151.578125,
+    "rss_after_mb": 151.578125
+  },
+  {
+    "label": "popularity_user_143469",
+    "elapsed_s": 0.002895125187933445,
+    "rss_before_mb": 151.578125,
+    "rss_after_mb": 151.578125
+  },
+  {
+    "label": "exact_user_143469",
+    "elapsed_s": 0.0004447908140718937,
+    "rss_before_mb": 151.578125,
+    "rss_after_mb": 151.578125
+  },
+  {
+    "label": "popularity_user_143473",
+    "elapsed_s": 0.002965291030704975,
+    "rss_before_mb": 151.59375,
+    "rss_after_mb": 151.59375
+  },
+  {
+    "label": "exact_user_143473",
+    "elapsed_s": 0.0009017502889037132,
+    "rss_before_mb": 151.59375,
+    "rss_after_mb": 151.59375
+  },
+  {
+    "label": "popularity_user_143482",
+    "elapsed_s": 0.0036639580503106117,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "exact_user_143482",
+    "elapsed_s": 0.0005282498896121979,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "popularity_user_143525",
+    "elapsed_s": 0.0031323330476880074,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "exact_user_143525",
+    "elapsed_s": 0.0003360421396791935,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "popularity_user_143986",
+    "elapsed_s": 0.003196832723915577,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.609375
+  },
+  {
+    "label": "exact_user_143986",
+    "elapsed_s": 0.0003976668231189251,
+    "rss_before_mb": 151.609375,
+    "rss_after_mb": 151.625
+  },
+  {
+    "label": "popularity_user_144007",
+    "elapsed_s": 0.002629541791975498,
+    "rss_before_mb": 151.65625,
+    "rss_after_mb": 151.65625
+  },
+  {
+    "label": "exact_user_144007",
+    "elapsed_s": 0.0033251671120524406,
+    "rss_before_mb": 151.65625,
+    "rss_after_mb": 151.671875
+  },
+  {
+    "label": "popularity_user_144142",
+    "elapsed_s": 0.0026574586518108845,
+    "rss_before_mb": 151.6875,
+    "rss_after_mb": 151.6875
+  },
+  {
+    "label": "exact_user_144142",
+    "elapsed_s": 0.0012572500854730606,
+    "rss_before_mb": 151.6875,
+    "rss_after_mb": 151.6875
+  },
+  {
+    "label": "popularity_user_144646",
+    "elapsed_s": 0.0026715421117842197,
+    "rss_before_mb": 151.703125,
+    "rss_after_mb": 151.703125
+  },
+  {
+    "label": "exact_user_144646",
+    "elapsed_s": 0.0023670829832553864,
+    "rss_before_mb": 151.703125,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "popularity_user_144855",
+    "elapsed_s": 0.002726334147155285,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "exact_user_144855",
+    "elapsed_s": 0.0013796673156321049,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "popularity_user_145101",
+    "elapsed_s": 0.0026563750579953194,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "exact_user_145101",
+    "elapsed_s": 0.004167167004197836,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "popularity_user_145261",
+    "elapsed_s": 0.002619792241603136,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "exact_user_145261",
+    "elapsed_s": 0.00030416669324040413,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "popularity_user_145306",
+    "elapsed_s": 0.0025737080723047256,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "exact_user_145306",
+    "elapsed_s": 0.0006520841270685196,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "popularity_user_145361",
+    "elapsed_s": 0.0027758749201893806,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "exact_user_145361",
+    "elapsed_s": 0.0003316248767077923,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "popularity_user_145738",
+    "elapsed_s": 0.002728249877691269,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.046875
+  },
+  {
+    "label": "exact_user_145738",
+    "elapsed_s": 0.0022284160368144512,
+    "rss_before_mb": 152.046875,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "popularity_user_145821",
+    "elapsed_s": 0.002714000176638365,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "exact_user_145821",
+    "elapsed_s": 0.001327791716903448,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "popularity_user_146274",
+    "elapsed_s": 0.0027041668072342873,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "exact_user_146274",
+    "elapsed_s": 0.00036399997770786285,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "popularity_user_146505",
+    "elapsed_s": 0.002723417244851589,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.0625
+  },
+  {
+    "label": "exact_user_146505",
+    "elapsed_s": 0.0014222906902432442,
+    "rss_before_mb": 152.0625,
+    "rss_after_mb": 152.078125
+  },
+  {
+    "label": "popularity_user_146515",
+    "elapsed_s": 0.0026348750106990337,
+    "rss_before_mb": 152.09375,
+    "rss_after_mb": 152.09375
+  },
+  {
+    "label": "exact_user_146515",
+    "elapsed_s": 0.0029537081718444824,
+    "rss_before_mb": 152.09375,
+    "rss_after_mb": 152.140625
+  },
+  {
+    "label": "popularity_user_146725",
+    "elapsed_s": 0.0025803749449551105,
+    "rss_before_mb": 152.171875,
+    "rss_after_mb": 152.171875
+  },
+  {
+    "label": "exact_user_146725",
+    "elapsed_s": 0.0010789581574499607,
+    "rss_before_mb": 152.171875,
+    "rss_after_mb": 152.1875
+  },
+  {
+    "label": "popularity_user_147075",
+    "elapsed_s": 0.002501124981790781,
+    "rss_before_mb": 152.1875,
+    "rss_after_mb": 152.1875
+  },
+  {
+    "label": "exact_user_147075",
+    "elapsed_s": 0.00035070907324552536,
+    "rss_before_mb": 152.1875,
+    "rss_after_mb": 152.1875
+  },
+  {
+    "label": "popularity_user_147258",
+    "elapsed_s": 0.0024623339995741844,
+    "rss_before_mb": 152.1875,
+    "rss_after_mb": 152.1875
+  },
+  {
+    "label": "exact_user_147258",
+    "elapsed_s": 0.00035187508910894394,
+    "rss_before_mb": 152.1875,
+    "rss_after_mb": 152.1875
+  },
+  {
+    "label": "popularity_user_147921",
+    "elapsed_s": 0.00243637477979064,
+    "rss_before_mb": 152.1875,
+    "rss_after_mb": 152.1875
+  },
+  {
+    "label": "exact_user_147921",
+    "elapsed_s": 0.0002478337846696377,
+    "rss_before_mb": 152.1875,
+    "rss_after_mb": 152.1875
+  },
+  {
+    "label": "popularity_user_148190",
+    "elapsed_s": 0.002502916380763054,
+    "rss_before_mb": 152.1875,
+    "rss_after_mb": 152.1875
+  },
+  {
+    "label": "exact_user_148190",
+    "elapsed_s": 0.0003299578092992306,
+    "rss_before_mb": 152.1875,
+    "rss_after_mb": 152.1875
+  },
+  {
+    "label": "popularity_user_148356",
+    "elapsed_s": 0.002601665910333395,
+    "rss_before_mb": 152.203125,
+    "rss_after_mb": 152.203125
+  },
+  {
+    "label": "exact_user_148356",
+    "elapsed_s": 0.001095375046133995,
+    "rss_before_mb": 152.203125,
+    "rss_after_mb": 152.234375
+  },
+  {
+    "label": "popularity_user_148489",
+    "elapsed_s": 0.002619499806314707,
+    "rss_before_mb": 152.234375,
+    "rss_after_mb": 152.234375
+  },
+  {
+    "label": "exact_user_148489",
+    "elapsed_s": 0.001158666331321001,
+    "rss_before_mb": 152.234375,
+    "rss_after_mb": 152.25
+  },
+  {
+    "label": "popularity_user_148656",
+    "elapsed_s": 0.0025523751974105835,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "exact_user_148656",
+    "elapsed_s": 0.000546417199075222,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "popularity_user_148657",
+    "elapsed_s": 0.002482292242348194,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "exact_user_148657",
+    "elapsed_s": 0.00032629119232296944,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "popularity_user_148780",
+    "elapsed_s": 0.0025214161723852158,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "exact_user_148780",
+    "elapsed_s": 0.0004558330401778221,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "popularity_user_148977",
+    "elapsed_s": 0.002503584139049053,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.265625
+  },
+  {
+    "label": "exact_user_148977",
+    "elapsed_s": 0.000821791123598814,
+    "rss_before_mb": 152.265625,
+    "rss_after_mb": 152.28125
+  },
+  {
+    "label": "popularity_user_149547",
+    "elapsed_s": 0.0024786661379039288,
+    "rss_before_mb": 152.3125,
+    "rss_after_mb": 152.3125
+  },
+  {
+    "label": "exact_user_149547",
+    "elapsed_s": 0.003272541332989931,
+    "rss_before_mb": 152.3125,
+    "rss_after_mb": 152.796875
+  },
+  {
+    "label": "popularity_user_149755",
+    "elapsed_s": 0.0024653328582644463,
+    "rss_before_mb": 152.796875,
+    "rss_after_mb": 152.796875
+  },
+  {
+    "label": "exact_user_149755",
+    "elapsed_s": 0.001497665885835886,
+    "rss_before_mb": 152.796875,
+    "rss_after_mb": 152.796875
+  },
+  {
+    "label": "popularity_user_149862",
+    "elapsed_s": 0.0025331671349704266,
+    "rss_before_mb": 152.796875,
+    "rss_after_mb": 152.796875
+  },
+  {
+    "label": "exact_user_149862",
+    "elapsed_s": 0.0002977498807013035,
+    "rss_before_mb": 152.796875,
+    "rss_after_mb": 152.796875
+  },
+  {
+    "label": "popularity_user_150016",
+    "elapsed_s": 0.002415916882455349,
+    "rss_before_mb": 152.796875,
+    "rss_after_mb": 152.796875
+  },
+  {
+    "label": "exact_user_150016",
+    "elapsed_s": 0.0011809999123215675,
+    "rss_before_mb": 152.796875,
+    "rss_after_mb": 152.796875
+  },
+  {
+    "label": "popularity_user_150292",
+    "elapsed_s": 0.0024270829744637012,
+    "rss_before_mb": 152.796875,
+    "rss_after_mb": 152.796875
+  },
+  {
+    "label": "exact_user_150292",
+    "elapsed_s": 0.0014981674030423164,
+    "rss_before_mb": 152.796875,
+    "rss_after_mb": 152.796875
+  },
+  {
+    "label": "popularity_user_150341",
+    "elapsed_s": 0.002472124993801117,
+    "rss_before_mb": 152.8125,
+    "rss_after_mb": 152.8125
+  },
+  {
+    "label": "exact_user_150341",
+    "elapsed_s": 0.001264750026166439,
+    "rss_before_mb": 152.8125,
+    "rss_after_mb": 152.8125
+  },
+  {
+    "label": "popularity_user_150394",
+    "elapsed_s": 0.0024210833944380283,
+    "rss_before_mb": 152.8125,
+    "rss_after_mb": 152.8125
+  },
+  {
+    "label": "exact_user_150394",
+    "elapsed_s": 0.0003309161402285099,
+    "rss_before_mb": 152.8125,
+    "rss_after_mb": 152.8125
+  },
+  {
+    "label": "popularity_user_152230",
+    "elapsed_s": 0.0024620001204311848,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "exact_user_152230",
+    "elapsed_s": 0.00027470896020531654,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "popularity_user_152455",
+    "elapsed_s": 0.002456583082675934,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "exact_user_152455",
+    "elapsed_s": 0.0010468335822224617,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "popularity_user_153252",
+    "elapsed_s": 0.0025431672111153603,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "exact_user_153252",
+    "elapsed_s": 0.00028516724705696106,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "popularity_user_153306",
+    "elapsed_s": 0.002451665699481964,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "exact_user_153306",
+    "elapsed_s": 0.0003489591181278229,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "popularity_user_153763",
+    "elapsed_s": 0.002422500401735306,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "exact_user_153763",
+    "elapsed_s": 0.000284791924059391,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "popularity_user_153876",
+    "elapsed_s": 0.002498375251889229,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.828125
+  },
+  {
+    "label": "exact_user_153876",
+    "elapsed_s": 0.002678041812032461,
+    "rss_before_mb": 152.828125,
+    "rss_after_mb": 152.90625
+  },
+  {
+    "label": "popularity_user_154043",
+    "elapsed_s": 0.002448208164423704,
+    "rss_before_mb": 152.921875,
+    "rss_after_mb": 152.921875
+  },
+  {
+    "label": "exact_user_154043",
+    "elapsed_s": 0.0020026247948408127,
+    "rss_before_mb": 152.921875,
+    "rss_after_mb": 152.921875
+  },
+  {
+    "label": "popularity_user_154124",
+    "elapsed_s": 0.0024575828574597836,
+    "rss_before_mb": 152.921875,
+    "rss_after_mb": 152.921875
+  },
+  {
+    "label": "exact_user_154124",
+    "elapsed_s": 0.0015165000222623348,
+    "rss_before_mb": 152.921875,
+    "rss_after_mb": 152.921875
+  },
+  {
+    "label": "popularity_user_154190",
+    "elapsed_s": 0.00279083289206028,
+    "rss_before_mb": 152.9375,
+    "rss_after_mb": 152.9375
+  },
+  {
+    "label": "exact_user_154190",
+    "elapsed_s": 0.00027670804411172867,
+    "rss_before_mb": 152.9375,
+    "rss_after_mb": 152.9375
+  },
+  {
+    "label": "popularity_user_154951",
+    "elapsed_s": 0.0025766659528017044,
+    "rss_before_mb": 152.9375,
+    "rss_after_mb": 152.9375
+  },
+  {
+    "label": "exact_user_154951",
+    "elapsed_s": 0.000298874918371439,
+    "rss_before_mb": 152.9375,
+    "rss_after_mb": 152.9375
+  },
+  {
+    "label": "popularity_user_155327",
+    "elapsed_s": 0.002721124794334173,
+    "rss_before_mb": 152.953125,
+    "rss_after_mb": 152.953125
+  },
+  {
+    "label": "exact_user_155327",
+    "elapsed_s": 0.0014548753388226032,
+    "rss_before_mb": 152.953125,
+    "rss_after_mb": 152.953125
+  },
+  {
+    "label": "popularity_user_156660",
+    "elapsed_s": 0.002855791710317135,
+    "rss_before_mb": 152.953125,
+    "rss_after_mb": 152.953125
+  },
+  {
+    "label": "exact_user_156660",
+    "elapsed_s": 0.004380875267088413,
+    "rss_before_mb": 152.953125,
+    "rss_after_mb": 153.0
+  },
+  {
+    "label": "popularity_user_156998",
+    "elapsed_s": 0.0025553330779075623,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.015625
+  },
+  {
+    "label": "exact_user_156998",
+    "elapsed_s": 0.000291209202259779,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.015625
+  },
+  {
+    "label": "popularity_user_157499",
+    "elapsed_s": 0.0025111250579357147,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.015625
+  },
+  {
+    "label": "exact_user_157499",
+    "elapsed_s": 0.000283791683614254,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.015625
+  },
+  {
+    "label": "popularity_user_158138",
+    "elapsed_s": 0.002512000035494566,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.015625
+  },
+  {
+    "label": "exact_user_158138",
+    "elapsed_s": 0.0007967501878738403,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.015625
+  },
+  {
+    "label": "popularity_user_158685",
+    "elapsed_s": 0.0024806661531329155,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.015625
+  },
+  {
+    "label": "exact_user_158685",
+    "elapsed_s": 0.0006707911379635334,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.015625
+  },
+  {
+    "label": "popularity_user_158822",
+    "elapsed_s": 0.002475207671523094,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.015625
+  },
+  {
+    "label": "exact_user_158822",
+    "elapsed_s": 0.0012675002217292786,
+    "rss_before_mb": 153.015625,
+    "rss_after_mb": 153.0625
+  },
+  {
+    "label": "popularity_user_158835",
+    "elapsed_s": 0.0025316253304481506,
+    "rss_before_mb": 153.0625,
+    "rss_after_mb": 153.0625
+  },
+  {
+    "label": "exact_user_158835",
+    "elapsed_s": 0.0003631250001490116,
+    "rss_before_mb": 153.0625,
+    "rss_after_mb": 153.0625
+  },
+  {
+    "label": "popularity_user_159056",
+    "elapsed_s": 0.002413666807115078,
+    "rss_before_mb": 153.0625,
+    "rss_after_mb": 153.0625
+  },
+  {
+    "label": "exact_user_159056",
+    "elapsed_s": 0.0003499169833958149,
+    "rss_before_mb": 153.0625,
+    "rss_after_mb": 153.0625
+  },
+  {
+    "label": "popularity_user_159510",
+    "elapsed_s": 0.0024192919954657555,
+    "rss_before_mb": 153.09375,
+    "rss_after_mb": 153.09375
+  },
+  {
+    "label": "exact_user_159510",
+    "elapsed_s": 0.0003452911041676998,
+    "rss_before_mb": 153.09375,
+    "rss_after_mb": 153.09375
+  },
+  {
+    "label": "popularity_user_159857",
+    "elapsed_s": 0.0024639167822897434,
+    "rss_before_mb": 153.09375,
+    "rss_after_mb": 153.09375
+  },
+  {
+    "label": "exact_user_159857",
+    "elapsed_s": 0.0003099576570093632,
+    "rss_before_mb": 153.09375,
+    "rss_after_mb": 153.09375
+  },
+  {
+    "label": "popularity_user_160231",
+    "elapsed_s": 0.0027737501077353954,
+    "rss_before_mb": 153.09375,
+    "rss_after_mb": 153.09375
+  },
+  {
+    "label": "exact_user_160231",
+    "elapsed_s": 0.0007352922111749649,
+    "rss_before_mb": 153.09375,
+    "rss_after_mb": 153.109375
+  },
+  {
+    "label": "popularity_user_160666",
+    "elapsed_s": 0.0034362501464784145,
+    "rss_before_mb": 153.109375,
+    "rss_after_mb": 153.109375
+  },
+  {
+    "label": "exact_user_160666",
+    "elapsed_s": 0.0011050831526517868,
+    "rss_before_mb": 153.109375,
+    "rss_after_mb": 153.140625
+  },
+  {
+    "label": "popularity_user_161036",
+    "elapsed_s": 0.002700749784708023,
+    "rss_before_mb": 153.140625,
+    "rss_after_mb": 153.140625
+  },
+  {
+    "label": "exact_user_161036",
+    "elapsed_s": 0.0012883329764008522,
+    "rss_before_mb": 153.140625,
+    "rss_after_mb": 153.140625
+  },
+  {
+    "label": "popularity_user_161250",
+    "elapsed_s": 0.0031165420077741146,
+    "rss_before_mb": 153.140625,
+    "rss_after_mb": 153.140625
+  },
+  {
+    "label": "exact_user_161250",
+    "elapsed_s": 0.0003848751075565815,
+    "rss_before_mb": 153.140625,
+    "rss_after_mb": 153.140625
+  }
+]

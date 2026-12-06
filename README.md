@@ -12,7 +12,7 @@
     python preprocess.py --ratings data/raw/ml-25m/ratings.csv --movies data/raw/ml-25m/movies.csv --out data/processed
 
 - `preprocess.py`: time split, positive ratings, nested 10/30/100% user groups, movie x user tables, evaluation users
-- `minhash.py`: our own MinHash (`minhash_signatures`), used by the LSH step
+- `minhash.py`: Member 1's MinHash prototype (the LSH step uses Member 3's `src/minhash.py`)
 - `FORMAT.md`: the files in `data/processed/` for easy understanding
 
 `data/` is git-ignored because GroupLens does not allow redistributing the dataset.
@@ -278,62 +278,56 @@ Outputs per seed and setting (`results/member3/`): `lsh_b{b}_r{r}_scale{S}_seed{
 `lsh_neighbours_*.npz` (row indices, `-1` padded, plus per-query `candidate_sizes` and `candidate_recall`), `lsh_candidate_stats_*.json`.
 
 Notes: the signature matrix is the same for all four settings (every setting has b x r = 128), so it is computed once per seed.
-Latency in the stats JSON is candidate lookup + re-scoring per unique query item, build time excluded, next to Member 2's exact search timed in the same process.
+Latency in the stats JSON is candidate lookup + re-scoring per unique query item, build time excluded, next to Member 2's exact search timed in the same process with the same repetitions. Per-user latency (`lsh_user_ms_mean`, `lsh_user_ms_p95`) shares a neighbour cache across users, like `scripts/run_member2.py`.
 Candidate recall = |candidates and exact top-50| / |exact top-50|.
 
-
-
-
-MEMBER 4
 ---
 
-## Member 4 — Evaluation and Experiment Runner
-
-**Contributor:** GodsFavour
-**Project:** Movie Recommendation System — ENSF 612. Scores every method on the same users, adds confidence intervals, decides which LSH settings are viable, and produces the report's tables and figures.
-
-### Files
+## Member 4 — Evaluation, Statistics, Tables and Figures
 
 | File | Purpose |
 |---|---|
-| `metrics.py` | Precision@K, Recall@K, NDCG@K (K = 10, 20) and candidate recall, written from scratch |
-| `bootstrap.py` | 95% percentile bootstrap intervals over users; paired comparison with exact Jaccard |
-| `run_all.py` | Runs the full grid, evaluates every method, writes the CSV files and the viability verdicts |
-| `tables.py` | Writes Markdown and LaTeX tables from the CSV files |
-| `figures.py` | Writes PDF charts from the CSV files |
-| `tests/test_metrics.py` | Worked-example tests for the metrics and the bootstrap |
+| `src/metrics.py` | Precision, Recall, NDCG at K = 10 and 20 (binary relevance); users with no recommendations score 0 |
+| `src/bootstrap.py` | 95% percentile bootstrap CIs over users (10,000 resamples, seed 612); paired ratio/difference against exact Jaccard |
+| `scripts/run_all.py` | runs the full grid (3 scales x 6 methods x 3 hash seeds x 3 timing repetitions), evaluates, applies the viability rule, writes `results/final/*.csv` |
+| `scripts/analyze_popularity.py` | bucket sizes and candidate recall by query-movie popularity quintile (the proposal's popularity-skew question), writes `bucket_stats.csv`, `popularity_analysis.csv` |
+| `scripts/record_environment.py` | records OS, CPU, RAM, Python and package versions to `results/final/environment.json` |
+| `scripts/measure_memory.py` | traced peak and retained memory per method and scale, writes `results/final/memory.csv` |
+| `src/tables.py` | markdown + LaTeX tables in `results/final/tables/` (quality, candidates, viability, timing, break-even, per-user LSH latency, memory) |
+| `src/figures.py` | PDF figures in `figures/` |
+| `tests/test_metrics.py` | hand-computed metric examples, bootstrap properties, viability rule |
+
+Viability rule per LSH setting and scale: candidate recall >= 0.80 AND NDCG@10 >= 95% of exact Jaccard.
+The final CSVs are in `results/final/`. `results/runs/` holds raw per-run files and is git-ignored.
+
+## Reproduce everything
+
+Run from the project root. The MovieLens data is not in the repository (GroupLens forbids redistribution).
+
+```bash
+pip install -r requirements.txt
+python download_data.py                  # MovieLens 25M into data/raw
+python preprocess.py --ratings data/raw/ml-25m/ratings.csv --movies data/raw/ml-25m/movies.csv   # -> data/processed (10/30/100% scales, 580 evaluation users)
+python -m pytest tests -q                # tests that need the real data are skipped if it is missing
+python -m scripts.run_all --memory       # about 1-2 hours: runs, metrics, bootstrap, viability, memory, popularity analysis, environment record
+python -m src.s_curve --scale 10 --queries 300 --seeds 0 1 2
+python -m src.tables
+python -m src.figures
+```
+
+Timed runs are started with OMP/OpenBLAS/MKL thread counts set to 1 (the proposal specifies single-threaded timing). Close other programs while it runs.
+
+Quick check on one scale: `python -m scripts.run_all --scales 10`. Re-evaluate without re-running: `--skip-run`.
 
 ### Evaluation protocol
 
-- Time-based split: training ratings before 2017-03-24, test ratings after.
+- One global time cutoff splits training and test ratings (see `data/processed/data_stats.json`).
 - A positive is a rating of 4.0 or more. Relevance is binary.
 - The same 580 evaluation users (`eval_users.npy`) are scored for every method and scale.
 - Precision@K divides by K even for a short list. Recall@K divides by the user's number of test positives. NDCG@K divides by the ideal DCG for min(K, test positives) hits.
 - A user with no recommendations scores 0 and is kept, so a method that often returns nothing cannot look better.
 - 10,000 bootstrap resamples of users (seed 612). For LSH, each user's scores are averaged over the 3 hash seeds first, so a user counts once. Comparisons with exact Jaccard use the same resampled users (paired).
 - The intervals describe uncertainty from which users were sampled, not from the hash seed.
-
-### Grid
-
-3 scales (10%, 30%, 100% of users) × 6 methods (popularity, exact Jaccard, LSH (64, 2), (32, 4), (16, 8), (8, 16)) × 3 hash seeds × 3 timing repetitions.
-
-### Viability rule
-
-An LSH setting passes at a scale only if both hold:
-1. candidate recall ≥ 0.80 (share of the exact top-50 neighbours found), and
-2. NDCG@10 ≥ 95% of exact Jaccard's NDCG@10.
-
-### How to run
-
-```bash
-python -m pytest tests/test_metrics.py -v     # metric and bootstrap checks
-python -m srcc.run_all                          # full grid (needs data/processed from preprocess.py)
-python -m srcc.run_all --skip-run               # re-evaluate existing results only
-python -m srcc.tables                           # Markdown + LaTeX tables
-python -m srcc.figures                          # PDF charts
-```
-
-Outputs go to `results/final/`: `per_user_metrics.csv`, `summary_metrics.csv`, `comparison_vs_exact.csv`, `candidate_stats.csv`, `candidate_stats_by_seed.csv`, `timing_baselines.csv`, `viability.csv`.
 
 ### Results (NDCG@10, mean over 580 users)
 
@@ -345,11 +339,14 @@ Outputs go to `results/final/`: `per_user_metrics.csv`, `summary_metrics.csv`, `
 
 LSH (16, 8) and (8, 16) score at or near 0.00 at every scale.
 
-All 12 setting-and-scale pairs fail the viability rule. LSH (64, 2) meets the quality condition on its point estimate (0.997, 0.952, 0.962 of exact) but its candidate recall is only 0.49, 0.43 and 0.39. It is 1.8×, 3.1× and 5.3× faster than exact search per query.
+All 12 setting-and-scale pairs fail the viability rule. LSH (64, 2) meets the quality condition on its point estimate (0.997, 0.952, 0.962 of exact) but its candidate recall is only 0.49, 0.43 and 0.39. It is 1.8x, 2.4x and 4.3x faster than exact search per query.
 
 ### Limitations
 
 - Only 580 users were eligible, so the 1,000-user sample in the proposal was not reached.
 - Intervals cover user sampling, not hash-seed variation (only 3 seeds).
 - The verdict uses the point estimate for the 5% rule. At 30% and 100% the interval's lower end (0.914, 0.923) is below 0.95.
-- Memory is process-wide RSS, not isolated algorithm memory.
+- `scripts/measure_memory.py` reports traced allocation size, not total process memory. Process RSS in the timing table is dominated by the loaded data.
+- Timings come from one machine (see `results/final/environment.json`).
+
+Original metrics, bootstrap, runner, tables and figures code by Godsfavour Akande. Later restructuring into `src/` and `scripts/`, the memory, popularity and environment scripts, and the fixes were done by Nikita Williams with AI assistance.

@@ -9,9 +9,12 @@ Per seed and per (b, r) setting this writes to results/member3/ (names end in _b
     lsh_neighbours_<tag>.npz           query_item_ids, neighbour_ids, neighbour_sims (row indices, -1 padded,
                                        same layout as exact_neighbors_for_queries) + candidate_sizes,
                                        candidate_recall per query
-    lsh_candidate_stats_<tag>.json     candidate recall / size, latency, memory, build times, exact reference
+    lsh_candidate_stats_<tag>.json     candidate recall / size, latency per query and per user, memory,
+                                       build times, exact reference
 
 Query-item and history handling copies scripts/run_member2.py so both methods see identical inputs.
+Per-user timing follows run_member2.py too: neighbours are cached across users, a user's time covers
+fetching the neighbours of that user's query items (computing the ones not seen before) plus scoring.
 """
 import argparse
 import json
@@ -54,8 +57,44 @@ def user_queries(history, user_item, movie_to_row, user):
     return queries, seen
 
 
+def run_pass(selected, per_user, fetch, top_k, method=None, movie_ids=None):
+    """One pass over the users, in order, with a neighbour cache shared by all users.
+
+    fetch(query_row) -> (ids, sims, ...). Returns (cache, query_seconds, per_user_ms, recommendation rows):
+    query_seconds is the time spent in fetch (each distinct query item is fetched once); per_user_ms is,
+    for each user, the time to assemble the neighbours of that user's query items plus scoring.
+    Recommendation rows are only built when method and movie_ids are given.
+    """
+    cache, query_s, user_ms, rows = {}, 0.0, [], []
+    for user in selected:
+        queries, seen = per_user[user]
+        t_user = time.perf_counter()
+        lookup = {}
+        for q in queries:
+            if q not in cache:
+                t0 = time.perf_counter()
+                cache[q] = fetch(q)
+                query_s += time.perf_counter() - t0
+            lookup[q] = cache[q][:2]
+        rec_ids, rec_scores = score_recommendations(queries, seen, lookup, k=top_k)
+        user_ms.append(1000 * (time.perf_counter() - t_user))
+        if method is not None:
+            for rank, (idx, score) in enumerate(zip(rec_ids, rec_scores), 1):
+                rows.append({'user_idx': user, 'movieId': int(movie_ids[idx]), 'rank': rank,
+                             'score': float(score), 'method': method})
+    return cache, query_s, user_ms, rows
+
+
+def summarise_reps(query_totals, user_ms_reps, n_queries):
+    """Median over repetitions of: ms per query, then mean / median / p95 of the per-user ms."""
+    return (1000 * float(np.median(query_totals)) / n_queries,
+            float(np.median([np.mean(u) for u in user_ms_reps])),
+            float(np.median([np.median(u) for u in user_ms_reps])),
+            float(np.median([np.percentile(u, 95) for u in user_ms_reps])))
+
+
 def main():
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--scale', type=int, choices=[10, 30, 100], default=10)
     ap.add_argument('--users', type=int, default=5)
     ap.add_argument('--top-k', type=int, default=10)
@@ -101,21 +140,18 @@ def main():
     prefix = f'scale{a.scale}'
     print(f'\nScale {a.scale}%  matrix {item_user.shape}  users {len(selected)}  unique query items {len(unique_queries)}')
 
-    # Exact reference (Member 2's code): ground truth for candidate recall and a same-machine latency baseline
-    # Timed with the same number of repetitions as LSH (median of the repetition totals), so neither side
-    # gets a warm-cache advantage the other lacks.
-    exact, exact_rep_totals = {}, []
+    # Exact reference (Member 2's code): ground truth for candidate recall and a same-machine latency baseline,
+    # timed with the same number of repetitions and the same per-user procedure as LSH.
+    fetch_exact = lambda q: exact_neighbors(item_user, user_item, q, top_n=a.neighbors)  # noqa: E731
+    exact, exact_totals, exact_user_reps = None, [], []
     for rep in range(a.reps):
-        total = 0.0
-        for q in unique_queries:
-            t = time.perf_counter()
-            result = exact_neighbors(item_user, user_item, int(q), top_n=a.neighbors)
-            total += time.perf_counter() - t
-            if rep == 0:
-                exact[int(q)] = result
-        exact_rep_totals.append(total)
-    exact_ms = 1000 * float(np.median(exact_rep_totals)) / len(unique_queries)
-    print(f'exact reference: {exact_ms:.2f} ms/query (median of {a.reps} reps)')
+        cache, query_s, user_ms, _ = run_pass(selected, per_user, fetch_exact, a.top_k)
+        exact = exact if exact is not None else cache
+        exact_totals.append(query_s)
+        exact_user_reps.append(user_ms)
+    exact_ms, exact_user_mean, exact_user_median, exact_user_p95 = summarise_reps(exact_totals, exact_user_reps, len(unique_queries))
+    print(f'exact reference: {exact_ms:.2f} ms/query, {exact_user_mean:.2f} ms/user '
+          f'(p95 {exact_user_p95:.2f}), median of {a.reps} reps')
 
     rescorer = Rescorer(item_user)
     for seed in a.seeds:
@@ -127,58 +163,52 @@ def main():
 
         for b, r in settings:
             tag = f'b{b}_r{r}_{prefix}_seed{seed}'
+            method = f'lsh_{b}_{r}'
             with measure(records, f'index_{tag}'):
                 index = LSHIndex(sig, b, r)
             index_build_s = records[-1]['elapsed_s']
             if a.save_index:
                 index.save(out / f'buckets_{tag}.npz')
 
-            rep_totals, lookup_s, rescore_s, neighbours, cand_sizes = [], [], [], {}, {}
+            lookup_s, rescore_s, rep_totals, user_reps = [], [], [], []
+            cache0, rows = None, []
             for rep in range(a.reps):
-                total = 0.0
-                for q in unique_queries:
+                lookup_log, rescore_log = [], []
+
+                def fetch(q, lookup_log=lookup_log, rescore_log=rescore_log):
                     t0 = time.perf_counter()
-                    cands = index.candidates(int(q))
+                    cands = index.candidates(q)
                     t1 = time.perf_counter()
-                    ids, sims = rescorer.neighbors(int(q), cands, a.neighbors)
-                    t2 = time.perf_counter()
-                    total += t2 - t0
-                    if rep == 0:
-                        lookup_s.append(t1 - t0)
-                        rescore_s.append(t2 - t1)
-                        neighbours[int(q)] = (ids, sims)
-                        cand_sizes[int(q)] = len(cands)
-                        neighbours[int(q)] += (cands,)
-                rep_totals.append(total)
+                    ids, sims = rescorer.neighbors(q, cands, a.neighbors)
+                    rescore_log.append(time.perf_counter() - t1)
+                    lookup_log.append(t1 - t0)
+                    return ids, sims, cands
 
-            recall = np.array([candidate_recall(neighbours[int(q)][2], exact[int(q)][0]) for q in unique_queries])
-            sizes = np.array([cand_sizes[int(q)] for q in unique_queries])
-            lookup = {q: (v[0], v[1]) for q, v in neighbours.items()}
+                cache, query_s, user_ms, pass_rows = run_pass(
+                    selected, per_user, fetch, a.top_k,
+                    method=method if rep == 0 else None, movie_ids=movie_ids)
+                rep_totals.append(query_s)
+                user_reps.append(user_ms)
+                if rep == 0:
+                    cache0, rows, lookup_s, rescore_s = cache, pass_rows, lookup_log, rescore_log
 
-            # Recommendations: the shared scoring function from Member 2, unchanged
-            rows = []
-            for user in selected:
-                queries, seen = per_user[user]
-                rec_ids, rec_scores = score_recommendations(queries, seen, lookup, k=a.top_k)
-                for rank, (idx, score) in enumerate(zip(rec_ids, rec_scores), 1):
-                    rows.append({'user_idx': user, 'movieId': int(movie_ids[idx]), 'rank': rank,
-                                 'score': float(score), 'method': f'lsh_{b}_{r}'})
+            recall = np.array([candidate_recall(cache0[int(q)][2], exact[int(q)][0]) for q in unique_queries])
+            sizes = np.array([len(cache0[int(q)][2]) for q in unique_queries])
             pd.DataFrame(rows, columns=['user_idx', 'movieId', 'rank', 'score', 'method']).to_csv(
                 out / f'lsh_{tag}_users{len(selected)}.csv', index=False)
 
-            width = a.neighbors
-            ids_arr = np.full((len(unique_queries), width), -1, dtype=np.int32)
-            sims_arr = np.zeros((len(unique_queries), width), dtype=np.float32)
+            ids_arr = np.full((len(unique_queries), a.neighbors), -1, dtype=np.int32)
+            sims_arr = np.zeros((len(unique_queries), a.neighbors), dtype=np.float32)
             for row, q in enumerate(unique_queries):
-                n, s = lookup[int(q)]
+                n, s = cache0[int(q)][:2]
                 ids_arr[row, :len(n)], sims_arr[row, :len(s)] = n, s
             np.savez_compressed(out / f'lsh_neighbours_{tag}.npz', query_item_ids=unique_queries,
                                 neighbour_ids=ids_arr, neighbour_sims=sims_arr,
                                 candidate_sizes=sizes, candidate_recall=recall)
 
-            query_ms = 1000 * float(np.median(rep_totals)) / len(unique_queries)
+            query_ms, user_mean, user_median, user_p95 = summarise_reps(rep_totals, user_reps, len(unique_queries))
             stats = {
-                'method': f'lsh_{b}_{r}', 'bands': b, 'rows': r, 'k': K_SIG, 'threshold': threshold(b, r),
+                'method': method, 'bands': b, 'rows': r, 'k': K_SIG, 'threshold': threshold(b, r),
                 'scale': a.scale, 'seed': seed, 'n_items': int(item_user.shape[0]), 'n_users_evaluated': len(selected),
                 'n_unique_queries': int(len(unique_queries)), 'reps': a.reps,
                 'candidate_recall_mean': float(np.nanmean(recall)),
@@ -190,20 +220,25 @@ def main():
                 'lookup_ms_per_query': 1000 * float(np.mean(lookup_s)),
                 'rescore_ms_per_query': 1000 * float(np.mean(rescore_s)),
                 'lsh_ms_per_query_median_rep': query_ms,
+                'lsh_user_ms_mean': user_mean, 'lsh_user_ms_median': user_median, 'lsh_user_ms_p95': user_p95,
                 'rep_total_seconds': rep_totals,
                 'exact_ms_per_query_reference': exact_ms,
+                'exact_user_ms_mean_reference': exact_user_mean, 'exact_user_ms_median_reference': exact_user_median,
+                'exact_user_ms_p95_reference': exact_user_p95,
                 'speedup_vs_exact': exact_ms / query_ms if query_ms > 0 else None,
                 'signature_build_s': sig_build_s, 'index_build_s': index_build_s,
                 'signature_mb': sig.nbytes / 2**20, 'index_mb': index.nbytes() / 2**20,
                 'rss_mb_after': records[-1]['rss_after_mb'],
-                'notes': 'latency = candidate lookup + exact re-scoring per unique query item, build times excluded; '
-                         'exact reference measured in the same process with src/exact_jaccard.py',
+                'notes': 'per-query latency = candidate lookup + exact re-scoring per unique query item, build times '
+                         'excluded; per-user latency = neighbours of the user query items (cache shared across users) '
+                         'plus scoring; exact reference measured in the same process with src/exact_jaccard.py',
             }
             with open(out / f'lsh_candidate_stats_{tag}.json', 'w') as f:
                 json.dump(stats, f, indent=2)
             print(f'seed {seed} ({b:>2},{r:>2}) thr {threshold(b, r):.2f}  recall {stats["candidate_recall_mean"]:.3f}  '
                   f'cands {sizes.mean():8.1f} ({100 * stats["candidate_fraction_of_items_mean"]:5.1f}% of items)  '
-                  f'{query_ms:7.2f} ms/q vs exact {exact_ms:.2f}  ({stats["speedup_vs_exact"]:.2f}x)')
+                  f'{query_ms:7.2f} ms/q vs exact {exact_ms:.2f}  ({stats["speedup_vs_exact"]:.2f}x)  '
+                  f'user {user_mean:.2f} ms (p95 {user_p95:.2f})')
 
     with open(out / f'timing_member3_{prefix}_users{len(selected)}.json', 'w') as f:
         json.dump(records, f, indent=2)
