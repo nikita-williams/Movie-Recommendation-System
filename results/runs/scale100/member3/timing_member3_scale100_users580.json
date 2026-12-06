@@ -1,98 +1,98 @@
 [
   {
     "label": "load_data",
-    "elapsed_s": 1.5916720423847437,
-    "rss_before_mb": 70.90625,
-    "rss_after_mb": 112.875
+    "elapsed_s": 0.28541412483900785,
+    "rss_before_mb": 75.53125,
+    "rss_after_mb": 211.421875
   },
   {
     "label": "signatures_seed0",
-    "elapsed_s": 4.991467125248164,
-    "rss_before_mb": 169.09375,
-    "rss_after_mb": 130.890625
+    "elapsed_s": 3.867979667149484,
+    "rss_before_mb": 168.125,
+    "rss_after_mb": 139.6875
   },
   {
     "label": "index_b64_r2_scale100_seed0",
-    "elapsed_s": 0.21424745814874768,
-    "rss_before_mb": 131.96875,
-    "rss_after_mb": 141.40625
+    "elapsed_s": 0.17868279200047255,
+    "rss_before_mb": 140.765625,
+    "rss_after_mb": 150.25
   },
   {
     "label": "index_b32_r4_scale100_seed0",
-    "elapsed_s": 0.10653116693720222,
-    "rss_before_mb": 302.8125,
-    "rss_after_mb": 276.390625
+    "elapsed_s": 0.11324416706338525,
+    "rss_before_mb": 244.828125,
+    "rss_after_mb": 240.296875
   },
   {
     "label": "index_b16_r8_scale100_seed0",
-    "elapsed_s": 0.16784608410671353,
-    "rss_before_mb": 213.53125,
-    "rss_after_mb": 196.328125
+    "elapsed_s": 0.048568458296358585,
+    "rss_before_mb": 207.046875,
+    "rss_after_mb": 201.84375
   },
   {
     "label": "index_b8_r16_scale100_seed0",
-    "elapsed_s": 0.05967445811256766,
-    "rss_before_mb": 149.46875,
-    "rss_after_mb": 156.375
+    "elapsed_s": 0.030277166981250048,
+    "rss_before_mb": 179.265625,
+    "rss_after_mb": 179.71875
   },
   {
     "label": "signatures_seed1",
-    "elapsed_s": 6.677209916058928,
-    "rss_before_mb": 99.453125,
-    "rss_after_mb": 133.515625
+    "elapsed_s": 3.1750794579274952,
+    "rss_before_mb": 174.21875,
+    "rss_after_mb": 137.8125
   },
   {
     "label": "index_b64_r2_scale100_seed1",
-    "elapsed_s": 0.3254272500053048,
-    "rss_before_mb": 134.671875,
-    "rss_after_mb": 137.78125
+    "elapsed_s": 0.19450304191559553,
+    "rss_before_mb": 138.921875,
+    "rss_after_mb": 142.78125
   },
   {
     "label": "index_b32_r4_scale100_seed1",
-    "elapsed_s": 0.09648025035858154,
-    "rss_before_mb": 343.6875,
-    "rss_after_mb": 350.1875
+    "elapsed_s": 0.11448812484741211,
+    "rss_before_mb": 263.453125,
+    "rss_after_mb": 257.53125
   },
   {
     "label": "index_b16_r8_scale100_seed1",
-    "elapsed_s": 0.05106158321723342,
-    "rss_before_mb": 273.8125,
-    "rss_after_mb": 274.453125
+    "elapsed_s": 0.04854833288118243,
+    "rss_before_mb": 168.59375,
+    "rss_after_mb": 175.046875
   },
   {
     "label": "index_b8_r16_scale100_seed1",
-    "elapsed_s": 0.03019245807081461,
-    "rss_before_mb": 245.546875,
-    "rss_after_mb": 247.796875
+    "elapsed_s": 0.029915999621152878,
+    "rss_before_mb": 148.09375,
+    "rss_after_mb": 148.078125
   },
   {
     "label": "signatures_seed2",
-    "elapsed_s": 3.4198150001466274,
-    "rss_before_mb": 207.90625,
-    "rss_after_mb": 204.453125
+    "elapsed_s": 3.8137226249091327,
+    "rss_before_mb": 142.328125,
+    "rss_after_mb": 131.140625
   },
   {
     "label": "index_b64_r2_scale100_seed2",
-    "elapsed_s": 0.21125612501055002,
-    "rss_before_mb": 204.890625,
-    "rss_after_mb": 193.375
+    "elapsed_s": 0.2441690838895738,
+    "rss_before_mb": 132.203125,
+    "rss_after_mb": 143.984375
   },
   {
     "label": "index_b32_r4_scale100_seed2",
-    "elapsed_s": 0.0959995836019516,
-    "rss_before_mb": 309.453125,
-    "rss_after_mb": 316.390625
+    "elapsed_s": 0.10056133382022381,
+    "rss_before_mb": 332.578125,
+    "rss_after_mb": 340.5625
   },
   {
     "label": "index_b16_r8_scale100_seed2",
-    "elapsed_s": 0.050763166043907404,
-    "rss_before_mb": 206.671875,
-    "rss_after_mb": 207.265625
+    "elapsed_s": 0.05046766670420766,
+    "rss_before_mb": 226.71875,
+    "rss_after_mb": 210.234375
   },
   {
     "label": "index_b8_r16_scale100_seed2",
-    "elapsed_s": 0.027978500351309776,
-    "rss_before_mb": 198.375,
-    "rss_after_mb": 198.359375
+    "elapsed_s": 0.026936000213027,
+    "rss_before_mb": 198.875,
+    "rss_after_mb": 202.25
   }
 ]

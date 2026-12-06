@@ -1,17 +1,17 @@
 
 Scale 10%  matrix (6135, 162541)  users 580  unique query items 2739
-exact reference: 0.65 ms/query, 3.44 ms/user (p95 11.83), median of 3 reps
-seed 0 (64, 2) thr 0.12  recall 0.481  cands    182.7 (  3.0% of items)     0.34 ms/q vs exact 0.65  (1.90x)  user 1.97 ms (p95 6.22)
-seed 0 (32, 4) thr 0.42  recall 0.012  cands      1.0 (  0.0% of items)     0.07 ms/q vs exact 0.65  (9.18x)  user 0.39 ms (p95 1.18)
-seed 0 (16, 8) thr 0.71  recall 0.000  cands      0.0 (  0.0% of items)     0.03 ms/q vs exact 0.65  (23.77x)  user 0.16 ms (p95 0.42)
-seed 0 ( 8,16) thr 0.88  recall 0.000  cands      0.0 (  0.0% of items)     0.02 ms/q vs exact 0.65  (42.43x)  user 0.10 ms (p95 0.25)
-seed 1 (64, 2) thr 0.12  recall 0.502  cands    186.3 (  3.0% of items)     0.40 ms/q vs exact 0.65  (1.64x)  user 2.27 ms (p95 7.10)
-seed 1 (32, 4) thr 0.42  recall 0.013  cands      1.1 (  0.0% of items)     0.07 ms/q vs exact 0.65  (9.42x)  user 0.38 ms (p95 1.11)
-seed 1 (16, 8) thr 0.71  recall 0.000  cands      0.0 (  0.0% of items)     0.03 ms/q vs exact 0.65  (23.37x)  user 0.16 ms (p95 0.43)
-seed 1 ( 8,16) thr 0.88  recall 0.000  cands      0.0 (  0.0% of items)     0.01 ms/q vs exact 0.65  (46.58x)  user 0.09 ms (p95 0.22)
-seed 2 (64, 2) thr 0.12  recall 0.486  cands    186.4 (  3.0% of items)     0.32 ms/q vs exact 0.65  (2.03x)  user 1.85 ms (p95 5.75)
-seed 2 (32, 4) thr 0.42  recall 0.013  cands      1.2 (  0.0% of items)     0.07 ms/q vs exact 0.65  (8.98x)  user 0.40 ms (p95 1.16)
-seed 2 (16, 8) thr 0.71  recall 0.000  cands      0.0 (  0.0% of items)     0.04 ms/q vs exact 0.65  (17.24x)  user 0.21 ms (p95 0.65)
-seed 2 ( 8,16) thr 0.88  recall 0.000  cands      0.0 (  0.0% of items)     0.01 ms/q vs exact 0.65  (47.01x)  user 0.09 ms (p95 0.22)
+exact reference: 0.66 ms/query, 3.54 ms/user (p95 11.92), median of 3 reps
+seed 0 (64, 2) thr 0.12  recall 0.481  cands    182.7 (  3.0% of items)     0.40 ms/q vs exact 0.66  (1.65x)  user 2.33 ms (p95 7.18)
+seed 0 (32, 4) thr 0.42  recall 0.012  cands      1.0 (  0.0% of items)     0.09 ms/q vs exact 0.66  (7.12x)  user 0.51 ms (p95 1.40)
+seed 0 (16, 8) thr 0.71  recall 0.000  cands      0.0 (  0.0% of items)     0.03 ms/q vs exact 0.66  (23.82x)  user 0.16 ms (p95 0.43)
+seed 0 ( 8,16) thr 0.88  recall 0.000  cands      0.0 (  0.0% of items)     0.02 ms/q vs exact 0.66  (43.29x)  user 0.10 ms (p95 0.24)
+seed 1 (64, 2) thr 0.12  recall 0.502  cands    186.3 (  3.0% of items)     0.39 ms/q vs exact 0.66  (1.68x)  user 2.27 ms (p95 7.22)
+seed 1 (32, 4) thr 0.42  recall 0.013  cands      1.1 (  0.0% of items)     0.07 ms/q vs exact 0.66  (9.31x)  user 0.39 ms (p95 1.17)
+seed 1 (16, 8) thr 0.71  recall 0.000  cands      0.0 (  0.0% of items)     0.02 ms/q vs exact 0.66  (26.47x)  user 0.15 ms (p95 0.36)
+seed 1 ( 8,16) thr 0.88  recall 0.000  cands      0.0 (  0.0% of items)     0.02 ms/q vs exact 0.66  (40.03x)  user 0.11 ms (p95 0.25)
+seed 2 (64, 2) thr 0.12  recall 0.486  cands    186.4 (  3.0% of items)     0.44 ms/q vs exact 0.66  (1.49x)  user 2.49 ms (p95 8.88)
+seed 2 (32, 4) thr 0.42  recall 0.013  cands      1.2 (  0.0% of items)     0.07 ms/q vs exact 0.66  (9.42x)  user 0.38 ms (p95 1.18)
+seed 2 (16, 8) thr 0.71  recall 0.000  cands      0.0 (  0.0% of items)     0.02 ms/q vs exact 0.66  (26.81x)  user 0.14 ms (p95 0.39)
+seed 2 ( 8,16) thr 0.88  recall 0.000  cands      0.0 (  0.0% of items)     0.01 ms/q vs exact 0.66  (49.73x)  user 0.09 ms (p95 0.21)
 
 COMPLETE  output directory: /Users/nikkiwilliams/Desktop/ENSF612/Movie-Recommendation-System/results/runs/scale10/member3
