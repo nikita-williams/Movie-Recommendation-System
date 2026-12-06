@@ -36,7 +36,7 @@ test = pd.read_csv(d + "eval_test.csv")
 
 ### Data Stats
 
-// data-stats.json
+// data_stats.json
 
 ```
 {
