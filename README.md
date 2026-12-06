@@ -318,3 +318,35 @@ python -m src.figures
 Timed runs are started with OMP/OpenBLAS/MKL thread counts set to 1 (the proposal specifies single-threaded timing). Close other programs while it runs.
 
 Quick check on one scale: `python -m scripts.run_all --scales 10`. Re-evaluate without re-running: `--skip-run`.
+
+### Evaluation protocol
+
+- One global time cutoff splits training and test ratings (see `data/processed/data_stats.json`).
+- A positive is a rating of 4.0 or more. Relevance is binary.
+- The same 580 evaluation users (`eval_users.npy`) are scored for every method and scale.
+- Precision@K divides by K even for a short list. Recall@K divides by the user's number of test positives. NDCG@K divides by the ideal DCG for min(K, test positives) hits.
+- A user with no recommendations scores 0 and is kept, so a method that often returns nothing cannot look better.
+- 10,000 bootstrap resamples of users (seed 612). For LSH, each user's scores are averaged over the 3 hash seeds first, so a user counts once. Comparisons with exact Jaccard use the same resampled users (paired).
+- The intervals describe uncertainty from which users were sampled, not from the hash seed.
+
+### Results (NDCG@10, mean over 580 users)
+
+| Scale | Popularity | Exact Jaccard | LSH (64, 2) | LSH (32, 4) |
+|---|---:|---:|---:|---:|
+| 10% | 0.061 | 0.098 | 0.098 | 0.080 |
+| 30% | 0.061 | 0.102 | 0.098 | 0.074 |
+| 100% | 0.061 | 0.104 | 0.100 | 0.071 |
+
+LSH (16, 8) and (8, 16) score at or near 0.00 at every scale.
+
+All 12 setting-and-scale pairs fail the viability rule. LSH (64, 2) meets the quality condition on its point estimate (0.997, 0.952, 0.962 of exact) but its candidate recall is only 0.49, 0.43 and 0.39. It is 1.8x, 2.4x and 4.3x faster than exact search per query.
+
+### Limitations
+
+- Only 580 users were eligible, so the 1,000-user sample in the proposal was not reached.
+- Intervals cover user sampling, not hash-seed variation (only 3 seeds).
+- The verdict uses the point estimate for the 5% rule. At 30% and 100% the interval's lower end (0.914, 0.923) is below 0.95.
+- `scripts/measure_memory.py` reports traced allocation size, not total process memory. Process RSS in the timing table is dominated by the loaded data.
+- Timings come from one machine (see `results/final/environment.json`).
+
+Original metrics, bootstrap, runner, tables and figures code by Godsfavour Akande. Later restructuring into `src/` and `scripts/`, the memory, popularity and environment scripts, and the fixes were done by Nikita Williams with AI assistance.
