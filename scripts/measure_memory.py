@@ -1,16 +1,3 @@
-"""Peak and retained memory of each neighbour-search method (the proposal's memory-footprint metric).
-
-Process RSS (src/timing.py) is process-wide and dominated by the loaded matrix, so it cannot separate the
-methods. Here Python's tracemalloc counts only allocations made after tracing starts (numpy and scipy
-arrays included), so the loaded matrix is excluded and each method is charged for what it builds.
-
-    retained_mb = memory still held once the method is ready to answer queries
-                  (exact: the transposed matrix; LSH: signatures + bucket index; popularity: the count vector)
-    peak_mb     = highest traced memory while building AND answering --queries queries
-
-    python -m scripts.measure_memory                      # all scales -> results/final/memory.csv
-    python -m scripts.measure_memory --scales 10 --queries 50
-"""
 import argparse
 import tracemalloc
 from pathlib import Path
@@ -28,7 +15,6 @@ MB = 1024 * 1024
 
 
 def traced(build, answer):
-    """Run build() then answer(obj) under tracemalloc; return (retained_mb, peak_mb)."""
     tracemalloc.start()
     try:
         obj = build()

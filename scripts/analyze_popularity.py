@@ -1,17 +1,3 @@
-"""Does popularity skew hurt LSH? Bucket sizes and candidate recall by query-item popularity.
-
-The proposal expects the popularity skew of MovieLens to show up in LSH bucket sizes. This script measures it:
-
-  bucket_stats.csv         per scale and (b, r): largest bucket, and the bucket size a typical item sits in
-  popularity_analysis.csv  per scale, (b, r) and popularity quintile of the query item (1 = rarest, 5 = most
-                           popular): candidate recall against the exact top-50, candidate-set size, and share of
-                           the catalogue that is a candidate
-
-Queries are sampled evenly from the five popularity quintiles (fixed seed, one hash seed).
-
-    python -m scripts.analyze_popularity                       # all scales, 200 queries per quintile
-    python -m scripts.analyze_popularity --scales 10 --per-quintile 50
-"""
 import argparse
 from pathlib import Path
 
@@ -26,7 +12,6 @@ from src.minhash import minhash_signatures
 
 
 def bucket_stats(index):
-    """Largest bucket and size-biased bucket statistics over all bands."""
     sizes = np.concatenate([np.diff(s) for s in index.starts])          # one entry per bucket
     # the bucket size an item actually "sees": every (item, band) slot counts once
     seen = np.concatenate([np.repeat(np.diff(s), np.diff(s)) for s in index.starts])

@@ -1,20 +1,9 @@
-"""Run the full experiment grid and evaluate every method.
+"""Run the full experiment grid, evaluate every method, and write results/final/*.csv.
 
-Grid: scales 10/30/100 x methods (popularity, exact Jaccard, 4 LSH settings) x 3 MinHash seeds x
-3 timing repetitions. Popularity and exact Jaccard use no hashing, so they have no seed: they are
-repeated 3 times for timing only.
-
-Run from the project root, after `python preprocess.py` has filled data/processed/:
-
-    python -m scripts.run_all                      # everything: runs, metrics, bootstrap, viability
-    python -m scripts.run_all --scales 10          # one scale only (quick check)
-    python -m scripts.run_all --skip-run           # re-evaluate results/runs without re-running methods
-    python -m scripts.run_all --candidates-only    # candidate recall + viability from results/member3 only
-    python -m scripts.run_all --memory             # also peak memory and the popularity/bucket analysis
-
-Writes results/runs/ (raw runs, can be deleted) and results/final/*.csv. Then:
-
-    python -m src.tables && python -m src.figures
+    python -m scripts.run_all                      # everything
+    python -m scripts.run_all --scales 10          # one scale (quick check)
+    python -m scripts.run_all --skip-run           # re-evaluate existing runs
+    python -m scripts.run_all --memory             # also memory and popularity analysis
 """
 import argparse
 import json
@@ -41,12 +30,10 @@ METHODS = BASELINES + [f'lsh_{b}_{r}' for b, r in SETTINGS]
 THREAD_VARS = ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'VECLIB_MAXIMUM_THREADS',
                'NUMEXPR_NUM_THREADS')
 MIN_CANDIDATE_RECALL = 0.80
-MAX_NDCG_DROP = 0.05  # relative: LSH NDCG@10 must be >= 95% of exact NDCG@10
+MAX_NDCG_DROP = 0.05
 
 
 def _call(args, cwd):
-    """Run `python -m <args>` in cwd with the project root importable; log to cwd/run.log."""
-    # the proposal specifies single-threaded timing: stop BLAS/OpenMP libraries from using extra cores
     env = dict(os.environ, PYTHONPATH=str(ROOT), **{v: '1' for v in THREAD_VARS})
     print('>>', ' '.join(args), flush=True)
     log = Path(cwd) / 'run.log'
@@ -57,8 +44,6 @@ def _call(args, cwd):
 
 
 def run_experiments(data, runs, scales, n_users):
-    """Baselines: 3 repetitions of scripts/run_member2.py in isolated folders (it reads ./data/processed and
-    writes ./results/member2). LSH: one run of scripts/run_member3.py with 3 seeds x 3 repetitions."""
     for scale in scales:
         for rep in range(1, REPS + 1):
             work = runs / f'scale{scale}' / f'{rep}'
@@ -90,7 +75,6 @@ def _read_recs(path, method):
 
 
 def load_candidate_stats(folders, scales, n_users):
-    """One row per (scale, setting, seed) from the lsh_candidate_stats JSON files."""
     rows = []
     for scale in scales:
         for b, r in SETTINGS:
@@ -109,7 +93,6 @@ def summarise_candidates(stats):
     cols = ['candidate_recall_mean', 'candidate_size_mean', 'candidate_fraction_of_items_mean',
             'share_queries_zero_recall', 'lsh_ms_per_query_median_rep', 'exact_ms_per_query_reference',
             'signature_build_s', 'index_build_s', 'signature_mb', 'index_mb']
-    # present only when the LSH runs used the per-user timing (scripts/run_member3.py)
     cols += [c for c in ('lsh_user_ms_mean', 'lsh_user_ms_median', 'lsh_user_ms_p95',
                          'exact_user_ms_median_reference') if c in stats.columns]
     grouped = stats.groupby(['scale', 'method'], sort=False)
@@ -122,7 +105,6 @@ def summarise_candidates(stats):
 
 
 def lsh_user_timing(stats):
-    """Per-user LSH latency in the same layout as the baseline timing rows (one row per seed)."""
     if 'lsh_user_ms_mean' not in stats.columns:
         return pd.DataFrame()
     return pd.DataFrame({'scale': stats['scale'], 'method': stats['method'], 'rep': stats['seed'],
@@ -133,7 +115,6 @@ def lsh_user_timing(stats):
 
 
 def evaluate_scale(scale, runs, test, eval_users):
-    """Per-user metrics for every method at one scale, averaged over seeds for LSH."""
     folder = runs / f'scale{scale}'
     n = len(eval_users)
     frames, timing = [], []
@@ -190,8 +171,6 @@ def summarise_metrics(per_user):
 
 
 def decide_viability(candidates, comparison=None):
-    """A setting passes at a scale only if BOTH rules hold. Without NDCG results it can still FAIL
-    (recall rule broken) but can never PASS: the verdict is then 'undecided'."""
     rows = []
     for c in candidates.itertuples():
         recall_ok = bool(c.candidate_recall_mean >= MIN_CANDIDATE_RECALL)

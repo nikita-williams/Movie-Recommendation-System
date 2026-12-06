@@ -1,8 +1,3 @@
-"""Exact Jaccard on the LSH candidate set only (Member 3).
-
-Output format is identical to Member 2's exact_neighbors / exact_neighbors_for_queries, so with
-a candidate set that contains every true neighbour the result equals the exact result.
-"""
 import numpy as np
 from scipy import sparse
 
@@ -10,7 +5,6 @@ from src.candidates import candidate_sets
 
 
 class Rescorer:
-    """Exact Jaccard between one query item and a list of candidate items."""
 
     def __init__(self, item_user):
         if not sparse.isspmatrix_csr(item_user):
@@ -20,14 +14,13 @@ class Rescorer:
         self._mask = np.zeros(item_user.shape[1], dtype=np.int32)
 
     def neighbors(self, query, cands, top_n=50):
-        """(item_ids, similarities) of the top_n candidates, sorted by descending Jaccard then item id."""
         empty = np.array([], dtype=np.int32), np.array([], dtype=np.float32)
         m = self.item_user
         users = m.indices[m.indptr[query]:m.indptr[query + 1]]
         if len(cands) == 0 or len(users) == 0 or top_n == 0:
             return empty
         self._mask[users] = 1
-        counts = m[cands].dot(self._mask)            # |query users & candidate users| for every candidate
+        counts = m[cands].dot(self._mask)
         self._mask[users] = 0
         union = self.sizes[query] + self.sizes[cands] - counts
         keep = counts > 0
@@ -38,7 +31,6 @@ class Rescorer:
 
 
 def lsh_neighbors_for_queries(item_user, index, query_ids, top_n=50):
-    """Fixed-width output like exact_neighbors_for_queries ('-1' pads missing ids), plus candidate sizes."""
     query_ids = np.asarray(query_ids, dtype=np.int32)
     rescorer = Rescorer(item_user)
     ids = np.full((len(query_ids), top_n), -1, dtype=np.int32)

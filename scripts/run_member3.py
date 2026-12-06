@@ -1,21 +1,3 @@
-"""Run Member 3's MinHash + LSH recommender on processed MovieLens data.
-
-Run from the project root, e.g.:
-    python -m scripts.run_member3 --scale 10 --users 50
-    python -m scripts.run_member3 --scale 10 --users 580 --seeds 0 1 2 --reps 3
-
-Per seed and per (b, r) setting this writes to results/member3/ (names end in _b{b}_r{r}_scale{S}_seed{seed}):
-    lsh_<tag>_users{N}.csv             recommendations, same columns as results/member2/*.csv
-    lsh_neighbours_<tag>.npz           query_item_ids, neighbour_ids, neighbour_sims (row indices, -1 padded,
-                                       same layout as exact_neighbors_for_queries) + candidate_sizes,
-                                       candidate_recall per query
-    lsh_candidate_stats_<tag>.json     candidate recall / size, latency per query and per user, memory,
-                                       build times, exact reference
-
-Query-item and history handling copies scripts/run_member2.py so both methods see identical inputs.
-Per-user timing follows run_member2.py too: neighbours are cached across users, a user's time covers
-fetching the neighbours of that user's query items (computing the ones not seen before) plus scoring.
-"""
 import argparse
 import json
 import time
@@ -42,7 +24,6 @@ def parse_setting(text):
 
 
 def user_queries(history, user_item, movie_to_row, user):
-    """(query rows, seen rows) for one user, exactly as run_member2.py builds them."""
     seen = {movie_to_row[int(m)] for m in history['movieId'] if int(m) in movie_to_row}
     positive = set(map(int, user_item.getrow(user).indices))
     queries = []
@@ -58,13 +39,6 @@ def user_queries(history, user_item, movie_to_row, user):
 
 
 def run_pass(selected, per_user, fetch, top_k, method=None, movie_ids=None):
-    """One pass over the users, in order, with a neighbour cache shared by all users.
-
-    fetch(query_row) -> (ids, sims, ...). Returns (cache, query_seconds, per_user_ms, recommendation rows):
-    query_seconds is the time spent in fetch (each distinct query item is fetched once); per_user_ms is,
-    for each user, the time to assemble the neighbours of that user's query items plus scoring.
-    Recommendation rows are only built when method and movie_ids are given.
-    """
     cache, query_s, user_ms, rows = {}, 0.0, [], []
     for user in selected:
         queries, seen = per_user[user]
@@ -86,7 +60,6 @@ def run_pass(selected, per_user, fetch, top_k, method=None, movie_ids=None):
 
 
 def summarise_reps(query_totals, user_ms_reps, n_queries):
-    """Median over repetitions of: ms per query, then mean / median / p95 of the per-user ms."""
     return (1000 * float(np.median(query_totals)) / n_queries,
             float(np.median([np.mean(u) for u in user_ms_reps])),
             float(np.median([np.median(u) for u in user_ms_reps])),

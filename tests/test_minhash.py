@@ -1,4 +1,3 @@
-"""MinHash checks (Member 3): estimates must track true Jaccard, and agree with datasketch's accuracy."""
 import numpy as np
 import pytest
 from scipy import sparse
@@ -7,7 +6,6 @@ from src.minhash import estimate_jaccard, exact_jaccard_pairs, minhash_signature
 
 
 def planted_pairs(n_pairs=100, size=150, n_users=20000, seed=0):
-    """Item pairs with true Jaccard spread over (0, 1): rows 2p and 2p+1 form pair p."""
     rng = np.random.default_rng(seed)
     rows, cols = [], []
     for p in range(n_pairs):

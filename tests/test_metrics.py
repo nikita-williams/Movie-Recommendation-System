@@ -1,4 +1,3 @@
-"""Hand-computed checks for the metrics, bootstrap and the viability rule (Member 4's code)."""
 import numpy as np
 import pandas as pd
 import pytest
@@ -9,8 +8,6 @@ from src.metrics import candidate_recall, evaluate_users, ndcg_at_k, precision_a
 
 
 def test_worked_example():
-    # relevant {1, 2}, ranked [1, 3, 2]: hits at ranks 1 and 3
-    # DCG = 1 + 1/log2(4) = 1.5 ; IDCG = 1 + 1/log2(3) = 1.6309 ; NDCG = 0.9197
     assert ndcg_at_k([1, 3, 2], {1, 2}, 3) == pytest.approx(0.9197, abs=1e-4)
     assert precision_at_k([1, 3, 2], {1, 2}, 3) == pytest.approx(2 / 3)
     assert recall_at_k([1, 3, 2], {1, 2}, 3) == pytest.approx(1.0)

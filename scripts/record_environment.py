@@ -1,9 +1,3 @@
-"""Record the hardware and software the experiments ran on (the report's experimental-setup section).
-
-    python -m scripts.record_environment            # writes results/final/environment.json
-
-scripts/run_all.py calls this automatically, so the file always describes the machine that did the timing.
-"""
 import argparse
 import datetime
 import importlib.metadata as md

@@ -16,7 +16,6 @@ from src.metrics import KS
 from src.tables import NAMES
 
 
-# colour-blind-safe colours; markers and line styles so the plots also work in black and white
 STYLE = {'popularity': ('#555555', 's', '--'), 'exact_jaccard': ('#000000', 'o', '-'),
          'lsh_64_2': ('#0072B2', '^', '-'), 'lsh_32_4': ('#D55E00', 'v', '-'),
          'lsh_16_8': ('#009E73', 'D', ':'), 'lsh_8_16': ('#CC79A7', 'x', '-.')}
