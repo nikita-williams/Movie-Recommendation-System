@@ -37,3 +37,81 @@ scale 100%  12870 items
    100 lsh_64_2         4      200                  265.0                  0.203               89.600                         0.007
    100 lsh_64_2         5      200                 1815.0                  0.505              227.195                         0.018
 wrote /Users/nikkiwilliams/Desktop/ENSF612/Movie-Recommendation-System/results/final/bucket_stats.csv and /Users/nikkiwilliams/Desktop/ENSF612/Movie-Recommendation-System/results/final/popularity_analysis.csv
+scale  10%  popularity     retained      0.0 MB  peak      0.1 MB
+scale  10%  exact_jaccard  retained      5.5 MB  peak     11.6 MB
+scale  10%  lsh_64_2       retained      8.9 MB  peak     12.4 MB
+scale  10%  lsh_32_4       retained      6.6 MB  peak      8.9 MB
+scale  10%  lsh_16_8       retained      5.1 MB  peak      8.9 MB
+scale  10%  lsh_8_16       retained      4.4 MB  peak      8.9 MB
+scale  30%  popularity     retained      0.0 MB  peak      0.1 MB
+scale  30%  exact_jaccard  retained     15.6 MB  peak     31.4 MB
+scale  30%  lsh_64_2       retained     13.1 MB  peak     23.7 MB
+scale  30%  lsh_32_4       retained      9.6 MB  peak     18.6 MB
+scale  30%  lsh_16_8       retained      7.4 MB  peak     18.6 MB
+scale  30%  lsh_8_16       retained      6.3 MB  peak     18.6 MB
+scale 100%  popularity     retained      0.0 MB  peak      0.2 MB
+scale 100%  exact_jaccard  retained     51.0 MB  peak     80.7 MB
+scale 100%  lsh_64_2       retained     18.4 MB  peak     48.8 MB
+scale 100%  lsh_32_4       retained     13.2 MB  peak     48.8 MB
+scale 100%  lsh_16_8       retained     10.1 MB  peak     48.8 MB
+scale 100%  lsh_8_16       retained      8.5 MB  peak     48.8 MB
+wrote /Users/nikkiwilliams/Desktop/ENSF612/Movie-Recommendation-System/results/final/memory.csv
+scale 10%  6135 items
+scale 30%  9161 items
+scale 100%  12870 items
+ scale   method  quintile  queries  median_users_per_item  candidate_recall_mean  candidate_size_mean  candidate_share_of_catalogue
+    10 lsh_64_2         1      200                   13.0                  0.374               81.395                         0.013
+    10 lsh_64_2         2      200                   21.5                  0.346               88.890                         0.014
+    10 lsh_64_2         3      200                   43.5                  0.341              110.420                         0.018
+    10 lsh_64_2         4      200                  101.0                  0.364              143.905                         0.023
+    10 lsh_64_2         5      200                  397.0                  0.657              285.105                         0.046
+    30 lsh_64_2         1      200                   14.0                  0.276               56.220                         0.006
+    30 lsh_64_2         2      200                   27.0                  0.291               76.555                         0.008
+    30 lsh_64_2         3      200                   60.0                  0.244               77.845                         0.008
+    30 lsh_64_2         4      200                  161.0                  0.280              109.090                         0.012
+    30 lsh_64_2         5      200                  861.0                  0.559              242.350                         0.026
+   100 lsh_64_2         1      200                   14.0                  0.300               63.970                         0.005
+   100 lsh_64_2         2      200                   32.5                  0.243               66.550                         0.005
+   100 lsh_64_2         3      200                   92.0                  0.198               74.755                         0.006
+   100 lsh_64_2         4      200                  265.0                  0.203               89.600                         0.007
+   100 lsh_64_2         5      200                 1815.0                  0.505              227.195                         0.018
+wrote /Users/nikkiwilliams/Desktop/ENSF612/Movie-Recommendation-System/results/final/bucket_stats.csv and /Users/nikkiwilliams/Desktop/ENSF612/Movie-Recommendation-System/results/final/popularity_analysis.csv
+scale  10%  popularity     retained      0.0 MB  peak      0.1 MB
+scale  10%  exact_jaccard  retained      5.5 MB  peak     11.6 MB
+scale  10%  lsh_64_2       retained      8.9 MB  peak     12.4 MB
+scale  10%  lsh_32_4       retained      6.6 MB  peak      8.9 MB
+scale  10%  lsh_16_8       retained      5.1 MB  peak      8.9 MB
+scale  10%  lsh_8_16       retained      4.4 MB  peak      8.9 MB
+scale  30%  popularity     retained      0.0 MB  peak      0.1 MB
+scale  30%  exact_jaccard  retained     15.6 MB  peak     31.4 MB
+scale  30%  lsh_64_2       retained     13.1 MB  peak     23.7 MB
+scale  30%  lsh_32_4       retained      9.6 MB  peak     18.6 MB
+scale  30%  lsh_16_8       retained      7.4 MB  peak     18.6 MB
+scale  30%  lsh_8_16       retained      6.3 MB  peak     18.6 MB
+scale 100%  popularity     retained      0.0 MB  peak      0.2 MB
+scale 100%  exact_jaccard  retained     51.0 MB  peak     80.7 MB
+scale 100%  lsh_64_2       retained     18.4 MB  peak     48.8 MB
+scale 100%  lsh_32_4       retained     13.2 MB  peak     48.8 MB
+scale 100%  lsh_16_8       retained     10.1 MB  peak     48.8 MB
+scale 100%  lsh_8_16       retained      8.5 MB  peak     48.8 MB
+wrote /Users/nikkiwilliams/Desktop/ENSF612/Movie-Recommendation-System/results/final/memory.csv
+scale 10%  6135 items
+scale 30%  9161 items
+scale 100%  12870 items
+ scale   method  quintile  queries  median_users_per_item  candidate_recall_mean  candidate_size_mean  candidate_share_of_catalogue
+    10 lsh_64_2         1      200                   13.0                  0.374               81.395                         0.013
+    10 lsh_64_2         2      200                   21.5                  0.346               88.890                         0.014
+    10 lsh_64_2         3      200                   43.5                  0.341              110.420                         0.018
+    10 lsh_64_2         4      200                  101.0                  0.364              143.905                         0.023
+    10 lsh_64_2         5      200                  397.0                  0.657              285.105                         0.046
+    30 lsh_64_2         1      200                   14.0                  0.276               56.220                         0.006
+    30 lsh_64_2         2      200                   27.0                  0.291               76.555                         0.008
+    30 lsh_64_2         3      200                   60.0                  0.244               77.845                         0.008
+    30 lsh_64_2         4      200                  161.0                  0.280              109.090                         0.012
+    30 lsh_64_2         5      200                  861.0                  0.559              242.350                         0.026
+   100 lsh_64_2         1      200                   14.0                  0.300               63.970                         0.005
+   100 lsh_64_2         2      200                   32.5                  0.243               66.550                         0.005
+   100 lsh_64_2         3      200                   92.0                  0.198               74.755                         0.006
+   100 lsh_64_2         4      200                  265.0                  0.203               89.600                         0.007
+   100 lsh_64_2         5      200                 1815.0                  0.505              227.195                         0.018
+wrote /Users/nikkiwilliams/Desktop/ENSF612/Movie-Recommendation-System/results/final/bucket_stats.csv and /Users/nikkiwilliams/Desktop/ENSF612/Movie-Recommendation-System/results/final/popularity_analysis.csv
