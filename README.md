@@ -153,7 +153,7 @@ Output files for each seed and setting (in `results/member3/`):
 
 ---
 
-## Member 4 — Evaluation, Statistics, Tables and Figures
+## Member 4 — Evaluation, Statistics, Tables and Figures(Godsfavour)
 
 | File                            | What it does                                                                                                               |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
